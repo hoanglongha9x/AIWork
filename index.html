@@ -1,0 +1,1562 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102542"><title>AI Workshop | Kết nối giáo viên THCS</title><style>
+:root{--navy:#102542;--deep:#0b1b31;--orange:#f37022;--green:#14875b;--ink:#142b43;--muted:#586b80;--line:#dce5ed;--paper:#fff;--bg:#f3f6fa;--radius:16px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #3286e7;outline-offset:3px}a{color:#175b9d;text-decoration:none}a:hover{text-decoration:underline}button:disabled{opacity:.6;cursor:default}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,4vw,52px);line-height:1.13;letter-spacing:-.045em}h2{font-size:clamp(23px,2.8vw,32px);line-height:1.2;letter-spacing:-.03em}h3{font-size:17px;line-height:1.35}p{margin-top:7px}.shell{display:grid;grid-template-columns:252px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--deep);color:white;padding:25px 17px;position:sticky;top:0;height:100vh;overflow:auto}.brand{display:flex;gap:11px;align-items:center;margin-bottom:32px}.mark{width:42px;height:42px;border-radius:12px;background:var(--orange);display:grid;place-items:center;color:white;font-weight:900;letter-spacing:-.06em;font-size:20px}.brand strong{display:block;font-size:15px}.brand small{color:#b7c8df;font-size:11px}.navlabel{color:#95abc4;font-size:10px;text-transform:uppercase;letter-spacing:.15em;font-weight:800;margin:23px 10px 8px}.navbtn{border:0;background:transparent;color:#c8d7e9;width:100%;text-align:left;padding:11px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;margin:3px 0}.navbtn:hover,.navbtn.active{background:#223952;color:white}.navbtn.active{box-shadow:inset 3px 0 var(--orange)}.navnum{font-size:12px;color:#f9a873;font-weight:800;width:22px}.sidebar .bottom{border-top:1px solid #2d435e;padding:18px 10px;margin-top:24px;font-size:12px;color:#a9bed7}.topbar{position:sticky;top:0;z-index:5;background:#fffefb;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line)}.topbar small{color:var(--muted)}.topbar strong{display:block}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:10px;padding:9px 14px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.35}.btn:hover{background:#eaf1f8;text-decoration:none}.btn.primary{background:var(--orange);border-color:var(--orange);color:white}.btn.primary:hover{background:#d95e13}.btn.dark{background:var(--navy);border-color:var(--navy);color:white}.btn.sm{font-size:13px;padding:7px 10px}.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:19px;color:var(--navy)}main{max-width:1450px;margin:auto;padding:28px;min-height:80vh}.hero{background:radial-gradient(ellipse at 94% 15%,#315678 0%,transparent 48%),linear-gradient(125deg,#102542,#152e4c);color:white;padding:36px;border-radius:23px;position:relative;overflow:hidden;display:grid;grid-template-columns:1.6fr 1fr;gap:25px}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--orange)}.hero .eyebrow{color:#ffb887;margin-bottom:15px}.hero p{color:#d0dfef;max-width:630px;font-size:16px;margin:15px 0 22px}.heroart{align-self:center;min-height:200px;display:grid;place-items:center}.heroart svg{width:100%;max-width:330px}.hero .btn:not(.primary){background:#ffffff15;color:white;border-color:#ffffff40}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.stat,.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:18px;min-width:0}.stat b{display:block;font-size:28px;letter-spacing:-.04em}.stat small,.muted{color:var(--muted)}.section{margin:27px 0 13px;display:flex;align-items:end;justify-content:space-between;gap:10px}.section p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.module{border-top:4px solid var(--orange);display:flex;flex-direction:column;gap:11px}.module:nth-child(2){border-top-color:var(--green)}.module:nth-child(3){border-top-color:#4078bf}.module .btn{align-self:flex-start;margin-top:auto}.chip{display:inline-block;background:#eef3f8;color:#36516b;border-radius:7px;padding:4px 9px;font-size:12px;font-weight:750}.chip.orange{background:#fff0e5;color:#a7450a}.chip.green{background:#e7f7ed;color:#126344}.timeline{display:flex;overflow:hidden;border-radius:8px;height:12px;gap:3px;margin:15px 0}.timeline span{background:var(--orange)}.timeline span:nth-child(even){background:var(--green)}.agenda-row{display:grid;grid-template-columns:105px 1fr auto;gap:12px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}.agenda-row:first-child{border:0}.agenda-row small{display:block;color:var(--muted)}.progress{height:7px;background:#e2e9f0;border-radius:9px;overflow:hidden}.progress i{display:block;background:var(--green);height:100%;transition:width .2s}.list{display:grid;gap:10px}.demo-card{display:grid;grid-template-columns:54px 1fr auto;align-items:center;gap:13px;padding:15px;border:1px solid var(--line);border-radius:13px;background:white}.number{background:#fff0e5;color:#aa460d;display:grid;place-items:center;font-size:23px;font-weight:850;width:48px;height:48px;border-radius:12px}.demo-card p{color:var(--muted);font-size:13px;margin:3px 0}.demo-card.done .number{background:#e2f7ed;color:#126344}.titleline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:15px}.titleline h2{flex:1}.detailhero{background:var(--navy);color:white;border-radius:18px;padding:26px;margin:12px 0 16px}.detailhero p{color:#d1e1f3}.detailhero .eyebrow{color:#ffb17b}.detailhero h1{font-size:clamp(26px,3.6vw,40px);margin-top:8px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:14px 0}.detail-grid .card{padding:18px}.card h3{margin-bottom:8px}.steps{padding:0;list-style:none;counter-reset:step;margin:12px 0}.steps li{position:relative;padding:12px 0 12px 43px;border-bottom:1px solid var(--line);counter-increment:step}.steps li:last-child{border:0}.steps li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:10px;background:#eef3f8;border-radius:8px;padding:5px 8px;font-weight:800;color:#315675}.prompt{background:#f5f7fa;border:1px solid var(--line);border-radius:12px;padding:15px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 system-ui,sans-serif;margin:12px 0}.prompttop{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.note{border-left:4px solid var(--orange);padding:11px 15px;background:#fff7ee;color:#794619;border-radius:6px;margin:13px 0}.checklist label{display:flex;align-items:start;gap:9px;padding:9px 0;border-bottom:1px solid var(--line)}input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;flex-shrink:0}.input,textarea,select{border:1px solid #bfcddd;border-radius:9px;padding:10px 12px;width:100%;background:white;color:var(--ink)}textarea{min-height:110px;resize:vertical}.field{margin:10px 0}.field label{display:block;font-weight:700;margin-bottom:4px}.filterbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.gamecard{display:flex;flex-direction:column;gap:10px}.gameicon{font-size:31px;display:grid;place-items:center;width:60px;height:60px;background:#eef3fb;border-radius:15px}.gamecard .btn{align-self:flex-start;margin-top:auto}.stage{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:15px}.stagehead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:20px;flex-wrap:wrap}.qchoices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:17px 0}.choice{border:1px solid #cedbe8;background:#f4f7fb;border-radius:12px;padding:15px;text-align:left;color:var(--ink);font-weight:650;min-height:58px}.choice.good{background:#e1f6e9;border-color:#219466}.choice.bad{background:#ffedeb;border-color:#cc4b42}.feedback{background:#edf5fb;padding:13px;border-radius:10px;margin:10px 0}.gamecenter{text-align:center;padding:15px}.wheelwrap{display:grid;place-items:center;position:relative;margin:15px auto;max-width:350px}.wheelwrap canvas{width:100%;height:auto}.pointer{position:absolute;top:-4px;left:50%;transform:translateX(-50%);font-size:35px;color:#102542;z-index:1}.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.memory button{min-height:85px;background:var(--navy);color:white;font-weight:800;border:0;border-radius:11px;padding:6px;overflow-wrap:anywhere}.memory button.open{background:#eef3f8;color:var(--ink);border:1px solid var(--line)}.memory button.matched{background:#d9f4e5;color:#155f43}.matchgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.matchgrid>div{display:grid;gap:9px}.choice.selected{border:2px solid var(--orange);background:#fff1e5}.choice.matched{background:#def4e8;border-color:#29996c}.crossrow{margin:9px 0;display:grid;grid-template-columns:1fr 170px;gap:9px;align-items:center}.wordcells{display:flex;gap:4px;margin:8px 0;flex-wrap:wrap}.wordcells span{width:33px;height:37px;display:grid;place-items:center;border-radius:6px;background:#eef3fa;font-weight:800}.wordcells .secret{background:#ffddbb;color:#88410d}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{background:#edf3f8;color:#314b65}.barline{display:grid;grid-template-columns:35px 1fr 42px;gap:8px;align-items:center;margin:9px 0}.barbg{height:12px;background:#eef2f7;border-radius:9px;overflow:hidden}.barbg span{display:block;height:100%;background:var(--orange);border-radius:9px}.resource{display:flex;align-items:center;gap:13px;padding:15px;background:white;border:1px solid var(--line);border-radius:12px}.resource>div{flex:1;min-width:0}.resource p{font-size:13px;color:var(--muted)}.miniSlides{background:linear-gradient(135deg,#fff,#eaf2fb);border:1px solid var(--line);padding:24px;border-radius:16px;min-height:200px}.miniSlides h2{margin:10px 0}.qrpanel{display:grid;grid-template-columns:1fr 290px;gap:20px;align-items:start}.qrcanvas{display:block;width:100%;max-width:260px;margin:auto;image-rendering:pixelated}.footer{font-size:12px;color:var(--muted);padding:15px 28px 25px;text-align:center}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#142b43;color:white;z-index:30;padding:10px 18px;border-radius:12px;box-shadow:0 5px 20px #0003;max-width:90%;text-align:center}.hidden{display:none!important}.mobilemenu{display:none}.presentation .shell{grid-template-columns:1fr}.presentation .sidebar{display:none}.presentation main{max-width:1450px}.presentation .topbar{position:static}.presentation .stage{font-size:18px}.presentation .choice{font-size:18px}.presentation .hero{min-height:380px} @media(max-width:1000px){.shell{grid-template-columns:210px minmax(0,1fr)}main{padding:20px}.topbar{padding:12px 18px}.hero{padding:27px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.heroart{min-height:160px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.shell{display:block}.sidebar{position:fixed;z-index:20;top:0;left:0;width:265px;transform:translateX(-100%);transition:transform .2s;box-shadow:0 0 30px #0004}.sidebar.open{transform:translateX(0)}.mobilemenu{display:inline-flex}.topbar{padding:10px 12px;gap:7px;flex-wrap:wrap}.topbar strong{font-size:13px}.topbar small{font-size:11px}.topbar .actions{gap:5px}.topbar .btn{font-size:12px;padding:7px 9px}.timer{font-size:15px}.topbar .timerwrap{display:none}.presentation .topbar .timerwrap{display:flex}main{padding:13px}.hero{grid-template-columns:1fr;padding:23px;gap:0}.heroart{display:none}.hero p{font-size:14px}.stats{gap:8px;margin:13px 0}.stat{padding:12px}.stat b{font-size:23px}.grid,.grid.two,.detail-grid,.qrpanel{grid-template-columns:1fr}.section{margin:23px 0 10px}.agenda-row{grid-template-columns:78px 1fr;gap:7px}.agenda-row .chip{grid-column:2;justify-self:start}.demo-card{grid-template-columns:42px 1fr;gap:9px;padding:12px}.demo-card .btn{grid-column:2;justify-self:start}.number{width:40px;height:40px;font-size:18px}.detailhero{padding:20px}.stage{padding:15px}.qchoices{grid-template-columns:1fr}.memory{grid-template-columns:repeat(3,1fr);gap:7px}.memory button{min-height:70px}.crossrow{grid-template-columns:1fr}.resource{flex-wrap:wrap}.resource .btn{flex-shrink:0}.miniSlides{padding:16px}.footer{padding:15px}.stagehead h2{font-size:22px}}@media print{.sidebar,.topbar,.btn,.footer{display:none!important}.shell{display:block}main{padding:0}.card,.demo-card{break-inside:avoid}.hero{background:white;color:black}.hero p{color:black}}
+
+.slide-platform-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.platform-card{min-width:0;align-self:start}.platform-card .actions{flex-wrap:wrap}.platform-card .prompt{overflow-wrap:anywhere}.platform-card summary{cursor:pointer;padding:7px 0}@media(max-width:1050px){.slide-platform-grid{grid-template-columns:1fr}}
+
+.v4prompt{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-family:inherit}.source-lab input[type=file]{font-size:12px}.source-lab select,.card select{max-width:100%;width:100%}.source-lab textarea{max-width:100%}
+
+:root{--radius:14px;--bg:#f5f7fa}.shell{grid-template-columns:218px minmax(0,1fr)}.sidebar{padding:20px 12px}.brand{margin-bottom:18px}.navlabel{margin:16px 10px 5px}.navbtn{padding:9px 10px;margin:2px 0;font-size:14px}.topbar{padding:10px 24px}main{max-width:1280px;padding:24px}.footer{padding:12px 24px}.home-intro{padding:26px 0 24px}.home-intro h1{font-size:clamp(34px,4.5vw,58px);max-width:800px;margin-top:8px}.home-intro p{color:var(--muted);font-size:17px}.home-modules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.home-tile{text-align:left;border:0;border-radius:19px;padding:23px;min-height:230px;display:flex;flex-direction:column;align-items:stretch;gap:12px;background:#102542;color:white;box-shadow:0 10px 20px #10254212;transition:transform .15s}.home-tile:nth-child(2){background:#115c4c}.home-tile:nth-child(3){background:#214b81}.home-tile:hover{transform:translateY(-3px)}.tile-top{display:flex;align-items:center;justify-content:space-between;color:#dce6f0;font-weight:700}.tile-icon{display:grid;place-items:center;background:#ffffff21;border:1px solid #ffffff33;width:48px;height:48px;border-radius:14px;font-size:28px}.home-tile strong{font-size:24px;line-height:1.2;letter-spacing:-.03em}.home-tile small{font-size:12px;color:#d9e6ee}.tile-link{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff35;padding-top:13px;font-weight:750;color:white}.tile-link b{font-size:20px}.quickbar{margin-top:18px;background:white;border:1px solid var(--line);padding:15px;border-radius:15px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.quick-progress{min-width:125px;flex:1;max-width:220px;margin-right:auto}.quick-progress small{display:block;color:var(--muted)}.quick-progress b{font-size:15px}.quick-progress .progress{margin-top:5px}.compact-head{padding:8px 0 16px;border-bottom:1px solid var(--line);margin-bottom:16px}.compact-head h1{font-size:clamp(27px,3.4vw,40px);margin:4px 0 12px}.compact-head p{color:var(--muted)}.compact-head .actions{margin-top:12px}.detailhero{padding:20px;border-radius:14px}.detailhero h1{font-size:clamp(25px,3vw,36px)}.section{margin:20px 0 10px}.section h2{font-size:22px}.card{padding:15px}.prompt{max-height:420px;overflow:auto}.source-lab textarea#srcText{min-height:100px;height:130px}#approvedData{height:130px}#manageInput{height:125px}.fold{margin-top:14px}.primary-path{margin:8px 0 12px}.game-gallery{gap:16px}.gamecard{padding:12px;overflow:hidden}.gamecard p{font-size:13px;margin:0;color:var(--muted)}.gamecard h3{margin:0;font-size:19px}.game-cover{height:116px;border-radius:11px;display:flex;align-items:center;justify-content:space-between;padding:15px;background:linear-gradient(140deg,var(--theme,#183b64),#102542);color:white}.game-cover span{font-size:50px;filter:drop-shadow(0 4px 10px #0003)}.game-cover small{font-size:11px;font-weight:800;letter-spacing:.1em;color:#fff}.theme-quiz{--theme:#92480d}.theme-wheel{--theme:#713aa0}.theme-cross{--theme:#254b81}.theme-memory{--theme:#286eaa}.theme-match{--theme:#087b6a}.theme-escape{--theme:#9b5a16}.stage{border:1px solid #cbd5e1;box-shadow:0 8px 30px #10254212;padding:20px;overflow:hidden}.stagehead{background:linear-gradient(130deg,var(--theme,#28466b),#102542);border-radius:12px;padding:12px 14px;color:white}.game-live{font-size:11px;font-weight:800;letter-spacing:.1em;color:#fff}.stagehead .btn{background:#ffffff16;border-color:#ffffff55;color:white}.stage .qchoices .choice{min-height:70px;border:2px solid #dbe4ef;border-radius:13px;background:#f5f8fb;font-size:16px}.stage .choice.good,.stage .choice.matched{background:#dff6e8;border-color:#169966}.stage .choice.bad{background:#ffe8e5;border-color:#d04e42}.stage .choice.selected{border-color:var(--orange);background:#fff1e5}.stage .choice:disabled{opacity:1}.stage .memory button{min-height:94px;background:linear-gradient(145deg,var(--theme),#132b46);border:1px solid #ffffff40;font-size:21px}.stage .memory button.open{background:#edf3fa;color:#102542}.stage .memory button.matched{background:#d9f4e5;color:#155f43;opacity:1}.win-stars{color:#bd750c;font-size:42px;letter-spacing:5px}.streak5{background:#fff1df;color:#8c430b}.mission-dots{display:flex;justify-content:center;gap:7px;margin:10px 0}.mission-dots span{display:grid;place-items:center;background:#eef3f8;width:32px;height:32px;border-radius:50%;font-weight:800}.mission-dots span.cleared{background:#d7f2df;color:#166440}.review5{text-align:left;margin-top:15px}.stage .feedback{border-left:3px solid var(--theme);text-align:left}.stage .wordcells span{border:1px solid #cbd5e1}.stage #secretInput5{max-width:160px}.stage .chip{font-size:13px}.stage .gamecenter{padding:8px}.stage .wheelwrap{max-width:270px}.stage .gamecenter h3{font-size:20px}.stage .choice:not(:disabled):hover{border-color:var(--theme)}.gamecard .btn{width:100%}.presentation .shell{grid-template-columns:1fr}
+@media(max-width:900px){.shell{grid-template-columns:190px minmax(0,1fr)}.home-modules{grid-template-columns:repeat(3,minmax(0,1fr))}.home-tile{padding:16px;min-height:205px}.home-tile strong{font-size:20px}}@media(max-width:620px){main{padding:14px}.home-intro{padding:12px 0 16px}.home-intro h1{font-size:32px}.home-modules{grid-template-columns:1fr;gap:9px}.home-tile{min-height:0;padding:13px 16px;display:grid;grid-template-columns:44px 1fr 22px;gap:4px 12px;align-items:center}.tile-top{grid-column:1;grid-row:1/3}.tile-top>span:last-child{display:none}.tile-icon{width:44px;height:44px;font-size:24px}.home-tile strong{grid-column:2;grid-row:1;font-size:18px}.home-tile small{grid-column:2;grid-row:2;font-size:11px}.tile-link{grid-column:3;grid-row:1/3;font-size:0;border:0;margin:0;padding:0}.tile-link b{font-size:24px}.quickbar{padding:10px;gap:6px;margin-top:12px}.quick-progress{max-width:none;flex:1 1 100%}.quickbar .btn{font-size:12px;padding:8px 9px;flex:1 1 40%}.game-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gamecard h3{font-size:16px}.game-cover{height:85px;padding:9px;flex-direction:column;align-items:flex-start;gap:2px}.game-cover span{font-size:30px}.game-cover small{font-size:9px}.stage{padding:12px}.stage .memory button{min-height:62px;font-size:15px}.stage .qchoices .choice{min-height:54px}.topbar{padding:10px 12px}.topbar strong{font-size:14px}.topbar small{font-size:11px}.topbar .btn.sm{padding:7px 8px;font-size:11px}.stagehead{padding:9px}.compact-head .actions{gap:5px}.card{padding:12px}.stage .wheelwrap{max-width:230px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+ .game-prompt-panel summary{font-weight:750;cursor:pointer}.game-prompt-panel>.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.game-prompt-panel .card{padding:12px}.door-map{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 18px}.door{min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid #d2dce8;border-radius:12px;background:#eef2f7;color:#52647c}.door span{font-size:25px}.door.current{border:2px solid #e2a45d;background:#fff1d9;color:#8b4708}.door.cleared{background:#e4f6eb;border-color:#8bccaa;color:#166440}.door small{font-size:11px}.theme-quiz.stage{background:radial-gradient(ellipse at 100% 0%,#fff4e7 0%,transparent 45%),white}.stage .qchoices .choice{position:relative;box-shadow:0 3px 0 #dbe4ef;padding:18px}.stage .qchoices .choice:not(:disabled):hover{transform:translateY(-1px)}.stage .choice.good,.stage .choice.bad{box-shadow:none}.stage .feedback{animation:feedbackIn .22s ease-out}@keyframes feedbackIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}@media(max-width:620px){.game-prompt-panel>.grid{grid-template-columns:1fr}.door-map{gap:7px}.door{min-height:83px}.stage .qchoices .choice{padding:12px}}@media(max-width:700px){.shell{display:block}.sidebar:not(.open){visibility:hidden;pointer-events:none;box-shadow:none}.sidebar.open{visibility:visible;pointer-events:auto}}@media(min-width:701px) and (max-width:900px){.home-tile{min-height:190px;padding:12px}.home-tile strong{font-size:18px}.topbar{padding:10px 15px}}
+
+.prompt-disclosure > summary{cursor:pointer;padding:8px 0;font-weight:600}.prompt-disclosure > summary:focus-visible{outline:2px solid #F37022;outline-offset:3px;border-radius:4px}
+.shared6{display:flex;align-items:center;justify-content:space-between;gap:12px;background:white;border:1px solid var(--line);border-left:4px solid #f37022;border-radius:12px;padding:12px 15px;margin:0 0 14px}.shared6>div{min-width:0}.shared6 small,.shared6 b{display:block;overflow-wrap:anywhere}.shared6 small{font-size:11px;letter-spacing:.08em;color:var(--muted);font-weight:800}.shared6 b{font-size:15px}.shared6 .btn{flex-shrink:0}.samplelist6{max-height:520px;overflow:auto}.sample6{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:#fff;border:0;border-bottom:1px solid var(--line);padding:12px 6px;color:inherit;cursor:pointer}.sample6:hover{background:#fff4e7}.sample6 small{display:block;color:var(--muted);margin-top:3px}.recommend6{margin:12px 0}.recommend6 .actions{margin:6px 0}#file6{max-width:100%}#outline6{width:100%;margin-top:8px}@media(max-width:620px){.shared6{padding:10px;gap:7px}.shared6 b{font-size:13px}.shared6 .btn{font-size:12px}.samplelist6{max-height:260px}}
+</style></head><body><div class="shell"><aside class="sidebar" id="sidebar"><div class="brand"><div class="mark">AI</div><div><strong>AI WORKSHOP</strong><small>THPT FPT QUY NHƠN</small></div></div><div class="navlabel">Workshop</div><nav id="nav"><button class="navbtn" data-go="home"><span class="navnum">⌂</span>Tổng quan</button><button class="navbtn" data-go="library"><span class="navnum">HL</span>Học liệu dùng chung</button><div class="navlabel">Chuyên đề</div><button class="navbtn" data-go="slide"><span class="navnum">01</span>AI thiết kế slide</button><button class="navbtn" data-go="game"><span class="navnum">02</span>AI tạo mini game</button><button class="navbtn" data-go="manage"><span class="navnum">03</span>AI quản lý đào tạo</button><div class="navlabel">Tài nguyên</div><button class="navbtn" data-go="games"><span class="navnum">06</span>Mini game lab</button><button class="navbtn" data-go="prompts"><span class="navnum">P</span>Kho prompt</button><button class="navbtn" data-go="practice"><span class="navnum">✓</span>Phiếu thực hành</button><button class="navbtn" data-go="documents"><span class="navnum">VB</span>Văn bản & công văn</button><button class="navbtn" data-go="resources"><span class="navnum">↓</span>Tài liệu & công cụ</button><button class="navbtn" data-go="share"><span class="navnum">QR</span>Chia sẻ workshop</button></nav><div class="bottom"><span style="color:#f9ab75">Phiên bản 6.0</span></div></aside><div><header class="topbar"><div class="actions"><button class="btn mobilemenu" id="menu" aria-label="Mở menu">☰</button><div><strong>AI Workshop</strong><small id="crumb">Hoạt động kết nối giáo viên THCS</small></div></div><div class="actions"><button class="btn sm" id="present">Trình chiếu</button><button class="btn sm primary" data-go="share">Chia sẻ QR</button></div></header><main id="main"></main><footer class="footer">THPT FPT Quy Nhơn · AI Workshop</footer></div></div><div class="toast hidden" id="toast" role="status"></div><script>
+'use strict';
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lesson='TOÁN 7 – TỈ LỆ THỨC (học liệu tự biên soạn)\nTỉ lệ thức là đẳng thức của hai tỉ số a/b = c/d (b và d khác 0). Khi đó ad = bc. Ngược lại, nếu ad = bc và b,d khác 0 thì a/b = c/d. Ví dụ 2/3 = 4/6 vì 2×6 = 3×4 = 12. Tìm x: 2/5 = x/15 ⇒ 5x = 30 ⇒ x = 6. Tình huống: 3 quyển vở cùng loại giá 18.000 đồng, 5 quyển giá 30.000 đồng, giả sử đơn giá không đổi. Mục tiêu: nhận biết, kiểm tra bằng tích chéo, tìm giá trị chưa biết, vận dụng đơn giản.';
+const csv='Lop,SiSo,TB_Truoc,TB_Sau,ThamGia_pct,CanHoTro\n7A,32,6.3,7.4,94,6\n7B,30,6.6,7.2,90,8\n7C,34,6.0,7.1,88,9\n7D,31,6.8,7.8,97,4';
+const tools={chat:['ChatGPT','https://chatgpt.com/'],gemini:['Gemini','https://gemini.google.com/'],gamma:['Gamma AI','https://gamma.app/'],genspark:['Genspark AI Slides','https://www.genspark.ai/'],studio:['Google AI Studio','https://aistudio.google.com/'],canvas:['Gemini Canvas','https://gemini.google.com/'],canva:['Canva AI','https://www.canva.com/'],kahoot:['Kahoot!','https://create.kahoot.it/'],play:['Kahoot! tham gia','https://kahoot.it/'],sheets:['Google Sheets','https://sheets.google.com/']};
+const demos=[
+{id:1,cat:'slide',title:'Từ học liệu đến kịch bản bài giảng',desc:'Phân tích mục tiêu và tạo 5 slide có hoạt động học tập.',tools:['chat','gemini'],input:lesson,prompt:'Bạn là giáo viên Toán THCS và chuyên gia thiết kế học liệu. Dựa duy nhất vào học liệu dưới đây, hãy thiết kế 5 slide cho Toán 7 – Tỉ lệ thức: 1. Khởi động bằng tình huống mua vở; 2. Khái niệm; 3. Tính chất tích chéo; 4. Ví dụ tìm x; 5. Luyện tập và vận dụng. Mỗi slide có tiêu đề ngắn, tối đa 3 ý, gợi ý minh họa, câu hỏi tương tác và lời dẫn giáo viên. Kiểm tra mẫu số khác 0, đáp án và phép tính. Nếu thiếu dữ kiện, đánh dấu cần xác minh.\n\n'+lesson,steps:['Mở ChatGPT hoặc Gemini; dán học liệu tự biên soạn và prompt.','Yêu cầu AI tạo cấu trúc 5 slide.','Đối chiếu định nghĩa, điều kiện và phép tính; yêu cầu sửa một điểm chưa phù hợp.'],out:'Dàn ý 5 slide, mỗi slide có hoạt động kiểm tra hiểu bài.',practice:'Thay môn, lớp, nội dung nguồn và mục tiêu để tạo dàn ý của bài mình.',check:['Đúng mục tiêu và kiến thức','Có câu hỏi tương tác','Không thêm dữ kiện không có căn cứ'],fallback:'Dùng dàn ý mẫu ở mục Sản phẩm minh họa.'},
+{id:2,cat:'slide',title:'Tạo bài trình chiếu từ dàn ý',desc:'Chuyển bản nháp đã kiểm chứng thành học liệu trình chiếu.',tools:['gamma','canva'],input:'Dàn ý 5 slide đã kiểm tra ở Demo 01. Mẫu dự phòng: Khởi động – 3 quyển vở giá 18.000đ; Khái niệm – a/b=c/d; Tích chéo – ad=bc; Ví dụ – x=6; Vận dụng – 5 quyển vở giá 30.000đ.',prompt:'Tạo bài trình chiếu 5 slide tiếng Việt dành cho học sinh lớp 7 từ dàn ý bên dưới. Giữ nguyên các số liệu và công thức; không thêm kiến thức ngoài nguồn. Phong cách sáng, chữ lớn, tỉ lệ 16:9; mỗi slide một thông điệp và một câu hỏi. Dùng sơ đồ hoặc hình minh họa trực quan thay cho đoạn văn dài. Dàn ý: [DÁN DÀN Ý ĐÃ DUYỆT TỪ DEMO 01].',steps:['Mở Gamma và chọn tạo bài trình chiếu từ nội dung có sẵn (Paste/Import hoặc Agent tùy giao diện).','Dán dàn ý; yêu cầu 5 slide, chọn chủ đề thiết kế, tạo bản nháp.','Kiểm tra công thức, chữ và hình; chỉnh một slide trực tiếp. Nếu tài khoản hỗ trợ, xuất PPTX/PDF hoặc lưu liên kết.'],out:'Bộ 5 slide trình chiếu có thể chỉnh sửa.',practice:'Dùng dàn ý của mình để tạo hoặc hoàn thiện tối thiểu một slide.',check:['Không mất công thức','Mỗi slide một ý chính','Đủ tương phản và chữ dễ đọc'],fallback:'Mở slide minh họa offline ở bên dưới.'},
+{id:3,cat:'slide',title:'Tạo infographic và học liệu trực quan',desc:'Biến một khái niệm thành sơ đồ dễ nhớ.',tools:['canva','chat'],input:'Công thức a/b=c/d ⇔ ad=bc với b,d≠0; ví dụ 2/3=4/6.',prompt:'Thiết kế infographic giáo dục tiếng Việt cho Toán 7: TÍCH CHÉO TRONG TỈ LỆ THỨC. Bố cục ngang 16:9, nền sáng, 2 màu nhấn, chữ lớn. Thể hiện hai phân số 2/3 và 4/6, hai đường chéo minh họa 2×6 và 3×4, kết quả đều bằng 12. Ghi điều kiện mẫu khác 0. Không thêm số liệu hoặc chi tiết trang trí làm khó đọc. Nếu AI tạo hình viết sai chữ, để trống phần chữ cho giáo viên chèn thủ công.',steps:['Mở Canva hoặc công cụ tạo hình được phép dùng; dán yêu cầu.','Tạo bố cục, kiểm tra chữ và phép tính; sửa chữ thủ công nếu cần.','Chèn hình vào slide và đặt một câu hỏi: Hai tích chéo bằng nhau có ý nghĩa gì?'],out:'Một infographic hoặc sơ đồ minh họa tích chéo.',practice:'Tạo sơ đồ, hình minh họa hoặc infographic cho một ý khó trong môn mình.',check:['Phép tính đúng','Hình phục vụ mục tiêu','Nguồn hình được phép sử dụng'],fallback:'Dùng sơ đồ SVG minh họa trong website.'},
+{id:4,cat:'game',title:'Từ nội dung bài học đến quiz',desc:'Tạo ngân hàng câu hỏi rồi đưa vào nền tảng tương tác.',tools:['chat','kahoot','play'],input:lesson,prompt:'Dựa trên học liệu dưới đây, tạo 5 câu trắc nghiệm Toán 7: 2 nhận biết, 2 thông hiểu, 1 vận dụng. Mỗi câu có 4 lựa chọn, đúng một đáp án, giải thích ngắn, tránh phương án trùng nghĩa. Trả về bảng gồm Câu hỏi | A | B | C | D | Đáp án | Giải thích. Tự kiểm phép tính và điều kiện mẫu số.\n\n'+lesson,steps:['Dán prompt vào AI; nhận 5 câu hỏi và rà soát đáp án.','Mở Kahoot! Creator, nhập câu hỏi đã duyệt hoặc dùng tính năng AI nếu tài khoản có quyền.','Lưu và chạy thử; nếu dùng chế độ live, chia sẻ PIN do Kahoot! cung cấp.'],out:'Quiz 5 câu đúng kiến thức, có phản hồi.',practice:'Viết thêm 2 câu thuộc môn của mình và kiểm đáp án với đồng nghiệp.',check:['Duy nhất một đáp án đúng','Độ khó phù hợp','Có giải thích'],fallback:'Chơi quiz offline trong Mini game lab; không cần tài khoản.'},
+{id:5,cat:'game',title:'Vibe Coding – tạo website mini game',desc:'Dùng ngôn ngữ tự nhiên yêu cầu AI viết một game HTML.',tools:['chat','gemini'],input:'Bộ 5 câu hỏi đã duyệt. Mẫu JSON ở Mini game lab → Tạo quiz riêng.',prompt:'Bạn là chuyên gia phát triển học liệu tương tác và lập trình web. Hãy tạo một mini game trắc nghiệm Toán 7 với 5 câu hỏi từ bộ câu hỏi tôi cung cấp. Mỗi câu có bốn lựa chọn, một đáp án đúng. Yêu cầu: màn hình bắt đầu, tiến độ, điểm số, giải thích đúng/sai, kết quả, nút chơi lại; tối ưu màn hình điện thoại, điều khiển bằng bàn phím, chữ dễ đọc. Trả về duy nhất một file index.html chứa HTML/CSS/JS, chạy offline, không dùng thư viện ngoài, không thu thập dữ liệu cá nhân. Không tự thay đổi đáp án. Sau khi sinh mã, hãy kiểm tra luồng từ bắt đầu đến chơi lại. Dữ liệu: [DÁN BỘ CÂU HỎI ĐÃ DUYỆT].',steps:['Dán prompt và bộ câu hỏi vào AI có khả năng tạo mã.','Sao chép mã vào file index.html bằng trình soạn thảo, mở trong trình duyệt hoặc dùng chế độ preview nếu có.','Kiểm thử đúng/sai, điểm, chơi lại và màn hình điện thoại. Yêu cầu AI sửa một điểm giao diện.','Mở Mini game lab và tạo quiz riêng bằng dữ liệu mẫu; xuất file HTML độc lập.'],out:'Một mini game HTML độc lập; có thể triển khai lên hosting tĩnh.',practice:'Thay dữ liệu trong trình tạo quiz, chơi thử và xuất file.',check:['Điểm không cộng trùng','Phản hồi đúng/sai chính xác','Nút chơi lại hoạt động','Không gửi thông tin học sinh'],fallback:'Website này có sẵn 6 game và trình tạo quiz không cần AI trực tuyến.'},
+{id:6,cat:'manage',title:'AI hỗ trợ công tác chuyên môn',desc:'Từ mục tiêu bài học đến kế hoạch và ma trận câu hỏi.',tools:['chat','gemini'],input:'Mục tiêu Toán 7 – Tỉ lệ thức: nhận biết; kiểm tra tích chéo; tìm x; vận dụng đơn giản. Mẫu kiểm tra 10 phút, 5 câu trắc nghiệm, mỗi câu 2 điểm.',prompt:'Đóng vai trò trợ lý tổ chuyên môn THCS. Từ mục tiêu Toán 7 – Tỉ lệ thức, xây dựng kế hoạch dạy học 45 phút gồm khởi động, hình thành kiến thức, luyện tập và vận dụng; nêu thời lượng, nhiệm vụ học sinh và cách đánh giá. Tiếp theo lập ma trận minh họa bài kiểm tra 10 phút gồm 5 câu trắc nghiệm, 2 nhận biết, 2 thông hiểu, 1 vận dụng, mỗi câu 2 điểm. Tổng 10 điểm, 100%. Tạo bảng và kiểm tổng số câu/điểm. Đây là bản nháp minh họa, không tự khẳng định là mẫu chính thức của Bộ GDĐT; giáo viên phải đối chiếu quy định và kế hoạch của trường.',steps:['Dán mục tiêu và prompt; yêu cầu AI trả về bảng.','Kiểm tra tổng thời lượng 45 phút, tổng 5 câu, 10 điểm, 100%.','Đề nghị sửa một nhiệm vụ cho phù hợp đối tượng học sinh.'],out:'Kế hoạch bài dạy và ma trận kiểm tra minh họa.',practice:'Tạo một kế hoạch hoặc ma trận nháp theo môn học của mình.',check:['Đúng tổng thời lượng','Đúng số câu và điểm','Đối chiếu biểu mẫu nhà trường'],fallback:'Dùng bảng ma trận mẫu trong website.'},
+{id:7,cat:'manage',title:'Phân tích Excel và tạo báo cáo',desc:'Từ bảng giả lập đến biểu đồ, nhận xét và kế hoạch hỗ trợ.',tools:['chat','gemini','sheets'],input:csv,prompt:'Bạn là trợ lý phân tích dữ liệu giáo dục. Dữ liệu sau là giả lập. Tính tổng sĩ số, điểm trung bình trước/sau có trọng số theo sĩ số, chênh lệch, tổng số cần hỗ trợ. So sánh lớp bằng bảng và biểu đồ. Đề xuất 2 biện pháp hỗ trợ trong 2 tuần có người phụ trách và chỉ số theo dõi. Tách quan sát khỏi giả thuyết; không suy luận nguyên nhân hay năng lực cá nhân. Không tạo số liệu mới. Ghi công thức để giáo viên kiểm tra.\n\n'+csv,steps:['Tải CSV mẫu hoặc sao chép bảng giả lập vào AI.','Yêu cầu phân tích; đối chiếu tổng số và trung bình có trọng số với dashboard bên dưới.','Yêu cầu viết báo cáo 150–200 từ và đề xuất hỗ trợ 2 tuần; kiểm tra những nhận định chưa có bằng chứng.'],out:'Dashboard, báo cáo và hai đề xuất hỗ trợ có thể kiểm chứng.',practice:'Chọn 1 lớp trong dữ liệu mẫu, nêu 2 quan sát và 1 hành động trong 2 tuần.',check:['Không dùng dữ liệu thật','Công thức có trọng số','Không suy luận quan hệ nhân quả'],fallback:'Dashboard offline có số liệu tính trực tiếp; không giả vờ là phản hồi AI trực tuyến.'},
+{id:8,cat:'manage',title:'Case study – FSchool Event Pass',desc:'Từ bài toán quản lý sự kiện đến ứng dụng số.',tools:['chat'],input:'Bài toán: theo dõi học sinh trải nghiệm gian hàng; giáo viên chỉ xác nhận gian hàng được phân công; BTC theo dõi tiến độ. Dữ liệu minh họa độc lập, không dùng tài khoản thật.',prompt:'Đóng vai trò phân tích nghiệp vụ hệ thống giáo dục. Thiết kế một hộ chiếu sự kiện số: vai trò học sinh, giáo viên theo gian hàng, BTC; mô tả luồng xác nhận hoàn thành, cấu trúc dữ liệu, phân quyền, trạng thái và tiêu chí kiểm thử. Yêu cầu tối thiểu dữ liệu cá nhân, tránh ghi nhận trùng, xác thực quyền ở backend, có nhật ký thay đổi và phương án khi mạng yếu. Chỉ lập thiết kế và mẫu thử, không tuyên bố hệ thống đã vận hành.',steps:['Nêu ngắn gọn bài toán quản lý.','Mở bản thử nghiệm FSchool Event Pass nếu đã được cấp quyền, hoặc dùng mô phỏng offline ở dưới.','Cho thấy luồng giáo viên xác nhận → học sinh nhận dấu → BTC xem tiến độ; phân biệt mô phỏng với sản phẩm thật.'],out:'Minh họa quy trình số hóa và vai trò AI trong phân tích, lập trình, kiểm thử.',practice:'Mô tả một tác vụ quản lý lặp lại và viết prompt phân tích nghiệp vụ tương tự.',check:['Không lộ URL/tài khoản riêng tư','Phân biệt bản mô phỏng và sản phẩm thật','Không nhận số liệu thử nghiệm là vận hành thật'],fallback:'Dùng mô phỏng Event Pass không có backend trong website.'}
+];
+const questions=[{q:'Cặp tỉ số nào lập thành tỉ lệ thức?',o:['2/3 và 4/6','2/3 và 3/4','1/2 và 2/5','4/5 và 5/4'],a:0,e:'Hai tích chéo đều bằng 12.'},{q:'Nếu 3/5 = x/20, x bằng bao nhiêu?',o:['8','10','12','15'],a:2,e:'5x = 60 nên x = 12.'},{q:'Điều kiện để a/b và c/d xác định?',o:['b=d','b,d dương','a,c khác 0','b,d khác 0'],a:3,e:'Không được chia cho 0.'},{q:'Tỉ số nào bằng 6/9?',o:['3/4','2/3','4/5','9/6'],a:1,e:'Chia cả tử và mẫu cho 3.'},{q:'3 quyển vở giá 18.000đ. 5 quyển cùng đơn giá có giá?',o:['24.000đ','27.000đ','30.000đ','36.000đ'],a:2,e:'Một quyển giá 6.000đ; 5 quyển giá 30.000đ.'}];
+const slideExamples=[['Tình huống mở đầu','3 quyển vở = 18.000đ','5 quyển vở cùng loại giá bao nhiêu?'],['Tỉ lệ thức','a/b = c/d (b,d ≠ 0)','Hai tỉ số bằng nhau tạo thành một tỉ lệ thức.'],['Tính chất tích chéo','2 × 6 = 3 × 4 = 12','Vì sao 2/3 = 4/6?'],['Tìm số chưa biết','2/5 = x/15 ⇒ 5x = 30 ⇒ x = 6','Hãy tự kiểm tra bằng cách thay x.'],['Vận dụng','5 × 6.000 = 30.000đ','Giả sử đơn giá không đổi. Nêu một ví dụ khác trong đời sống.']];
+const rows=[['7A',32,6.3,7.4,94,6],['7B',30,6.6,7.2,90,8],['7C',34,6,7.1,88,9],['7D',31,6.8,7.8,97,4]];
+const gameTypes=[['quiz','⚡','Đấu trường tri thức','Chuỗi đúng · Hạng sao · Ôn câu sai'],['wheel','🎡','Vòng quay thử thách','6 nhiệm vụ · Không lặp lượt'],['cross','🔎','Mật mã đặc vụ','Giải manh mối · Nhập từ khóa'],['memory','🪐','Trạm trí nhớ','6 cặp thẻ · Đếm lượt lật'],['match','⚙️','Xưởng kết nối','Ghép nghiệm · Chuỗi chính xác'],['escape','🗝️','Thoát khỏi mê cung','3 cửa khóa · Gợi ý · Huy hiệu']];
+let page='home', done=new Set(), checks={}, slideIndex=0, evRole='student',evStamps=new Set(), gameState={}, toastTimer;try{done=new Set(JSON.parse(localStorage.getItem('aiWorkshopDone')||'[]'));checks=JSON.parse(localStorage.getItem('aiWorkshopChecks')||'{}')}catch(e){};function save(){try{localStorage.setItem('aiWorkshopDone',JSON.stringify([...done]));localStorage.setItem('aiWorkshopChecks',JSON.stringify(checks))}catch(e){}}
+function toast(t){$('toast').textContent=t;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),2600)}
+async function copy(t){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok){toast('Không sao chép được. Hãy chọn và sao chép thủ công.');return}}toast('Đã sao chép')}
+function download(name,text,type='text/plain;charset=utf-8'){const u=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function btn(label,target,cl=''){return `<button class="btn ${cl}" data-go="${target}">${label}</button>`}function toolLinks(keys){return keys.map(k=>`<a class="btn sm" href="${tools[k][1]}" target="_blank" rel="noopener">${tools[k][0]} ↗</a>`).join(' ')}function section(t,s=''){return `<div class="section"><div><h2>${t}</h2>${s?`<p>${s}</p>`:''}</div></div>`}
+function demoCards(ds){return `<div class="list">${ds.map(d=>`<div class="demo-card ${done.has(d.id)?'done':''}"><div class="number">${done.has(d.id)?'✓':String(d.id).padStart(2,'0')}</div><div><h3>${d.title}</h3><p>${d.desc}</p></div>${btn('Mở demo →','demo-'+d.id)}</div>`).join('')}</div>`}
+function home(){return `<div class="home-intro"><div class="eyebrow">KẾT NỐI GIÁO VIÊN THCS</div><h1>Ứng dụng AI trong<br>công tác giảng dạy</h1><p>Khám phá · Thực hành · Sáng tạo</p></div><div class="home-modules">${[['01','▤','AI thiết kế slide','Gamma · Genspark · Canva','slide'],['02','◆','AI tạo mini game','SGK · AI Studio · Gemini · ChatGPT','game'],['03','▥','AI quản lý đào tạo','Công văn · Kế hoạch · Dữ liệu','manage']].map(m=>`<button class="home-tile" data-go="${m[4]}"><span class="tile-top"><span class="tile-icon">${m[1]}</span><span>${m[0]}</span></span><strong>${m[2]}</strong><small>${m[3]}</small><span class="tile-link">Thực hành <b>→</b></span></button>`).join('')}</div><div class="quickbar"><div class="quick-progress"><small>Tiến độ</small><b>${done.size}/8 demo</b><div class="progress"><i style="width:${done.size/8*100}%"></i></div></div>${btn('🎮 Mini Game Lab','games')}${btn('Kho prompt','prompts')}${btn('Tài liệu & công văn','documents')}${btn('Chia sẻ QR','share')}</div>`}
+function modulePage(cat){const x={slide:['01','AI thiết kế slide bài giảng',''],game:['02','AI tạo mini game tương tác',''],manage:['03','AI trong quản lý đào tạo','']}[cat];return `<div class="compact-head"><span class="eyebrow">CHUYÊN ĐỀ ${x[0]}</span><h1>${x[1]}</h1><div class="actions">${cat==='slide'?toolLinks(['chat','gemini','gamma','genspark','canva']):cat==='game'?toolLinks(['studio','canvas','chat']):toolLinks(['chat','gemini'])}${btn('Phiếu thực hành','practice')}</div></div>${cat==='slide'?slideToolHub():cat==='game'?`<div class="actions primary-path">${btn('🎮 Chơi thử mini game','games','primary')}<button class="btn" data-jump="sourceLab5">Tạo game từ SGK ↓</button></div>${sourceLab()}`:manageLab()}${section('Demo thực hành')} ${demoCards(demos.filter(d=>d.cat===cat))}${cat==='manage'?`<details class="card fold"><summary>Kiểm chứng số liệu CSV</summary>${dataLab()}</details>`:''}`}
+function examples(d){if(d.id===1||d.id===2)return `<div id="slidePreview"></div>`;if(d.id===3)return `<div class="miniSlides" style="text-align:center"><div class="eyebrow">TOÁN 7 · TÍCH CHÉO</div><svg viewBox="0 0 420 200" style="width:100%;max-width:500px" role="img" aria-label="Hai tích chéo 2 nhân 6 và 3 nhân 4 bằng 12"><g font-size="40" font-weight="800" text-anchor="middle" fill="#102542"><text x="110" y="62">2</text><text x="110" y="145">3</text><text x="310" y="62">4</text><text x="310" y="145">6</text><text x="210" y="108">=</text></g><path d="M78 85h64m136 0h64" stroke="#102542" stroke-width="4"/><path d="M132 55L288 137" stroke="#f37022" stroke-width="4" stroke-dasharray="7 5"/><path d="M132 137L288 55" stroke="#14875b" stroke-width="4" stroke-dasharray="7 5"/><text x="210" y="183" text-anchor="middle" font-size="17" font-weight="700" fill="#102542">2 × 6 = 3 × 4 = 12</text></svg><p>Mẫu số phải khác 0.</p></div>`;if(d.id===4||d.id===5)return `<p>Thử các trò chơi có sẵn hoặc tự tạo quiz từ JSON.</p><div class="actions" style="margin-top:10px">${btn('Chơi quiz','play-quiz','primary')}${btn('Tạo quiz riêng','builder')}</div>`;if(d.id===6)return `<div class="tablewrap"><table><thead><tr><th>Mức độ</th><th>Số câu</th><th>Điểm</th><th>Tỉ lệ</th></tr></thead><tbody><tr><td>Nhận biết</td><td>2</td><td>4</td><td>40%</td></tr><tr><td>Thông hiểu</td><td>2</td><td>4</td><td>40%</td></tr><tr><td>Vận dụng</td><td>1</td><td>2</td><td>20%</td></tr><tr><th>Tổng</th><th>5</th><th>10</th><th>100%</th></tr></tbody></table></div><p>Kế hoạch 45 phút: Khởi động 5′; hình thành kiến thức 15′; luyện tập 15′; vận dụng 10′.</p>`;if(d.id===7)return dashboard();if(d.id===8)return `<div id="eventSim"></div>`;return ''}
+function demoPage(id){const d=demos.find(x=>x.id===id);if(!d)return home();return `<div class="titleline">${btn('← Chuyên đề',d.cat)}<span class="chip">DEMO ${String(id).padStart(2,'0')} / 08</span></div><div class="detailhero"><div class="eyebrow">MỤC TIÊU TRÌNH DIỄN</div><h1>${d.title}</h1><p>${d.desc}</p></div><div class="detail-grid"><article class="card"><h3>01 · Công cụ sử dụng</h3><div class="actions">${toolLinks(d.tools)}</div>${d.cat==='slide'&&id!==2?`<p class="muted">Công cụ tạo slide (sau khi kiểm chứng nội dung):</p><div class="actions">${toolLinks(['gamma','genspark','canva'])}</div>`:''}<p class="muted">Tính năng và quyền truy cập tùy tài khoản. Mở ở tab mới.</p></article><article class="card"><h3>02 · Sản phẩm đầu ra</h3><p>${d.out}</p></article></div><div class="card" style="margin-bottom:14px"><div class="prompttop"><h3>03 · Dữ liệu đầu vào</h3><div class="actions"><button class="btn sm" data-copy="input-${id}">Sao chép</button><button class="btn sm" data-dl="input-${id}">Tải dữ liệu</button></div></div><details><summary>Xem dữ liệu</summary><div class="prompt">${esc(d.input)}</div></details></div><div class="card" style="margin-bottom:14px"><div class="prompttop"><h3>04 · Prompt dùng trực tiếp</h3><button class="btn primary sm" data-copy="prompt-${id}">Sao chép prompt</button></div><details><summary>Xem prompt đầy đủ</summary><div class="prompt">${esc(d.prompt)}</div></details></div><div class="detail-grid"><article class="card"><h3>05 · Thao tác trình diễn</h3><ol class="steps">${d.steps.map(s=>`<li>${s}</li>`).join('')}</ol></article><article class="card checklist"><h3>06 · Kiểm chứng trước khi dùng</h3>${d.check.map((c,i)=>`<label><input type="checkbox" data-check="${id}-${i}" ${checks[id+'-'+i]?'checked':''}>${c}</label>`).join('')}<div class="note">Dự phòng: ${d.fallback}</div></article></div><div class="card"><div class="prompttop"><h3>07 · Sản phẩm minh họa offline</h3><span class="chip">Mẫu có sẵn · không gọi AI</span></div>${examples(d)}</div>${extrasFor(id)}${id===2?slideToolHub(false).replace('Công cụ tạo slide','Công cụ tạo slide · prompt đối chứng Toán 7'):''}${id===6?legalSection():''}<div class="card" style="margin-top:14px"><h3>08 · Nhiệm vụ cho giáo viên</h3><p>${d.practice}</p><div class="actions" style="margin-top:12px"><button class="btn ${done.has(id)?'':'primary'}" data-done="${id}">${done.has(id)?'✓ Đã hoàn thành (bỏ đánh dấu)':'Đánh dấu đã hoàn thành'}</button>${id<8?btn('Demo tiếp theo →','demo-'+(id+1)):btn('Tổng kết & chia sẻ','share')}</div></div>`}
+function dashboard(){const n=rows.reduce((s,r)=>s+r[1],0),avg=k=>rows.reduce((s,r)=>s+r[1]*r[k],0)/n,fmt=x=>x.toFixed(2).replace('.',',');return `<div class="stats"><div class="stat"><small>Tổng sĩ số</small><b>${n}</b></div><div class="stat"><small>TB trước / sau</small><b>${fmt(avg(2))} / ${fmt(avg(3))}</b></div><div class="stat"><small>Chênh lệch</small><b>+${fmt(avg(3)-avg(2))}</b></div><div class="stat"><small>Cần hỗ trợ</small><b>${rows.reduce((s,r)=>s+r[5],0)}</b></div></div><div class="tablewrap"><table><thead><tr><th>Lớp</th><th>Sĩ số</th><th>TB trước</th><th>TB sau</th><th>Tham gia</th><th>Cần hỗ trợ</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.map((v,i)=>`<td>${v}${i===4?'%':''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><h3 style="margin-top:16px">Điểm trung bình trước và sau (thang 10)</h3><p class="muted">Xám: trước · Cam: sau</p>${rows.map(r=>`<div class="barline"><b>${r[0]}</b><div><div class="barbg"><span style="width:${r[2]*10}%;background:#8ea6bd"></span></div><div class="barbg" style="margin-top:4px"><span style="width:${r[3]*10}%"></span></div></div><small>${r[3].toFixed(1)}</small></div>`).join('')}<div class="note">Dữ liệu giả lập. 7C có tỷ lệ tham gia và điểm sau thấp nhất; cần xem xét bối cảnh trước khi quyết định hỗ trợ. Không kết luận nguyên nhân từ bảng này.</div><button class="btn sm" data-dl="csv">Tải CSV mẫu</button>`}
+function renderSlide(){if(!$('slidePreview'))return;const s=slideExamples[slideIndex];$('slidePreview').innerHTML=`<div class="miniSlides"><span class="eyebrow">TOÁN 7 · SLIDE ${slideIndex+1}/5</span><h2>${s[0]}</h2><div style="font-weight:850;font-size:clamp(24px,4vw,42px);color:#17518a;margin:18px 0">${s[1]}</div><p>${s[2]}</p></div><div class="actions" style="margin-top:12px"><button class="btn sm" data-slide="-1" ${slideIndex===0?'disabled':''}>← Trước</button><button class="btn sm" data-slide="1" ${slideIndex===4?'disabled':''}>Tiếp →</button></div>`}
+function renderEvent(){if(!$('eventSim'))return;const booths=['Robot','STEM','AI'];$('eventSim').innerHTML=`<div class="note">Mô phỏng offline độc lập. Không kết nối hệ thống FSchool Event Pass thật, không dùng dữ liệu thật, không triển khai phân quyền backend.</div><div class="actions">${[['student','Học sinh'],['teacher','Giáo viên'],['admin','BTC']].map(x=>`<button class="btn ${evRole===x[0]?'dark':''}" data-role="${x[0]}">${x[1]}</button>`).join('')}</div>${evRole==='student'?`<h3 style="margin-top:14px">Hộ chiếu trải nghiệm · HS-DEMO</h3><div class="grid">${booths.map(b=>`<div class="card" style="text-align:center"><div style="font-size:28px;color:${evStamps.has(b)?'#14875b':'#9bacbd'}">${evStamps.has(b)?'✓':'◯'}</div><b>${b}</b><p>${evStamps.has(b)?'Đã hoàn thành':'Chưa xác nhận'}</p></div>`).join('')}</div>`:evRole==='teacher'?`<h3 style="margin-top:14px">Giáo viên được phân công: Robot</h3><p>Chỉ mô phỏng thao tác xác nhận gian Robot.</p><button class="btn primary" data-stamp="Robot" ${evStamps.has('Robot')?'disabled':''}>${evStamps.has('Robot')?'Đã xác nhận':'Xác nhận HS-DEMO'}</button>`:`<h3 style="margin-top:14px">BTC · Tiến độ ${evStamps.size}/3 gian</h3><div class="progress"><i style="width:${evStamps.size/3*100}%"></i></div><div class="actions" style="margin-top:12px">${booths.map(b=>`<button class="btn sm" data-stamp="${b}" ${evStamps.has(b)?'disabled':''}>Xác nhận ${b}</button>`).join('')}<button class="btn sm" data-event-reset>Đặt lại</button></div>`}`}
+function gamesPage(){return `<div class="compact-head"><span class="eyebrow">MINI GAME LAB</span><h1>Thử thách tri thức</h1><p>6 trò chơi mẫu · Toán 7 · Offline</p><div class="actions">${btn('Tạo quiz riêng','builder','primary')}${btn('Tạo game từ SGK','game')}</div></div><div class="grid game-gallery">${gameTypes.map((g,i)=>`<article class="card gamecard theme-${g[0]}"><div class="game-cover"><span>${g[1]}</span><small>LEVEL ${String(i+1).padStart(2,'0')}</small></div><h3>${g[2]}</h3><p>${g[3]}</p>${btn('Chơi ngay →','play-'+g[0],'primary')}</article>`).join('')}</div>`}
+const eqPairs=[['2/3','4/6'],['1/2','3/6'],['3/5','9/15'],['4/7','8/14'],['5/8','10/16'],['2/5','6/15']];const matchPairs=[['2/5 = x/15','x = 6'],['3/5 = x/20','x = 12'],['4/7 = 8/x','x = 14'],['2/3 = 10/x','x = 15']];const crossClues=[{clue:'Phần trên của phân số (4 chữ).',word:'TUSO',ix:0},{clue:'Kết quả của phép nhân (4 chữ).',word:'TICH',ix:1},{clue:'Phép toán biểu diễn bởi dấu × (4 chữ).',word:'NHAN',ix:0}];const wheelQs=['Nêu định nghĩa tỉ lệ thức.','Kiểm tra 2/3 = 4/6.','Tìm x: 2/5 = x/15.','Nêu điều kiện mẫu số.','Rút gọn 6/9.','3 vở giá 18.000đ, 5 vở giá?'];const wheelAns=['Hai tỉ số bằng nhau.','Hai tích chéo bằng 12.','x = 6.','Mẫu số khác 0.','2/3.','30.000đ (đơn giá không đổi).'];const escapes=[{q:'2/5 = x/15. Mật mã thứ nhất là x.',a:'6',hint:'2 × 15 = 5x.'},{q:'3/5 = x/20. Mật mã thứ hai là x.',a:'12',hint:'3 × 20 = 5x.'},{q:'4/7 = 8/x. Mật mã thứ ba là x.',a:'14',hint:'4x = 7 × 8.'}];const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};let customQs=questions,customTitle='Quiz của tôi';function startGame(type){gameState={type,qi:0,sel:-1,score:0,rotation:0,spinning:false,picked:-1,reveal:false,flips:[],matched:[],attempts:0,locked:false,left:-1,right:-1,pairs:[],cross:[],crossGuess:[],escIndex:0,codes:[],msg:'',used:[],history:[],streak:0,bestStreak:0,misses:0,hints:0,secretDone:false,secretGuess:''};if(type==='memory')gameState.deck=shuffle(eqPairs.flatMap((p,i)=>p.map(t=>({t,id:i}))));if(type==='match')gameState.rightOrder=shuffle(matchPairs.map((p,i)=>i));renderGame()}
+function gamePage(type){const name=type==='custom'?customTitle:(gameTypes.find(g=>g[0]===type)||[])[2];return `<div class="titleline">${btn('← Mini Game Lab','games')}${type==='custom'?btn('Chỉnh quiz','builder'):''}</div><div class="compact-head"><span class="eyebrow">${type==='custom'?'QUIZ CỦA BẠN':'THỬ THÁCH · TOÁN 7'}</span><h1>${esc(name)}</h1></div><div id="gameStage" class="stage theme-${type==='custom'?'quiz':type}"></div>${type!=='custom'?gamePlatformCards(type):''}`}
+function renderGame(){const el=$('gameStage');if(!el)return;const g=gameState,t=g.type;let body=`<div class="stagehead"><span class="game-live">● THỬ THÁCH ĐANG MỞ</span><button class="btn sm" data-restart>↺ Chơi lại</button></div>`;if(t==='quiz'||t==='custom'){const qs=t==='custom'?customQs:questions;if(g.qi>=qs.length){body+=`<div class="gamecenter"><div class="win-stars">${g.score===qs.length?"★★★":g.score/qs.length>=.6?"★★☆":"★☆☆"}</div><h2>${g.score}/${qs.length} câu đúng</h2><p>${Math.round(100*g.score/qs.length)} điểm · Chuỗi tốt nhất ${g.bestStreak}</p>${g.history.some(x=>!x.ok)?`<details class="review5"><summary>Ôn lại câu sai (${g.history.filter(x=>!x.ok).length})</summary>${g.history.filter(x=>!x.ok).map(x=>`<div class="feedback"><b>${esc(x.q)}</b><p>Đã chọn: ${esc(x.choice)} · Đúng: ${esc(x.right)}</p><p>${esc(x.e)}</p></div>`).join('')}</details>`:"<p>Hoàn thành xuất sắc!</p>"}</div>`}else{const q=qs[g.qi];body+=`<div class="actions"><span class="chip">${g.qi/qs.length<.34?'KHỞI ĐỘNG':g.qi/qs.length<.67?'TĂNG TỐC':'VỀ ĐÍCH'}</span><span class="chip">Câu ${g.qi+1}/${qs.length}</span><span class="chip green">${g.score} đúng</span><span class="chip streak5">🔥 Chuỗi ${g.streak}</span></div><div class="progress" style="margin:12px 0"><i style="width:${(g.qi+(g.sel!==-1?1:0))/qs.length*100}%"></i></div><h2>${esc(q.q)}</h2><div class="qchoices">${q.o.map((o,i)=>`<button class="choice ${g.sel!==-1?(i===q.a?'good':i===g.sel?'bad':''):''}" data-answer="${i}" ${g.sel!==-1?'disabled':''}>${'ABCD'[i]}. ${esc(o)}</button>`).join('')}</div>${g.sel!==-1?`<div class="feedback"><b>${g.sel===q.a?'✓ Chính xác!':'Chưa đúng. Đáp án: '+'ABCD'[q.a]}</b><p>${esc(q.e)}</p></div><button class="btn primary" data-qnext>${g.qi===qs.length-1?'Xem kết quả':'Câu tiếp theo →'}</button>`:''}`}}else if(t==='wheel'){body+=`<div class="gamecenter"><h3>${g.used.length}/6 nhiệm vụ</h3><div class="mission-dots">${wheelQs.map((_,i)=>`<span class="${g.used.includes(i)?'cleared':''}">${i+1}</span>`).join('')}</div><div class="wheelwrap"><div class="pointer">▼</div><canvas id="wheel" width="400" height="400" aria-label="Vòng quay 6 câu hỏi"></canvas></div><button class="btn primary" data-spin ${g.spinning||g.used.length===6||g.picked>=0&&!g.reveal?'disabled':''}>${g.used.length===6?'Đã quay đủ 6 lượt':'Quay vòng'}</button>${g.picked>=0?`<div class="feedback"><b>${esc(wheelQs[g.picked])}</b><p>${g.reveal?esc(wheelAns[g.picked]):'Hãy trả lời trước khi xem đáp án.'}</p>${g.reveal?(g.used.length===6?' <b>✓ Hoàn thành 6 nhiệm vụ</b>':''):'<button class="btn sm" data-reveal>Xem đáp án</button>'}</div>`:''}</div>`}else if(t==='memory'){body+=`<h3>${g.matched.length/2}/6 cặp · ${g.attempts} lượt</h3><p class="muted">Lật hai thẻ có tỉ số bằng nhau.</p><div class="memory">${g.deck.map((c,i)=>`<button aria-label="Thẻ ${i+1}${g.flips.includes(i)||g.matched.includes(i)?': '+c.t:''}" class="${g.flips.includes(i)?'open':''} ${g.matched.includes(i)?'matched':''}" data-flip="${i}" ${g.locked||g.flips.includes(i)||g.matched.includes(i)?'disabled':''}>${g.flips.includes(i)||g.matched.includes(i)?c.t:'?'}</button>`).join('')}</div>${g.matched.length===12?`<div class="feedback">🏅 Hoàn thành trong ${g.attempts} lượt! ${g.attempts<=8?'Trí nhớ siêu hạng!':'Thử lại để cải thiện kỷ lục.'}</div>`:''}`}else if(t==='match'){body+=`<h3>Ghép bài toán ở bên trái với nghiệm ở bên phải</h3><p>${g.pairs.length}/4 cặp · Chuỗi ${g.streak} · ${g.misses} lần sai.</p><div class="matchgrid"><div>${matchPairs.map((p,i)=>`<button class="choice ${g.pairs.includes(i)?'matched':g.left===i?'selected':''}" data-left="${i}" ${g.pairs.includes(i)?'disabled':''}>${p[0]}</button>`).join('')}</div><div>${g.rightOrder.map(i=>`<button class="choice ${g.pairs.includes(i)?'matched':g.right===i?'selected':''}" data-right="${i}" ${g.pairs.includes(i)?'disabled':''}>${matchPairs[i][1]}</button>`).join('')}</div></div>${g.msg?`<div class="feedback">${esc(g.msg)}</div>`:''}${g.pairs.length===4?`<div class="feedback">🏅 Hoàn thành · Chuỗi tốt nhất ${g.bestStreak}/4</div>`:''}`}else if(t==='cross'){body+=`<h3>Giải hàng ngang để tìm từ khóa</h3><p>Nhập không dấu, không khoảng trắng. Ô cam tạo ra từ khóa (3 chữ).</p>${crossClues.map((c,i)=>`<div class="card" style="margin-top:10px"><b>${i+1}. ${c.clue}</b><div class="wordcells">${c.word.split('').map((x,j)=>`<span class="${c.ix===j?'secret':''}">${g.cross.includes(i)?x:'·'}</span>`).join('')}</div><div class="crossrow"><input class="input" id="cross-${i}" aria-label="Đáp án hàng ${i+1}" value="${esc(g.crossGuess[i]||'')}" ${g.cross.includes(i)?'disabled':''}><button class="btn sm" data-cross="${i}" ${g.cross.includes(i)?'disabled':''}>${g.cross.includes(i)?'✓ Đúng':'Kiểm tra'}</button></div></div>`).join('')}${g.msg?`<div class="feedback">${esc(g.msg)}</div>`:''}${g.cross.length===3?`<div class="feedback">${g.secretDone?'🏅 Đã giải mật mã!':`<b>Nhập mật mã 3 chữ từ các ô cam</b><div class="actions"><input class="input" id="secretInput5" value="${esc(g.secretGuess)}" aria-label="Mật mã cuối"><button class="btn primary" data-secret5>Mở khóa</button></div>`} </div>`:''}`}else if(t==='escape'){body+=`<div class="door-map">${[0,1,2].map(i=>`<div class="door ${i<g.escIndex?'cleared':i===g.escIndex?'current':''}"><span>${i<g.escIndex?'✓':'🔒'}</span><b>Cửa ${i+1}</b><small>${i<g.escIndex?'Đã mở':i===g.escIndex?'Đang giải':'Chờ mở'}</small></div>`).join('')}</div>${g.escIndex===3?`<div class="gamecenter"><div style="font-size:50px">🎉</div><h2>Kho báu đã mở!</h2><p>Mã: ${g.codes.join(' – ')} · ${g.hints} gợi ý · ${g.misses} lần sai</p><div class="win-stars">${g.hints===0&&g.misses===0?'★★★':g.misses<=2?'★★☆':'★☆☆'}</div></div>`:`<h2 style="margin-top:18px">${esc(escapes[g.escIndex].q)}</h2><div class="field"><label for="escAnswer">Nhập mật mã · ${g.hints} gợi ý · ${g.misses} lần sai</label><input class="input" id="escAnswer" inputmode="numeric" autocomplete="off"></div><div class="actions"><button class="btn primary" data-escape>Thử mở khóa</button><button class="btn" data-hint>Gợi ý</button></div>${g.msg?`<div class="feedback">${esc(g.msg)}</div>`:''}`}`}el.innerHTML=body;if(t==='wheel')drawWheel()}
+function drawWheel(){const c=$('wheel');if(!c)return;const ctx=c.getContext('2d'),r=184,center=200,colors=['#f37022','#14875b','#326fa9','#7d57a5','#e5a923','#176c7b'];ctx.clearRect(0,0,400,400);for(let i=0;i<6;i++){let a=-Math.PI/2+gameState.rotation+i*Math.PI/3;ctx.beginPath();ctx.moveTo(center,center);ctx.arc(center,center,r,a,a+Math.PI/3);ctx.closePath();ctx.fillStyle=gameState.used.includes(i)?'#64748b':colors[i];ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();ctx.save();ctx.translate(center,center);ctx.rotate(a+Math.PI/6);ctx.fillStyle='#fff';ctx.font='bold 22px system-ui';ctx.textAlign='center';ctx.fillText('Câu '+(i+1),r*.67,7);ctx.restore()}ctx.beginPath();ctx.arc(center,center,28,0,Math.PI*2);ctx.fillStyle='#fff';ctx.fill();ctx.fillStyle='#102542';ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillText('AI',center,center+5)}
+function spin(){const g=gameState;if(g.spinning||g.used.length===6||(g.picked>=0&&!g.reveal))return;const remaining=[0,1,2,3,4,5].filter(i=>!g.used.includes(i)),picked=remaining[Math.floor(Math.random()*remaining.length)],tau=Math.PI*2,target=((-(picked+.5)*tau/6)%tau+tau)%tau,start=g.rotation,delta=4*tau+((target-start)%tau+tau)%tau;g.spinning=true;g.picked=-1;g.reveal=false;renderGame();let ts=performance.now();function frame(now){if(gameState!==g||page!=='play-wheel')return;const p=Math.min(1,(now-ts)/1500);g.rotation=start+delta*(1-(1-p)**3);drawWheel();if(p<1)requestAnimationFrame(frame);else{g.picked=picked;g.used.push(picked);g.spinning=false;renderGame()}}requestAnimationFrame(frame)}
+function builder(){return `<div class="detailhero"><div class="eyebrow">TẠO QUIZ RIÊNG</div><h1>Biến bộ câu hỏi thành trò chơi</h1><p>Không cần tài khoản. AI có thể giúp tạo JSON; bạn kiểm tra và đưa dữ liệu vào công cụ.</p></div><div class="card"><h3>Prompt tạo dữ liệu quiz</h3><div class="prompt" id="builderPrompt">Tạo 5 câu hỏi trắc nghiệm cho [môn/lớp/chủ đề]. Trả về duy nhất mảng JSON, mỗi phần tử có q (câu hỏi), o (mảng 4 lựa chọn), a (chỉ số đáp án đúng 0–3), e (giải thích). Chỉ một phương án đúng. Không dùng dữ liệu cá nhân. Kiểm chứng đáp án.</div><button class="btn sm" data-copy="builder">Sao chép prompt</button><div class="field"><label for="quizTitle">Tên trò chơi</label><input class="input" id="quizTitle" value="${esc(customTitle)}" maxlength="100"></div><div class="field"><label for="quizJSON">Dữ liệu JSON (1–30 câu)</label><textarea id="quizJSON" rows="14" spellcheck="false">${esc(JSON.stringify(customQs,null,2))}</textarea></div><div id="builderError" role="alert" class="muted"></div><div class="actions"><button class="btn primary" data-build="play">Kiểm tra & chơi thử</button><button class="btn" data-build="export">Xuất quiz HTML</button><button class="btn" data-build="reset">Khôi phục mẫu</button></div><p class="muted">Công cụ kiểm tra cấu trúc, không tự kiểm chứng tính đúng đắn của kiến thức.</p></div>`}
+function parseBuilder(){const title=$('quizTitle').value.trim()||'Quiz của tôi';let qs;try{qs=JSON.parse($('quizJSON').value);if(!Array.isArray(qs)||!qs.length||qs.length>30)throw Error('Cần 1–30 câu hỏi.');for(let i=0;i<qs.length;i++){const q=qs[i];if(!q||typeof q.q!=='string'||!q.q.trim()||!Array.isArray(q.o)||q.o.length!==4||q.o.some(o=>typeof o!=='string'||!o.trim())||new Set(q.o.map(o=>o.trim().toLowerCase())).size!==4||!Number.isInteger(q.a)||q.a<0||q.a>3||typeof q.e!=='string'||!q.e.trim())throw Error('Câu '+(i+1)+': cần q, 4 lựa chọn khác nhau, a là 0–3 và e là giải thích.')}customQs=qs.map(({q,o,a,e})=>({q,o,a,e}));customTitle=title;return true}catch(e){$('builderError').textContent='Lỗi: '+e.message;return false}}
+function quizExport(){const data=JSON.stringify({title:customTitle,qs:customQs}).replace(/</g,'\\u003c');return `<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz học tập</title><style>body{font:16px/1.6 system-ui;background:#eef3f8;color:#102542;margin:0;padding:20px}main{max-width:740px;margin:auto;background:white;padding:24px;border-radius:18px}button{display:block;width:100%;text-align:left;font:inherit;color:#102542;margin:10px 0;padding:14px;border:1px solid #c4d3e4;border-radius:10px;background:#f4f8fc;cursor:pointer}button:disabled{opacity:.8}.good{background:#d9f4e5}.bad{background:#ffe7e3}.next{background:#102542;color:white;text-align:center}</style><main><h1 id="title"></h1><div id="box"></div></main><script>const D=${data};let i=0,s=0;const box=document.getElementById('box');document.getElementById('title').textContent=D.title;function render(){box.replaceChildren();if(i===D.qs.length){const p=document.createElement('h2');p.textContent='Kết quả: '+s+'/'+D.qs.length;box.append(p);const b=document.createElement('button');b.textContent='Chơi lại';b.onclick=()=>{i=0;s=0;render()};box.append(b);return}const q=D.qs[i],h=document.createElement('h2');h.textContent=(i+1)+'/'+D.qs.length+' · '+q.q;box.append(h);const bs=q.o.map((o,j)=>{const b=document.createElement('button');b.textContent='ABCD'[j]+'. '+o;b.onclick=()=>{bs.forEach((x,k)=>{x.disabled=true;if(k===q.a)x.className='good';else if(k===j)x.className='bad'});if(j===q.a)s++;const p=document.createElement('p');p.textContent=(j===q.a?'Chính xác! ':'Chưa đúng. ')+q.e;box.append(p);const n=document.createElement('button');n.textContent='Tiếp theo';n.className='next';n.onclick=()=>{i++;render()};box.append(n)};box.append(b);return b})}render();<\/script></html>`}
+const taskRows=[['p1','','Thiết kế bài giảng','Chọn bài học, xác định mục tiêu, dùng prompt 01/02.','Dàn ý 5 slide và ít nhất 1 slide hoàn chỉnh.'],['p2','','Mini game','Chơi ít nhất một game; tạo JSON bằng AI hoặc sửa bộ mẫu.','Một quiz có ít nhất 2 câu đã kiểm chứng.'],['p3','','Quản lý đào tạo','Chọn kế hoạch, ma trận, phân tích dữ liệu hoặc quy trình số.','Hai quan sát, một hành động hoặc bản nháp quy trình.']];
+function practice(){return `<div class="detailhero"><div class="eyebrow">PHIẾU THỰC HÀNH</div><h1>Phiếu thực hành giáo viên</h1><p>Hoàn thành theo cá nhân hoặc nhóm nhỏ. Nội dung ghi chú chỉ lưu trong trình duyệt hiện tại.</p></div><div class="list">${taskRows.map(r=>`<div class="card"><div class="actions"><h3>${r[2]}</h3></div><p>${r[3]}</p><p><b>Đầu ra:</b> ${r[4]}</p><div class="field"><label for="${r[0]}">Ý tưởng, sản phẩm hoặc liên kết của tôi (không ghi thông tin học sinh)</label><textarea id="${r[0]}" data-note="${r[0]}" placeholder="Ghi kết quả thực hành…">${esc(getNote(r[0]))}</textarea></div><label><input type="checkbox" data-check="task-${r[0]}" ${checks['task-'+r[0]]?'checked':''}> Tôi đã kiểm chứng đầu ra</label></div>`).join('')}<div class="card"><h3>Cam kết sau workshop</h3><div class="field"><label for="exit">Một việc sẽ thử trong 7 ngày và tiêu chí đánh giá</label><textarea id="exit" data-note="exit">${esc(getNote('exit'))}</textarea></div><button class="btn primary" data-dl="practice">Tải phiếu của tôi (.txt)</button></div></div>`}
+function getNote(id){try{return localStorage.getItem('aiw-note-'+id)||''}catch(e){return ''}}function setNote(id,v){try{localStorage.setItem('aiw-note-'+id,v)}catch(e){}}
+function prompts(){return `<div class="detailhero"><div class="eyebrow">PROMPT LIBRARY</div><h1>Kho prompt thực chiến</h1><p>Chọn prompt theo chuyên đề, thay dữ liệu bằng nội dung môn học của mình và kiểm chứng.</p></div><input class="input" id="promptSearch" placeholder="Tìm prompt: slide, quiz, Excel…" aria-label="Tìm prompt"><div class="filterbar">${[['all','Tất cả'],['slide','Slide'],['game','Mini game'],['manage','Quản lý']].map(x=>`<button class="btn sm" data-filter="${x[0]}">${x[1]}</button>`).join('')}<button class="btn sm primary" data-dl="prompts">Tải tất cả prompt</button></div><div id="promptList" class="list"></div>`}
+let promptFilter='all';function renderPrompts(){if(!$('promptList'))return;let term=$('promptSearch').value.toLowerCase();const xs=extraPrompts.filter(x=>(promptFilter==='all'||x.cat===promptFilter)&&(`${x.title} ${x.prompt}`.toLowerCase().includes(term)));const ds=demos.filter(d=>(promptFilter==='all'||d.cat===promptFilter)&&(`${d.title} ${d.prompt}`.toLowerCase().includes(term)));$('promptList').innerHTML=(ds.length||xs.length)?ds.map(d=>`<div class="card"><div class="prompttop"><h3>${String(d.id).padStart(2,'0')} · ${d.title}</h3><button class="btn sm primary" data-copy="prompt-${d.id}">Sao chép</button></div><details class="prompt-disclosure"><summary>Xem prompt đầy đủ</summary><div class="prompt">${esc(d.prompt)}</div></details><div style="margin-top:9px">${btn('Chi tiết demo','demo-'+d.id,'sm')}</div></div>`).join('')+xs.map(extraCard).join(''):'<div class="card">Không tìm thấy prompt phù hợp.</div>';document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('dark',b.dataset.filter===promptFilter))}
+function resources(){const rs=[['lesson','Học liệu Toán 7','Tài liệu tự biên soạn, dùng cho demo xuyên suốt.','TXT'],['csv','Dữ liệu đào tạo giả lập','4 lớp, 127 học sinh; không chứa dữ liệu thật.','CSV'],['questions','Ngân hàng 5 câu hỏi','Dữ liệu JSON dùng trong quiz builder.','JSON'],['prompts','Bộ prompt chi tiết','Prompt demo, theo nền tảng, trò chơi và văn bản.','TXT'],['guide','Hướng dẫn thực hành các demo','Dữ liệu, prompt, thao tác, đầu ra và kiểm chứng.','TXT'],['slides','Dàn ý slide minh họa','5 slide mẫu Toán 7.','TXT'],['check','Checklist trước buổi tập huấn','Tài khoản, thiết bị, đường dẫn và bản dự phòng.','TXT']];return `<div class="detailhero"><div class="eyebrow">TÀI NGUYÊN</div><h1>Tải học liệu & mở công cụ</h1><p>Học liệu mẫu tải trực tiếp; văn bản gốc mở qua Drive. Công cụ AI trực tuyến cần Internet và tài khoản.</p></div><div class="list">${rs.map(r=>`<div class="resource"><span class="chip">${r[3]}</span><div><b>${r[1]}</b><p>${r[2]}</p></div><button class="btn sm" data-dl="${r[0]}">Tải xuống</button></div>`).join('')}</div>${legalSection()}${section('Công cụ trực tuyến') }<div class="card"><div class="actions">${toolLinks(Object.keys(tools))}</div><p class="muted">Tính năng AI, giới hạn người chơi và khả năng xuất file phụ thuộc tài khoản/gói. Kiểm tra trước ngày tổ chức.</p><p><a href="https://help.gamma.app/en/articles/7838093-how-do-i-create-a-new-presentation-document-or-webpage-in-gamma" target="_blank" rel="noopener">Hướng dẫn Gamma</a> · <a href="https://www.genspark.ai/helpcenter/ai-slides" target="_blank" rel="noopener">Genspark AI Slides</a> · <a href="https://ai.google.dev/gemini-api/docs/aistudio-build-mode" target="_blank" rel="noopener">Google AI Studio Build</a> · <a href="https://support.google.com/gemini/answer/16047321" target="_blank" rel="noopener">Gemini Canvas</a> · <a href="https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt" target="_blank" rel="noopener">ChatGPT code blocks</a> · <a href="https://www.canva.com/vi_vn/help/using-magic-presentations/" target="_blank" rel="noopener">Hướng dẫn Canva AI</a> · <a href="https://support.kahoot.com/hc/en-us/articles/17152945038355-How-to-use-Kahoot-AI-tools" target="_blank" rel="noopener">Hướng dẫn Kahoot AI</a></p></div>`}
+function sharePage(){let link='';if(/^https?:$/.test(location.protocol)&&!['localhost','127.0.0.1'].includes(location.hostname)){link=location.origin+location.pathname+location.search}return `<div class="detailhero"><div class="eyebrow">MỘT ĐƯỜNG DẪN · TOÀN BỘ WORKSHOP</div><h1>Chia sẻ bằng mã QR</h1><p>Mỗi giáo viên truy cập cùng một website trên điện thoại, lựa chọn demo và thực hành độc lập.</p></div><div class="card qrpanel"><div><h3>Đường dẫn công khai sau khi triển khai</h3><p>Nhập URL HTTPS mà thiết bị của giáo viên có thể truy cập. Không dùng đường dẫn file://, localhost hoặc đường dẫn tải trong ChatGPT.</p><div class="field"><label for="shareUrl">URL website</label><input class="input" id="shareUrl" type="url" value="${esc(link)}" placeholder="https://ten-workshop.example.com/"></div><div class="actions"><button class="btn primary" data-qr>Tạo mã QR</button><button class="btn" data-copy="share">Sao chép link</button><button class="btn" data-qrdownload disabled id="qrSave">Tải QR PNG</button></div><p id="qrStatus" class="muted" role="status">${link?'URL hiện tại đã được điền; kiểm tra bằng thiết bị khác.':'Chưa có URL công khai. Website cần được đưa lên hosting tĩnh trước.'}</p><div class="note">Cách triển khai: tải ZIP, giải nén, đưa index.html lên hosting tĩnh được nhà trường cho phép (ví dụ GitHub Pages hoặc Netlify). Mở link bằng điện thoại dùng mạng khác, sau đó tạo và tải mã QR. Không cần backend hay khóa API.</div></div><div><canvas id="qrCanvas" class="qrcanvas hidden" aria-label="Mã QR workshop"></canvas><div id="qrPlaceholder" style="border:2px dashed #bfcddd;border-radius:12px;min-height:235px;display:grid;place-items:center;text-align:center;color:#586b80;padding:20px">Mã QR sẽ xuất hiện sau khi nhập URL.</div></div></div>`}
+function validURL(){try{let u=new URL($('shareUrl').value.trim());if(!['https:','http:'].includes(u.protocol)||['localhost','127.0.0.1','0.0.0.0','[::1]'].includes(u.hostname)||u.username||u.password)throw Error();return u.href}catch(e){$('qrStatus').textContent='Nhập URL http(s) hợp lệ, truy cập được từ thiết bị khác.';return null}}
+function makeQR(){const url=validURL();if(!url)return;try{const q=new QRCode(-1,1);q.addData(url);q.make();const n=q.getModuleCount(),cell=8,c=$('qrCanvas');c.width=c.height=(n+8)*cell;const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#000';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))ctx.fillRect((x+4)*cell,(y+4)*cell,cell,cell);c.classList.remove('hidden');$('qrPlaceholder').classList.add('hidden');$('qrSave').disabled=false;$('qrStatus').textContent='Mã QR đã tạo. Hãy quét thử bằng điện thoại để xác nhận quyền truy cập.'}catch(e){$('qrStatus').textContent='Không tạo được QR; hãy thử URL ngắn hơn.'}}
+
+function go(p){if(location.hash.slice(1)===p){render(p)}else location.hash=p}function render(p){let html;if(p==='home')html=home();else if(['slide','game','manage'].includes(p))html=modulePage(p);else if(/^demo-[1-8]$/.test(p)){slideIndex=0;html=demoPage(Number(p.slice(5)))}else if(p==='games')html=gamesPage();else if(p.startsWith('play-')&&[...gameTypes.map(g=>g[0]),'custom'].includes(p.slice(5)))html=gamePage(p.slice(5));else if(p==='builder')html=builder();else if(p==='prompts')html=prompts();else if(p==='practice')html=practice();else if(p==='documents')html=`<div class="detailhero"><div class="eyebrow">TÀI LIỆU CĂN CỨ</div><h1>Văn bản & công văn</h1><p>Mở tài liệu gốc, đối chiếu phạm vi, tải lên AI trước khi dùng prompt.</p></div>${legalSection()}${section('Phiếu prompt áp dụng văn bản') }<div class="list">${extraPrompts.filter(x=>x.id.startsWith('legal-')).map(extraCard).join('')}</div>`;else if(p==='resources')html=resources();else if(p==='share')html=sharePage();else{p='home';html=home()}page=p;$('main').innerHTML=html;$('sidebar').classList.remove('open');const navPage=p.startsWith('demo-')?demos[Number(p.slice(5))-1].cat:p.startsWith('play-')||p==='builder'?'games':p;document.querySelectorAll('.navbtn').forEach(b=>{b.classList.toggle('active',b.dataset.go===navPage);if(b.dataset.go===navPage)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('crumb').textContent=p.startsWith('demo-')?'Demo '+p.slice(5):document.querySelector('.navbtn.active')?.lastChild?.textContent.trim()||'Hoạt động kết nối giáo viên THCS';if(p.startsWith('play-'))startGame(p.slice(5));if(p==='prompts'){promptFilter='all';renderPrompts()}renderSlide();renderEvent();if(p==='share'&&$('shareUrl').value)makeQR();window.scrollTo(0,0)}
+function getDownload(k){if(k.startsWith('game-platform:')){const [,id,tool]=k.split(':');const g=gameSpecific.find(x=>x[0]===id);return g&&tools[tool]?[id+'-'+tool+'-prompt.txt',gamePrompt(g,tools[tool][0])]:null;}if(k.startsWith('extra:')){const x=extraPrompts.find(x=>x.id===k.slice(6));return x?[x.id+'-prompt.txt',x.prompt]:null;}if(k==='lesson')return ['hoc-lieu-toan-7.txt',lesson];if(k==='csv')return ['du-lieu-gia-lap.csv','\ufeff'+csv,'text/csv;charset=utf-8'];if(k==='questions')return ['cau-hoi-quiz.json',JSON.stringify(questions,null,2),'application/json'];if(k==='prompts')return ['prompt-workshop-v4.txt',[...demos.map(d=>`DEMO ${d.id} – ${d.title}\n${d.prompt}`),...extraPrompts.map(x=>`${x.title}\n${x.prompt}`)].join('\n\n------------------\n\n')];if(k==='slides')return ['5-slide-mau.txt',slideExamples.map((s,i)=>`SLIDE ${i+1}\n${s.join('\n')}`).join('\n\n')];if(k==='guide')return ['huong-dan-demo.txt','AI WORKSHOP – THPT FPT QUY NHƠN\n\n'+demos.map(d=>`DEMO ${d.id} – ${d.title}\nCông cụ: ${d.tools.map(t=>tools[t][0]+' '+tools[t][1]).join('; ')}\nDữ liệu: ${d.input}\nPrompt: ${d.prompt}\nThao tác:\n${d.steps.map((s,i)=>`${i+1}. ${s}`).join('\n')}\nĐầu ra: ${d.out}\nKiểm chứng: ${d.check.join('; ')}\nDự phòng: ${d.fallback}\nThực hành: ${d.practice}`).join('\n\n')];if(k==='check')return ['checklist.txt','[ ] Tài khoản ChatGPT/Gemini/Gamma/Canva/Kahoot đã đăng nhập và kiểm tra quyền\n[ ] Máy chiếu và Wi-Fi dự phòng\n[ ] Học liệu có quyền sử dụng\n[ ] Dữ liệu giả lập, không có dữ liệu cá nhân\n[ ] Quiz đã kiểm đáp án\n[ ] File HTML offline dự phòng\n[ ] Link công khai thử trên điện thoại và QR quét được\n[ ] Event Pass bản thử nghiệm được cấp quyền hoặc dùng mô phỏng\n[ ] Tập dượt các demo'];if(k==='practice')return ['phieu-thuc-hanh.txt',taskRows.map(r=>r[2]+'\n'+getNote(r[0])).join('\n\n')+'\n\nCam kết:\n'+getNote('exit')];if(k.startsWith('input-')){let d=demos[Number(k.slice(6))-1];return d.id===7?getDownload('csv'):[`demo-${d.id}-du-lieu.txt`,d.input]}return null}
+function copyValue(k){if(k.startsWith('game-platform:')){const [,id,tool]=k.split(':');const g=gameSpecific.find(x=>x[0]===id);if(g&&tools[tool])copy(gamePrompt(g,tools[tool][0]));return;}if(k.startsWith('extra:')){const x=extraPrompts.find(x=>x.id===k.slice(6));if(x)copy(x.prompt);return;}if(k==='share'){const u=validURL();if(u)copy(u);return}if(k==='builder')return copy($('builderPrompt').textContent);if(k==='warmup')return copy('Từ học liệu sau, hãy thiết kế một hoạt động khởi động 3 phút, có câu hỏi gợi mở và đáp án kiểm chứng được. '+lesson);let [type,id]=k.split('-'),d=demos[Number(id)-1];if(d)copy(type==='prompt'?d.prompt:d.input)}
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').replace(/\s/g,'').toUpperCase()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;if(d.go){go(d.go);return}if(d.copy){copyValue(d.copy);return}if(d.dl){const x=getDownload(d.dl);if(x)download(...x);return}if(d.done){let id=Number(d.done);done.has(id)?done.delete(id):done.add(id);save();b.textContent=done.has(id)?'✓ Đã hoàn thành (bỏ đánh dấu)':'Đánh dấu đã hoàn thành';b.classList.toggle('primary',!done.has(id));toast(done.has(id)?'Đã cập nhật tiến độ':'Đã bỏ đánh dấu');return}if(d.slide){slideIndex=Math.max(0,Math.min(4,slideIndex+Number(d.slide)));renderSlide();return}if(d.role){evRole=d.role;renderEvent();return}if(d.stamp){evStamps.add(d.stamp);renderEvent();return}if('eventReset'in d){evStamps.clear();renderEvent();return}if(d.filter){promptFilter=d.filter;renderPrompts();return}if('qr'in d){makeQR();return}if('qrdownload'in d){let a=document.createElement('a');a.href=$('qrCanvas').toDataURL('image/png');a.download='QR-AI-Workshop.png';a.click();return}if(d.build){if(d.build==='reset'){customQs=questions;customTitle='Quiz của tôi';render('builder');return}if(!parseBuilder())return;if(d.build==='play')go('play-custom');else download('mini-game.html',quizExport(),'text/html;charset=utf-8');return}const g=gameState;if('restart'in d){startGame(g.type);return}if(d.answer!==undefined&&g.sel===-1){const q=(g.type==='custom'?customQs:questions)[g.qi];g.sel=Number(d.answer);g.history.push({q:q.q,choice:q.o[g.sel],right:q.o[q.a],e:q.e,ok:g.sel===q.a});if(g.sel===q.a){g.score++;g.streak++;g.bestStreak=Math.max(g.bestStreak,g.streak)}else g.streak=0;renderGame();return}if('qnext'in d){g.qi++;g.sel=-1;renderGame();return}if('spin'in d){spin();return}if('reveal'in d){g.reveal=true;renderGame();return}if(d.flip!==undefined&&!g.locked){let i=Number(d.flip);g.flips.push(i);if(g.flips.length===2){g.attempts++;let [a,b]=g.flips;if(g.deck[a].id===g.deck[b].id){g.matched.push(a,b);g.flips=[];renderGame()}else{g.locked=true;renderGame();setTimeout(()=>{if(gameState!==g)return;g.flips=[];g.locked=false;renderGame()},900)}}else renderGame();return}if(d.left!==undefined||d.right!==undefined){if(d.left!==undefined)g.left=Number(d.left);else g.right=Number(d.right);if(g.left>=0&&g.right>=0){if(g.left===g.right){g.pairs.push(g.left);g.streak++;g.bestStreak=Math.max(g.bestStreak,g.streak);g.msg='✓ Ghép đúng!'}else {g.misses++;g.streak=0;g.msg='Chưa đúng, hãy thử lại.'}g.left=-1;g.right=-1}renderGame();return}if(d.cross!==undefined){let i=Number(d.cross);crossClues.forEach((c,j)=>{let f=$('cross-'+j);if(f)g.crossGuess[j]=f.value});if(norm(g.crossGuess[i])===crossClues[i].word){g.cross.push(i);g.msg='✓ Chính xác!'}else g.msg='Chưa đúng. Gợi ý: '+crossClues[i].word.length+' chữ.';renderGame();return}if('secret5'in d){g.secretGuess=$('secretInput5').value;g.secretDone=norm(g.secretGuess)===crossClues.map(c=>c.word[c.ix]).join('');g.msg=g.secretDone?'✓ Mật mã chính xác!':'Mật mã chưa đúng.';renderGame();return}if('escape'in d){let v=$('escAnswer').value.trim();if(v===escapes[g.escIndex].a){g.codes.push(v);g.escIndex++;g.msg='✓ Đã mở cửa!'}else {g.misses++;g.msg='Chưa chính xác, thử lại nhé.'}renderGame();return}if('hint'in d){g.hints++;g.msg=escapes[g.escIndex].hint;renderGame();return}});
+document.addEventListener('change',e=>{if(e.target.dataset.check){checks[e.target.dataset.check]=e.target.checked;save()}});document.addEventListener('input',e=>{if(e.target.id==='promptSearch')renderPrompts();if(e.target.dataset.note)setNote(e.target.dataset.note,e.target.value);if(e.target.id==='shareUrl'){$('qrSave').disabled=true;$('qrCanvas').classList.add('hidden');$('qrPlaceholder').classList.remove('hidden');$('qrStatus').textContent='Đường dẫn đã thay đổi. Tạo lại mã QR.'}});
+$('menu').onclick=()=>$('sidebar').classList.toggle('open');$('present').onclick=()=>{const on=document.body.classList.toggle('presentation');$('present').textContent=on?'Thoát trình chiếu':'Trình chiếu'};window.addEventListener('hashchange',()=>render(location.hash.slice(1)||'home'));
+
+const docFolder='https://drive.google.com/drive/u/0/folders/1YGUd1h7WupYWICOO6tXt3acugWniTT--';
+const documents=[
+ ['Công văn 3456/BGDĐT-GDPT','Triển khai khung năng lực số cho học sinh phổ thông và học viên GDTX (nội dung đã đối chiếu phần trích xuất).','https://drive.google.com/file/d/1_Ir-U4_7iqbg2DLgsG9uTi6JRVFDWc0C/view'],
+ ['Công văn 5588/BGDĐT-GDPT','Tệp gốc trong thư mục; cần đọc và xác định phạm vi áp dụng trước khi sử dụng.','https://drive.google.com/file/d/1mK9JheswMsSh-woyOII4-20al3pmCK5l/view'],
+ ['Công văn 6206/BGDĐT-GDPT','Tệp gốc trong thư mục; cần đọc và xác định phạm vi áp dụng trước khi sử dụng.','https://drive.google.com/file/d/1IR22z6slFtFZI0Hl16WxH4FE0CSuOCmk/view'],
+ ['Quyết định 2422/QĐ-BGDĐT','Tệp quyết định gốc; đối chiếu bản ký và phụ lục.','https://drive.google.com/file/d/1wFV8RuZHuwsafmq2YDngcijHSoGsJzl2/view'],
+ ['Phụ lục Quyết định 2422','Khung nội dung giáo dục AI cho học sinh phổ thông: tư duy lấy con người làm trung tâm, đạo đức AI, kĩ thuật và ứng dụng AI, thiết kế hệ thống AI.','https://drive.google.com/file/d/1oF8gm-gNIZzU6nWQwcSeysjFLsrQVgOl/view'],
+ ['Tài liệu hướng dẫn giáo dục AI cấp THCS','Thư mục học liệu cấp THCS.','https://drive.google.com/drive/folders/14C7I09NXaujhkWJZOcH9ZQBDRMcQiXqT'],
+ ['Tài liệu năng lực số và an toàn mạng THCS','Thư mục tài liệu tập huấn cấp THCS.','https://drive.google.com/drive/folders/17uiRk6BcEXKCtP2WM4JLO0qnzyc0Nv6p']
+];
+const legalGuard=`NGUỒN VÀ CĂN CỨ (nếu nhiệm vụ cần đối chiếu văn bản):
+- Tôi sẽ tải lên bản PDF chính thức được phép sử dụng, trong thư mục ${docFolder}. Chọn văn bản phù hợp mục đích; không mặc định mọi văn bản đều áp dụng.
+- Đọc bản gốc và phụ lục; lập bảng: số/ký hiệu, ngày ban hành, phạm vi, yêu cầu liên quan, trang/mục, cách áp dụng. Không bịa trích dẫn, số hiệu, mã năng lực hoặc yêu cầu cần đạt. Nếu PDF không đọc được hoặc thiếu, ghi “chưa xác minh” và đề nghị cung cấp lại. Không coi liên kết Drive là nội dung đã đọc.
+- Đối chiếu yêu cầu cần đạt môn học, khối lớp và kế hoạch của trường. Nếu có tích hợp năng lực số/AI, chỉ chọn nội dung thực sự phù hợp, ghi bằng chứng học sinh thực hiện và nguồn. Không tự coi việc giáo viên dùng AI là học sinh đạt năng lực AI.
+- Công văn 3456: tham chiếu triển khai khung năng lực số; QĐ 2422 và phụ lục: tham chiếu khung giáo dục AI. Kiểm tra văn bản 5588, 6206 theo bản gốc trước khi viện dẫn. Không coi bộ tài liệu này thay cho văn bản hiện hành khác của trường/Bộ.`;
+const slidePlan=`VAI TRÒ: Giáo viên THCS và chuyên gia thiết kế bài học tích cực.
+BỐI CẢNH: Môn [Toán], lớp [7], chủ đề [Tỉ lệ thức], thời lượng tiết [45 phút], đối tượng [mức độ hỗn hợp], thiết bị [máy chiếu, bảng].
+DỮ LIỆU: Học liệu tự biên soạn bên dưới; thay bằng SGK, yêu cầu cần đạt và kế hoạch giáo dục được phép sử dụng.
+NHIỆM VỤ:
+1. Tóm tắt kiến thức cốt lõi, điều kiện áp dụng và 2 lỗi sai thường gặp. Xác định 3 mục tiêu quan sát được (nhận biết, giải thích, vận dụng).
+2. Lập tiến trình khởi động – hình thành kiến thức – luyện tập – vận dụng; mỗi hoạt động có mục tiêu, nhiệm vụ, cách tổ chức, sản phẩm và tiêu chí đánh giá. Tổng thời lượng đúng thời lượng tiết.
+3. Thiết kế 5 slide: tình huống mua vở, khái niệm, tích chéo, ví dụ tìm x, luyện tập/vận dụng. Mỗi slide: tiêu đề, nội dung trên màn hình tối đa 3 ý, hình/sơ đồ, câu hỏi, đáp án, lời dẫn, hoạt động của HS.
+4. Đề xuất 1 phương án phân hóa và 1 câu exit ticket có đáp án.
+ĐẦU RA: Bảng tiến trình, bảng slide, danh sách lỗi cần sửa, bảng tự kiểm.
+RÀNG BUỘC: Không tự bổ sung dữ liệu, kiểm tra mẫu số khác 0, phép tính, độ phù hợp lứa tuổi; không đưa dữ liệu cá nhân. Nếu thiếu yêu cầu cần đạt chính thức, đánh dấu cần GV đối chiếu.
+${legalGuard}
+HỌC LIỆU MẪU:\n${lesson}`;
+const deckBase=`VAI TRÒ: Nhà thiết kế slide giáo dục THCS.
+ĐẦU VÀO: [Dán dàn ý 5 slide đã được giáo viên kiểm chứng từ Demo 01]. Nếu chưa có, dùng học liệu dưới đây.
+MỤC TIÊU: Học sinh nhận biết tỉ lệ thức, giải thích tích chéo và vận dụng tìm x.
+CẤU TRÚC: 5 trang theo thứ tự khởi động – khái niệm – tính chất – ví dụ – luyện tập. Mỗi trang một ý chính, tối đa 3 dòng nội dung, câu hỏi gợi mở. Đặt đáp án trong ghi chú hoặc khu vực riêng, không làm lộ ngay khi học sinh trả lời.
+THIẾT KẾ: 16:9, nền sáng, tương phản cao, bảng màu navy/cam/xanh, chữ lớn, nhất quán, ưu tiên sơ đồ phân số và hình mua vở; không dùng ảnh trang trí không liên quan. Không đặt chữ quan trọng lên ảnh.
+KIỂM CHỨNG: Giữ nguyên số liệu, công thức, điều kiện b,d khác 0; không tự bịa trích dẫn hoặc logo. Kiểm tra lỗi tiếng Việt, chữ tràn, công thức hiển thị sai.
+ĐẦU RA: 5 slide có thể chỉnh sửa; nếu tài khoản hỗ trợ xuất PPTX/PDF thì xuất sau khi duyệt.\n${lesson}`;
+const gameData=JSON.stringify(questions,null,2);
+const gameCommon=`VAI TRÒ: Chuyên gia thiết kế trò chơi giáo dục và lập trình front-end.
+BỐI CẢNH: [Toán 7 – Tỉ lệ thức]; thay môn/lớp/chủ đề và câu hỏi đã được GV kiểm chứng. Chơi cá nhân trên máy chiếu hoặc điện thoại, tiếng Việt.
+YÊU CẦU CHUNG: Màn hình bắt đầu có luật chơi; tiến độ; phản hồi ngay sau thao tác, giải thích sư phạm; tổng kết, nút chơi lại. Không yêu cầu tên/email, không gửi dữ liệu, không API key, không backend. Giao diện hiện đại, nút lớn, font dễ đọc, responsive từ 360px; hỗ trợ bàn phím, trạng thái đúng/sai có chữ và màu; không tự phát âm thanh. Dữ liệu câu hỏi tách riêng để GV dễ thay. Không đổi đáp án đã duyệt.
+KIỂM THỬ: Kiểm tra luồng bắt đầu → chơi → đúng/sai → kết quả → chơi lại; không cộng điểm nhiều lần; không vỡ giao diện khi chữ dài; kiểm thử trên điện thoại; kiểm tra không gọi mạng/không thu dữ liệu. Nêu rõ kiểm thử đã thực hiện và điều chưa kiểm chứng.
+ĐẦU RA: Ưu tiên một file index.html chứa HTML/CSS/JS thuần, chạy offline. Nếu môi trường tạo app dùng framework, tạo bản chạy được trong preview và hướng dẫn xuất/chạy mã nguồn; không giả định có link công khai. Không sử dụng CDN hay khóa API.`;
+const gameSpecific=[
+ ['quiz','Ai là nhà vô địch?','5 câu trắc nghiệm, 4 lựa chọn, một đáp án đúng, mỗi câu đúng 20 điểm, khóa lựa chọn sau khi trả lời, giải thích trước khi sang câu tiếp theo. Kết quả 0–100, hiển thị câu sai để ôn lại.','Dữ liệu JSON đã duyệt (a là chỉ số 0–3):\n'+gameData],
+ ['wheel','Vòng quay may mắn','Vòng quay 6 ô, mỗi ô một câu hỏi. Bấm quay, khóa nút trong lúc quay, kim chỉ đúng ô đã chọn; không lặp câu đã chơi cho đến khi hết 6 ô. Cho xem đáp án theo nút riêng. Nút đặt lại.','Câu mẫu: Định nghĩa tỉ lệ thức? (Hai tỉ số bằng nhau); điều kiện mẫu? (Khác 0); 2/3=4/6? (Đúng); 2/5=x/15? (6); 3/5=x/20? (12); 5 vở giá bao nhiêu nếu 3 vở 18.000đ? (30.000đ).'],
+ ['cross','Ô chữ bí mật','Tạo 3–5 hàng ngang có ô nhập, gợi ý, kiểm đáp án; chuẩn hóa dấu tiếng Việt và khoảng trắng, gợi ý số ký tự; mở khóa từ khóa sau khi giải hết. Từ khóa phải có quy tắc trích chữ thực sự và khớp từng hàng; nếu không, dùng trò giải từ khóa không gọi là ô chữ giao nhau.','Gợi ý: Phần trên của phân số → TUSO (lấy chữ 1 = T); Kết quả của phép nhân → TICH (lấy chữ 2 = I); Phép toán biểu diễn bởi dấu × → NHAN (lấy chữ 1 = N). Từ khóa TIN; GV có thể thay bộ dữ liệu và quy tắc trích chữ.'],
+ ['memory','Lật thẻ ghi nhớ','12 thẻ tạo thành 6 cặp bằng nhau; xáo trộn khi bắt đầu; lật tối đa 2 thẻ mỗi lượt; cặp đúng giữ mở, sai úp lại; đếm số lượt và kết thúc khi đủ cặp.','Cặp: 2/3–4/6; 1/2–3/6; 3/5–9/15; 4/7–8/14; 5/8–10/16; 2/5–6/15.'],
+ ['match','Ghép cặp kiến thức','Hai cột bài toán và nghiệm, xáo trộn cột phải, chọn lần lượt hoặc kéo thả có phương án bấm; cặp đúng được khóa, sai có gợi ý; không ghép trùng, hoàn thành khi đủ cặp.','2/5=x/15 → x=6; 3/5=x/20 → x=12; 4/7=8/x → x=14; 2/3=10/x → x=15.'],
+ ['escape','Giải mã kho báu','3 cửa theo thứ tự, mỗi cửa có bài toán, trường nhập mã số, gợi ý và phản hồi; chỉ mở cửa tiếp theo khi đúng; không bỏ qua cửa; tổng kết khi đủ mã.','Cửa 1: 2/5=x/15 → 6; cửa 2: 3/5=x/20 → 12; cửa 3: 4/7=8/x → 14. Mã cuối 6-12-14.']
+];
+const gamePrompt=(g,platform)=>`${gameCommon}\nTRÒ CHƠI: ${g[1]}\nLUẬT RIÊNG: ${g[2]}\nDỮ LIỆU: ${g[3]}\nCÁCH TẠO TRONG ${platform}: ${platform==='Google AI Studio'?'Dùng Build mode, tạo web app không cần Gemini API; xem preview, yêu cầu sửa lỗi rồi xuất mã nguồn nếu có.':platform==='Gemini Canvas'?'Mở Gemini, chọn Canvas nếu tài khoản có; yêu cầu tạo ứng dụng, xem preview, chỉnh mã hoặc tải/sao chép theo tùy chọn hiện có.':'Dùng ChatGPT để tạo file HTML hoặc khối mã; tải/sao chép thành index.html, mở trình duyệt. Nếu có preview, dùng để kiểm thử; không phụ thuộc Canvas cũ.'}`;
+const checkPrompt=`Bạn là người kiểm thử độc lập học liệu số. Kiểm tra sản phẩm vừa tạo theo 3 nhóm: (1) kiến thức: đối chiếu học liệu nguồn và đáp án; (2) chức năng: thử mọi luồng đúng, sai, chơi lại, điểm tối đa, thao tác lặp, trường hợp dữ liệu lỗi; (3) giao diện: 360px, 393px, desktop, chữ dài, bàn phím, tương phản, không thu thập dữ liệu. Lập bảng ca kiểm thử | kỳ vọng | kết quả quan sát | đạt/chưa đạt/chưa chạy | cách sửa. Chỉ ghi đạt nếu thực sự kiểm thử. Sửa các lỗi xác định được, giữ nguyên dữ liệu đã duyệt và cung cấp lại bản chạy được.`;
+const planPrompt=`VAI TRÒ: Trợ lý tổ chuyên môn THCS.\nBỐI CẢNH: [Môn/lớp], [chủ đề], [yêu cầu cần đạt], [thời lượng tiết], [đặc điểm học sinh], [thiết bị].\nDỮ LIỆU: Tải SGK, kế hoạch nhà trường, mẫu kế hoạch bài dạy đang áp dụng và văn bản liên quan từ thư mục.\n${legalGuard}\nNHIỆM VỤ: 1. Trích các yêu cầu thực sự liên quan, ghi nguồn và trang/mục. 2. Xây dựng mục tiêu kiến thức, năng lực, phẩm chất bám yêu cầu cần đạt; nếu tích hợp năng lực số/AI, xác định nhiệm vụ và minh chứng. 3. Thiết kế tiến trình: mục tiêu, nội dung, sản phẩm, tổ chức thực hiện (giao nhiệm vụ, thực hiện, báo cáo/thảo luận, kết luận), công cụ và cách đánh giá từng hoạt động. 4. Phân hóa nhiệm vụ, dự kiến lỗi, phương án không Internet. 5. Tự kiểm tổng thời lượng và sự phù hợp của phương pháp.\nĐẦU RA: Bản kế hoạch bài dạy có bảng hoạt động, tài liệu, tiêu chí đánh giá và phụ lục đối chiếu văn bản. Không khẳng định đúng mẫu pháp lý nếu thiếu mẫu; ghi rõ chỗ GV cần duyệt.`;
+const matrixPrompt=`VAI TRÒ: Chuyên gia kiểm tra đánh giá THCS.\nĐẦU VÀO: [Môn/lớp], [kỳ kiểm tra], [phạm vi], [yêu cầu cần đạt], [thời gian], [hình thức], [tổng điểm], [tỉ lệ mức độ do trường quy định], [ma trận/đặc tả mẫu đã duyệt]. Tải lên mẫu của trường và văn bản đang áp dụng; nếu thiếu, liệt kê thông tin cần bổ sung, không tự gán tỉ lệ.\n${legalGuard}\nNHIỆM VỤ: A. Phân tích chủ đề và yêu cầu cần đạt; xác định mức độ phù hợp theo mẫu. B. Lập ma trận theo chủ đề × mức độ × dạng câu, tổng câu/điểm/tỉ lệ. C. Tạo bản đặc tả: yêu cầu cần đạt, mức độ, chỉ báo, số câu. D. Soạn đề, đáp án, hướng dẫn chấm bám ma trận; mỗi câu có mã liên kết ma trận, đáp án duy nhất với câu khách quan, rubric rõ với tự luận. E. Lập bảng kiểm tra chéo ma trận–đặc tả–đề–đáp án; tính lại tổng câu, điểm, 100%, báo cáo sai lệch và sửa.\nĐẦU RA: 4 phần riêng biệt, bảng dễ chuyển Word/Excel, không bịa căn cứ. Đây là bản nháp cần tổ chuyên môn duyệt.`;
+const analysisPrompt=`VAI TRÒ: Trợ lý phân tích dữ liệu giáo dục.\nDỮ LIỆU: CSV giả lập bên dưới (không phải điểm thật). Nếu tải file, đọc tên cột và kiểu dữ liệu; xác nhận dữ liệu thiếu/trùng, phạm vi thang điểm.\nNHIỆM VỤ: 1. Kiểm tra sĩ số >0, điểm 0–10, tham gia 0–100%, số cần hỗ trợ ≤ sĩ số; báo lỗi, không tự sửa. 2. Tính tổng sĩ số, tổng cần hỗ trợ, điểm TB trước/sau có trọng số = SUMPRODUCT(sĩ số, điểm TB)/SUM(sĩ số), chênh lệch và tỷ lệ hỗ trợ từng lớp. 3. Tạo bảng và biểu đồ cột so sánh trước/sau với trục 0–10; ghi rõ dữ liệu giả lập. 4. Nêu ba quan sát có số liệu, tách khỏi giả thuyết, không suy luận nhân quả hay năng lực cá nhân. 5. Đề xuất hai biện pháp trong 2 tuần, người phụ trách, tiêu chí và cách kiểm tra. 6. Viết báo cáo tổ chuyên môn 150–200 từ: mục đích, phương pháp, phát hiện, hạn chế, đề xuất.\nĐẦU RA: Bảng kiểm dữ liệu, công thức, bảng kết quả, biểu đồ, báo cáo và checklist duyệt. Không đưa thông tin học sinh thật vào công cụ chưa được trường phê duyệt.\n${csv}`;
+const extraPrompts=[
+ {id:'gamma',demo:2,cat:'slide',title:'Gamma AI · tạo slide từ dàn ý',tool:'gamma',prompt:deckBase+'\nTHAO TÁC: Chọn tạo presentation từ nội dung đã có, dán dàn ý; đặt 5 thẻ/slide, giữ nguyên nội dung; duyệt từng trang, chỉnh theme và xuất nếu khả dụng.'},
+ {id:'genspark',demo:2,cat:'slide',title:'Genspark AI Slides · tạo slide có thiết kế',tool:'genspark',prompt:deckBase+'\nTHAO TÁC: Mở AI Slides, gửi nội dung nguồn, yêu cầu trình bày 5 slide; xem dàn ý nếu giao diện hỗ trợ, kiểm tra từng trang rồi chỉnh hoặc xuất theo quyền tài khoản. Không thêm dữ kiện từ tìm kiếm ngoài nguồn.'},
+ {id:'canva',demo:2,cat:'slide',title:'Canva · hoàn thiện thiết kế bài giảng',tool:'canva',prompt:deckBase+'\nTHAO TÁC: Tạo presentation 16:9, đưa nội dung vào mẫu, dùng AI hỗ trợ bố cục/hình minh họa nếu khả dụng; chỉnh công thức và font bằng tay.'},
+ {id:'legal-plan',demo:6,cat:'manage',title:'Kế hoạch bài dạy · đối chiếu văn bản',tool:'chat',prompt:planPrompt},
+ {id:'legal-matrix',demo:6,cat:'manage',title:'Ma trận, đặc tả, đề và hướng dẫn chấm',tool:'gemini',prompt:matrixPrompt},
+ {id:'legal-read',demo:6,cat:'manage',title:'Đọc công văn · bảng đối chiếu căn cứ',tool:'chat',prompt:`Bạn là trợ lý đọc văn bản giáo dục, không phải cơ quan ban hành. Tôi sẽ tải lên các văn bản PDF gốc. ${legalGuard}\nHãy tạo bảng đối chiếu từng văn bản: số hiệu, ngày, đối tượng, phạm vi, yêu cầu nguyên văn ngắn, trang/mục, ảnh hưởng đến hoạt động THCS, minh chứng, điều chưa rõ. Phân biệt quy định với gợi ý triển khai. Đề xuất checklist áp dụng cho [môn/lớp/chủ đề]; không kết luận về hiệu lực nếu không đủ tài liệu. Không dùng tên văn bản thay cho việc đọc nội dung.`},
+ {id:'game-test',demo:5,cat:'game',title:'Kiểm thử và sửa lỗi mini game',tool:'chat',prompt:checkPrompt},
+ ...[['Google AI Studio','studio'],['Gemini Canvas','canvas'],['ChatGPT','chat']].map(([name,tool])=>({id:'platform-'+tool,demo:5,cat:'game',title:name+' · tạo quiz từ dữ liệu mẫu',tool,prompt:gamePrompt(gameSpecific[0],name)})),
+ ...gameSpecific.map(g=>({id:'game-'+g[0],demo:5,cat:'game',title:g[1]+' · prompt tạo game',tool:'canvas',prompt:gamePrompt(g,'Gemini Canvas')}))
+];
+demos[0].prompt=slidePlan; demos[1].tools=['gamma','genspark','canva']; demos[1].prompt=deckBase; demos[1].steps=['Mở Gamma AI hoặc Genspark AI Slides (chọn một để trình diễn); mở phiếu prompt tương ứng bên dưới.','Dán dàn ý đã duyệt và prompt. Gamma: tạo từ nội dung có sẵn; Genspark: AI Slides, yêu cầu tạo bản trình chiếu từ nguồn.','Duyệt từng trang, kiểm tra công thức và chữ; sửa một trang trực tiếp; xuất hoặc chia sẻ nếu tài khoản hỗ trợ.'];
+demos[2].prompt+='\nYÊU CẦU BỔ SUNG: tạo bố cục với 3 vùng: định nghĩa, minh họa hai tích chéo, câu hỏi tự kiểm. Chữ tiếng Việt phải đúng; nếu không thể đảm bảo, để trống nhãn và cung cấp văn bản để GV chèn. Cung cấp mô tả alt cho hình; không bịa nguồn. Đầu ra PNG/SVG hoặc bản thiết kế chỉnh sửa, ghi rõ dạng thực tế tạo được.';
+demos[3].prompt=`VAI TRÒ: Giáo viên THCS thiết kế đánh giá thường xuyên.\nDỮ LIỆU: ${lesson}\nNHIỆM VỤ: Xây dựng 5 câu trắc nghiệm (2 nhận biết, 2 thông hiểu, 1 vận dụng). Mỗi câu 4 phương án khác nghĩa, duy nhất một đáp án đúng; phương án nhiễu phản ánh lỗi sai thực tế; giải thích cả đáp án và lỗi sai phổ biến. Không dùng phương án mơ hồ, không đánh đố.\nĐẦU RA: Bảng STT | mục tiêu | mức độ | câu hỏi | A | B | C | D | đáp án | giải thích. Sau đó xuất mảng JSON thuần q,o,a,e (a = 0–3) để nhập Mini Game Lab.\nKIỂM CHỨNG: Tính lại mọi phép toán, mẫu số khác 0; kiểm đáp án duy nhất và tương ứng chỉ số a. Không ghi thông tin học sinh.`;
+demos[4].tools=['studio','canvas','chat','gemini'];demos[4].prompt=gamePrompt(gameSpecific[0],'Google AI Studio');demos[4].steps=['Chọn Google AI Studio (Build mode), Gemini (Canvas nếu khả dụng) hoặc ChatGPT (tạo file/khối mã).','Mở prompt riêng theo công cụ bên dưới, dán bộ câu hỏi đã duyệt; yêu cầu tạo ứng dụng không cần API.','Chạy preview hoặc mở index.html trên trình duyệt; thử đúng/sai, điểm, chơi lại và màn hình nhỏ.','Dùng prompt kiểm thử để sửa lỗi; tải/sao chép mã nếu hỗ trợ, hoặc dùng Quiz Builder trong workshop để xuất HTML offline.'];
+demos[5].prompt=planPrompt;demos[5].input='Học liệu, yêu cầu cần đạt, mẫu kế hoạch/ma trận đã duyệt của trường, văn bản gốc trong thư mục Drive. Nếu chưa có văn bản, dùng mẫu Toán 7 minh họa nhưng không gắn nhãn đáp ứng công văn.';demos[5].steps=['Mở mục Văn bản & tài liệu; tải bản PDF gốc phù hợp và mẫu của trường vào AI.','Chọn phiếu đọc công văn, kế hoạch bài dạy hoặc ma trận/đặc tả bên dưới; yêu cầu đối chiếu trang/mục.','Kiểm tra lại căn cứ, mục tiêu, tổng câu/điểm và tính nhất quán trước khi sử dụng.'];demos[5].check=['Đối chiếu đúng văn bản và phạm vi áp dụng','Không tự bịa số hiệu, mã năng lực hoặc tỉ lệ','Tổng câu/điểm, yêu cầu cần đạt và mẫu trường đã kiểm tra'];demos[6].prompt=analysisPrompt;
+demos[7].prompt+='\nĐẦU RA CHI TIẾT: bảng vai trò/quyền, sơ đồ luồng, bảng trường dữ liệu tối thiểu, danh sách trạng thái, quy tắc chống ghi trùng và ca kiểm thử đúng quyền/sai quyền/mất mạng. Chỉ dùng dữ liệu giả lập; không tự xây hệ thống thật từ prompt chưa duyệt.';
+
+const verifiedOutline = `HỌC LIỆU TỰ BIÊN SOẠN — TOÁN 7: TỈ LỆ THỨC
+Slide 1 — Cùng một loại vở, giá bao nhiêu? 3 quyển giá 18.000 đồng; hỏi giá 5 quyển nếu đơn giá không đổi. Chưa hiện đáp án.
+Slide 2 — Khi hai tỉ số bằng nhau: a/b = c/d, b và d khác 0. Ví dụ 2/3 = 4/6. Câu hỏi: 1/2 và 2/5 có bằng nhau không?
+Slide 3 — Kiểm tra bằng tích chéo: với b,d khác 0, a/b = c/d khi và chỉ khi ad = bc. Minh họa 2 × 6 = 3 × 4 = 12. Câu hỏi: 4/7 và 8/12 có bằng nhau không?
+Slide 4 — Tìm số chưa biết: 2/5 = x/15 → 5x = 30 → x = 6; kiểm tra 6/15 = 2/5. Luyện tập: 3/5 = x/20.
+Slide 5 — Vận dụng: 18.000/3 = x/5 → x = 30.000 đồng. Exit ticket: 4/7 = 8/x. Hỏi vì sao cần giả sử đơn giá không đổi.
+ĐÁP ÁN DÀNH CHO GV (không hiển thị trước khi HS trả lời): slide 1: 30.000 đồng; slide 2: không; slide 3: không (48 ≠ 56); slide 4: x = 12; slide 5: x = 14. Đây là học liệu mẫu, không phải bản trích SGK.`;
+const toolSpecs = [
+{key:'gamma',label:'Gamma AI',num:'01',role:'Tạo nhanh bài trình chiếu từ dàn ý',color:'#2764b5',help:'https://gamma.app/products/presentations',steps:['Mở Gamma, chọn tạo Presentation từ nội dung có sẵn (Paste hoặc tùy chọn tương đương).','Dán prompt hoàn chỉnh bên dưới; chọn 5 trang, bố cục 16:9 nếu khả dụng, ưu tiên giữ nội dung đã duyệt.','Tạo bản nháp, kiểm tra từng thẻ; chỉnh công thức và tiêu đề, mở chế độ trình chiếu.','Xuất PowerPoint/PDF hoặc chia sẻ liên kết nếu tài khoản hỗ trợ.'],specific:'Tạo đúng 5 card, mỗi card tương ứng một slide. Không thêm card bìa hoặc kết luận ngoài 5 slide. Dùng layout hai cột cho tình huống mua vở; layout sơ đồ cho tích chéo; bố cục từng bước cho bài tìm x. Ưu tiên các khối chữ chỉnh sửa được. Nếu có tùy chọn giữ nguyên nội dung, sử dụng tùy chọn đó.'},
+{key:'genspark',label:'Genspark AI Slides',num:'02',role:'Tạo và chỉnh sửa bài giảng bằng AI Slides',color:'#14875b',help:'https://www.genspark.ai/helpcenter/ai-slides',steps:['Mở Genspark, chọn AI Slides; sử dụng mô tả hoặc tài liệu nguồn đã duyệt.','Dán prompt và yêu cầu tạo đúng 5 slide. Nếu có bước duyệt outline, kiểm tra trước khi tạo.','Xem lại thiết kế từng trang, nhất là phân số, đường chéo và câu hỏi. Yêu cầu sửa một slide cụ thể.','Chạy thử trình chiếu, sử dụng tùy chọn xuất/chia sẻ nếu khả dụng.'],specific:'Tạo bài trình chiếu giáo dục 5 slide, dùng dàn ý bên dưới làm nguồn duy nhất. Không tìm thêm ví dụ, số liệu hoặc ảnh từ nguồn ngoài khi chưa được yêu cầu. Dùng sơ đồ vector hoặc hình khối đơn giản để minh họa; đặt các công thức và câu hỏi dưới dạng văn bản chỉnh sửa được. Nếu công cụ hỗ trợ ghi chú người trình bày, thêm lời dẫn ngắn và đáp án vào ghi chú.'},
+{key:'canva',label:'Canva AI',num:'03',role:'Thiết kế bài trình chiếu và học liệu trực quan',color:'#8a49c7',help:'https://www.canva.com/vi_vn/help/using-magic-presentations/',steps:['Mở Canva AI trên trang chủ hoặc Magic Design cho Presentation nếu tài khoản có tính năng.','Dán prompt; chọn thiết kế bài thuyết trình 16:9. Nếu AI chỉ tạo dàn ý, chọn mẫu rồi đưa từng nội dung vào 5 trang.','Chỉnh bố cục, kích cỡ chữ, công thức và infographic bằng phần tử có thể chỉnh sửa.','Trình chiếu thử và xuất hoặc chia sẻ theo quyền tài khoản.'],specific:'Tạo thiết kế bài thuyết trình 16:9 gồm 5 trang. Ưu tiên chữ lớn dễ đọc từ cuối lớp, nền trắng, tiêu đề navy, cam #F37022 và xanh lá làm điểm nhấn. Dùng phần tử đường kẻ, hình khối và hộp văn bản chỉnh sửa được; không dùng ảnh AI chứa chữ hoặc công thức. Nếu tính năng chỉ tạo dàn ý, trả dàn ý theo từng trang để GV đưa vào mẫu Canva. Tạo sơ đồ tích chéo với hai mũi tên và nhãn 2×6, 3×4; không để mũi tên che số.'}
+];
+function platformPrompt(t){return `VAI TRÒ: Chuyên gia thiết kế bài giảng số cho giáo viên THCS Việt Nam.
+MỤC TIÊU: Học sinh nhận biết tỉ lệ thức, kiểm tra bằng tích chéo, tìm giá trị chưa biết và giải bài toán thực tế.
+NHIỆM VỤ: ${t.specific}
+TIÊU CHUẨN SƯ PHẠM: Mỗi slide một ý chính; tối đa ba ý ngắn; có câu hỏi dành cho HS. Không làm lộ đáp án trước hoạt động. Thiết kế trực quan, chữ lớn (gợi ý tiêu đề từ 32pt, nội dung từ 22pt nếu công cụ cho phép), tương phản rõ, không dùng ảnh trang trí thừa.
+RÀNG BUỘC: Giữ đúng số liệu, ký hiệu, điều kiện mẫu khác 0; không tự thêm nội dung ngoài nguồn, logo hoặc căn cứ văn bản. Không đưa dữ liệu cá nhân HS.
+ĐẦU RA: Bài trình chiếu 5 slide có thể chỉnh sửa, kèm câu hỏi/đáp án cho GV. Kiểm tra tiếng Việt, phép tính, tràn chữ, tỉ lệ khung hình trước khi xuất; ghi rõ định dạng xuất thực tế khả dụng.
+${verifiedOutline}`;}
+for(const t of toolSpecs){const x=extraPrompts.find(p=>p.id===t.key); x.title=t.label+' · tạo bộ 5 slide từ học liệu đã duyệt';x.prompt=platformPrompt(t);}
+demos[1].input=verifiedOutline;
+demos[1].tools=['gamma','genspark','canva'];
+demos[1].steps=['Chọn một trong ba công cụ Gamma AI, Genspark AI Slides hoặc Canva AI; dùng cùng dàn ý đã duyệt ở mục dữ liệu.','Dùng phiếu prompt riêng của công cụ, xem quy trình thao tác chi tiết ở khu vực Ba nền tảng tạo slide.','Kiểm tra đúng 5 trang, số liệu, điều kiện, câu hỏi, khả năng chỉnh sửa và xuất.','So sánh trên cùng tiêu chí; không kết luận công cụ nào tốt hơn khi chưa trực tiếp kiểm thử.'];
+demos[1].prompt=deckBase+'\nDÀN Ý ĐÃ DUYỆT:\n'+verifiedOutline;
+demos[2].steps=['Mở Canva AI để tạo bản thiết kế infographic; dùng Gamma hoặc Genspark khi muốn đặt sơ đồ trong bài trình chiếu.','Với mọi công cụ, ưu tiên tạo sơ đồ bằng phần tử chỉnh sửa được; kiểm tra dấu phân số, mũi tên, số và chữ tiếng Việt.','Chèn vào slide, đặt câu hỏi: Hai tích chéo bằng nhau có ý nghĩa gì?'];
+function slideToolHub(showSource=true){return `${section('Công cụ tạo slide')}${showSource?`<div class="card" style="margin-bottom:14px"><h3>Chuẩn bị nội dung trước khi thiết kế</h3><p>Dùng chung dàn ý đã kiểm chứng.</p><div class="actions" style="margin-top:10px">${toolLinks(['chat','gemini'])}${btn('Demo 01 · Xây dựng nội dung','demo-1')}<button class="btn" data-copy="input-2">Sao chép dàn ý đã duyệt</button><button class="btn" data-dl="input-2">Tải dàn ý TXT</button><a class="btn" href="Toan_7_Ti_le_thuc_mau.pptx" download>Tải slide mẫu PPTX</a></div><p class="muted">PPTX tự biên soạn; tải cả ZIP để dùng offline.</p></div>`:''}<div class="grid slide-platform-grid">${toolSpecs.map(t=>`<article class="card platform-card" style="border-top:4px solid ${t.color}"><div class="eyebrow" style="color:${t.color}">NỀN TẢNG ${t.num}</div><h3 style="font-size:21px">${t.label}</h3><p>${t.role}</p><div class="actions" style="margin:12px 0"><a class="btn primary" href="${tools[t.key][1]}" target="_blank" rel="noopener">Mở ${t.label} ↗</a><a class="btn sm" href="${t.help}" target="_blank" rel="noopener">Hướng dẫn chính thức ↗</a></div><div class="actions"><button class="btn sm" data-copy="extra:${t.key}">Sao chép prompt</button><button class="btn sm" data-dl="extra:${t.key}">Tải prompt</button></div><details style="margin-top:12px"><summary>Quy trình thao tác</summary><ol class="steps">${t.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details><details><summary>Xem prompt hoàn chỉnh</summary><div class="prompt">${esc(platformPrompt(t))}</div></details></article>`).join('')}</div><div class="card" style="margin-top:14px"><h3>Đối chiếu kết quả ba công cụ</h3><p>Đúng kiến thức · Đủ 5 slide · Dễ đọc · Tương tác · Chỉnh sửa được.</p>${btn('Demo 02 · Tạo và so sánh slide','demo-2','primary')}</div>`;}
+
+function legalSection(){return `${section('Văn bản & tài liệu nguồn','Tài liệu gốc từ thư mục Drive được cung cấp. Quyền truy cập giữ nguyên; kiểm tra hiệu lực và phạm vi trước khi áp dụng.')}<div class="card"><p>Tham chiếu công văn 3456 về năng lực số và phụ lục QĐ 2422 về giáo dục AI. Với 5588, 6206 và bản quyết định ký, chưa trích xuất được nội dung; mở PDF gốc để đối chiếu. Không mặc định dùng mọi văn bản cho mọi nhiệm vụ.</p><div class="actions" style="margin-top:12px"><a class="btn primary" href="${docFolder}" target="_blank" rel="noopener">Mở thư mục gốc ↗</a></div></div><div class="list" style="margin-top:12px">${documents.map(d=>`<div class="resource"><span class="chip">Nguồn</span><div><b>${esc(d[0])}</b><p>${esc(d[1])}</p></div><a class="btn sm" href="${d[2]}" target="_blank" rel="noopener">Mở gốc ↗</a></div>`).join('')}</div>`}
+function extraCard(x){return `<div class="card"><div class="prompttop"><h3>${esc(x.title)}</h3><button class="btn sm primary" data-copy="extra:${x.id}">Sao chép</button></div><div class="actions" style="margin:8px 0">${toolLinks([x.tool])}<button class="btn sm" data-dl="extra:${x.id}">Tải prompt TXT</button></div><details><summary>Xem prompt đầy đủ</summary><div class="prompt">${esc(x.prompt)}</div></details></div>`}
+function gamePlatformCards(type){const g=gameSpecific.find(x=>x[0]===type);if(!g)return '';return `<details class="card fold game-prompt-panel"><summary>Prompt nâng cao · 3 công cụ AI</summary><div class="grid" style="margin-top:12px">${['studio','canvas','chat'].map(k=>`<div class="card"><h3>${tools[k][0]}</h3><div class="actions">${toolLinks([k])}<button class="btn sm primary" data-copy="game-platform:${type}:${k}">Sao chép</button><button class="btn sm" data-dl="game-platform:${type}:${k}">Tải TXT</button></div><details><summary>Xem prompt</summary><div class="prompt">${esc(gamePrompt(g,tools[k][0]))}</div></details></div>`).join('')}</div></details>`}
+function extrasFor(id){const a=extraPrompts.filter(x=>x.demo===id);return a.length?`${section('Phiếu prompt theo công cụ & nhiệm vụ','Chọn đúng phiếu, mở công cụ, sao chép và thay dữ liệu đầu vào.')}<div class="list">${a.map(extraCard).join('')}</div>`:''}
+
+// V4: source-grounded workshops; all user data stays in this browser tab.
+const sourceState={subject:'Toán',grade:'7',topic:'Tỉ lệ thức',ref:'Học liệu tự biên soạn của workshop (không phải SGK)',text:lesson,attach:false,target:'quiz',platform:'studio',count:5,approved:JSON.stringify(questions,null,2),confirmed:false};
+const gameRules={quiz:'5–30 câu trắc nghiệm, mỗi câu 4 phương án, chỉ một đúng; điểm chỉ cộng một lần; giải thích sau câu trả lời.',wheel:'6 thử thách khác nhau, quay ngẫu nhiên công bằng, hiển thị câu hỏi rồi mở đáp án; tránh lặp cho đến khi hết lượt.',cross:'3–6 gợi ý, từ khóa và vị trí lấy chữ rõ ràng; chấp nhận quy tắc dấu tiếng Việt nhất quán; kiểm tra từ khóa cuối.',memory:'6 cặp thẻ tương ứng duy nhất; xáo trộn, lật tối đa 2 thẻ, khóa cặp đúng, đếm lượt; không có cặp mơ hồ.',match:'4–8 cặp khái niệm/định nghĩa hoặc bài toán/kết quả tương ứng duy nhất; xáo trộn cột phải; dùng cả bấm và bàn phím.',escape:'3 thử thách có mã mở khóa xác định duy nhất; mở theo thứ tự, có gợi ý, phản hồi và nút chơi lại.'};
+const platformDirections={studio:'Mở Google AI Studio, chọn Build nếu tài khoản có. Tạo ứng dụng phía trình duyệt, không gọi API AI lúc chơi. Xem preview, kiểm thử rồi sử dụng tùy chọn xuất mã nếu có.',canvas:'Mở Gemini và chọn Canvas nếu khả dụng. Yêu cầu tạo ứng dụng web, thử trên preview và yêu cầu sửa lỗi. Sao chép/xuất mã nếu tài khoản hỗ trợ.',chat:'Mở ChatGPT, yêu cầu tạo tệp index.html hoặc mã hoàn chỉnh. Tải hoặc lưu mã thành index.html, mở trên trình duyệt; dùng preview nếu có.'};
+function bankPrompt(){const s=sourceState;return `VAI TRÒ: Giáo viên ${s.subject} THCS và chuyên gia đánh giá thường xuyên.\nBỐI CẢNH: Lớp ${s.grade}; bài/chủ đề ${s.topic}; nguồn ${s.ref||'[ghi tên sách, bộ sách, bài, trang]'}.\nDỮ LIỆU NGUỒN: ${s.text.trim()||'[Đọc tệp SGK tôi đính kèm trong công cụ AI. Nếu chưa có tệp thì dừng và yêu cầu cung cấp.]'}\n${s.attach?'Tôi sẽ đính kèm thêm PDF/ảnh SGK gốc trong cuộc trò chuyện AI. Nếu chưa nhận được hoặc không đọc rõ, dừng và yêu cầu trang rõ hơn.':''}\nNGUYÊN TẮC: Chỉ sử dụng khái niệm, dữ kiện, công thức và phạm vi kiến thức từ học liệu được cung cấp. Có thể tự tạo ví dụ mới trong phạm vi kiến thức đó nhưng ghi rõ là ví dụ vận dụng, không giả làm trích dẫn SGK. Không bịa số trang; ghi đoạn/mục hoặc trang nếu có thể xác minh. Đánh dấu nội dung thiếu/không rõ và không dùng làm câu hỏi. Không đưa dữ liệu cá nhân vào trò chơi.\nNHIỆM VỤ: (1) Lập bảng kiến thức trọng tâm | yêu cầu học tập | căn cứ nguồn. (2) Tạo dữ liệu cho ${gameTypes.find(g=>g[0]===s.target)?.[2]||'quiz'} theo luật: ${gameRules[s.target]} ${s.target==='quiz'?`Tạo đúng ${s.count} câu; phân bố khoảng 40% nhận biết, 40% thông hiểu, 20% vận dụng, làm tròn hợp lý và ghi số câu thực tế.`:''} (3) Kiểm tra từng đáp án, tính duy nhất, phương án nhiễu và độ khó.\nĐẦU RA: Bảng mã câu/thẻ | nội dung | đáp án | giải thích | căn cứ (trang/mục/đoạn) | mức độ | cần GV xác minh. ${s.target==='quiz'?'Sau bảng, xuất riêng mảng JSON thuần (không dấu ```), mỗi phần tử {"q":"Câu hỏi","o":["A","B","C","D"],"a":0,"e":"Giải thích"}; a là chỉ số 0–3. Không đưa căn cứ vào mảng nếu làm sai định dạng.':'Sau bảng, xuất bộ dữ liệu JSON có cấu trúc phù hợp luật chơi, mỗi mục có nội dung, đáp án, giải thích; mô tả cấu trúc.'}\nDỪNG sau khi tạo dữ liệu để giáo viên duyệt. Chưa lập trình game.`}
+function codePrompt(){const s=sourceState;return `VAI TRÒ: Chuyên gia phát triển học liệu tương tác và lập trình web.\nSẢN PHẨM: ${gameTypes.find(g=>g[0]===s.target)?.[2]} — ${s.subject} ${s.grade}, ${s.topic}.\nBỘ DỮ LIỆU ĐÃ ĐƯỢC GIÁO VIÊN DUYỆT (nguồn: ${s.ref}):\n${s.approved.trim()}\nLUẬT CHƠI: ${gameRules[s.target]}\nYÊU CẦU: Giữ nguyên nội dung, đáp án và giải thích trong dữ liệu đã duyệt; không tự bổ sung kiến thức. Nếu cấu trúc lỗi hoặc không đủ dữ liệu, báo chính xác mục lỗi và dừng. Có màn hình bắt đầu, hướng dẫn, tiến độ, phản hồi đúng/sai, tổng kết, chơi lại. Nút lớn, chữ dễ đọc, responsive từ 360px; hỗ trợ bàn phím, không phụ thuộc âm thanh. Không thu thập họ tên, email, điểm thật; không có API key, backend hoặc thư viện ngoài. Trả về tệp index.html tự chứa HTML/CSS/JS chạy offline, hoặc bản preview có thể xuất mã tương đương. Mọi chuỗi dữ liệu phải được hiển thị an toàn, không chèn HTML tùy ý.\nCÁCH LÀM: ${platformDirections[s.platform]}\nKIỂM THỬ: Thử câu đúng/sai, thao tác lặp, điểm tối đa, chơi lại, dữ liệu thiếu, màn hình 360/393px; báo kết quả đã chạy hoặc chưa chạy, không tuyên bố đạt nếu chưa kiểm tra. Giữ nguyên đáp án khi sửa giao diện.`}
+function sourceLab(){let s=sourceState;return `<div id="sourceLab5"></div>${section('Tạo game từ SGK')}<div class="card source-lab"><div class="eyebrow">01 · HỌC LIỆU & CÂU HỎI</div><div class="detail-grid"><div class="field"><label for="srcSubject">Môn học</label><input class="input" id="srcSubject" data-src="subject" value="${esc(s.subject)}"></div><div class="field"><label for="srcGrade">Khối lớp</label><select class="input" id="srcGrade" data-src="grade">${['6','7','8','9'].map(x=>`<option ${s.grade===x?'selected':''}>${x}</option>`).join('')}</select></div></div><div class="field"><label for="srcTopic">Bài/chủ đề</label><input class="input" id="srcTopic" data-src="topic" value="${esc(s.topic)}"></div><div class="field"><label for="srcRef">Tên SGK, bộ sách, bài, trang hoặc nguồn học liệu</label><input class="input" id="srcRef" data-src="ref" value="${esc(s.ref)}" placeholder="VD: Khoa học tự nhiên 6, bộ..., bài..., trang..."></div><div class="field"><label for="srcText">Dán nội dung bài học / phần văn bản đã trích từ SGK</label><textarea id="srcText" data-src="text" rows="8" placeholder="Dán đoạn cần thiết, giữ nguyên công thức và ký hiệu">${esc(s.text)}</textarea></div><div class="actions"><label class="btn" for="sourceFile">Nhập tệp TXT / Markdown</label><input id="sourceFile" type="file" accept=".txt,.md,text/plain,text/markdown" style="max-width:100%"><button class="btn sm" data-v4="source-reset">Dùng lại học liệu mẫu</button><button class="btn sm" data-v4="source-clear">Nhập bài mới</button></div><p class="muted" id="sourceStatus">Chỉ dùng học liệu được phép sử dụng. Xử lý trong tab hiện tại.</p><label style="display:flex;align-items:flex-start;gap:8px"><input type="checkbox" data-src="attach" ${s.attach?'checked':''}>Tôi sẽ đính kèm PDF / ảnh SGK trực tiếp vào công cụ AI</label><div class="note">PDF/ảnh: đính kèm vào AI, không tải vào website. Kiểm tra nội dung AI đọc được.</div><div class="detail-grid"><div class="field"><label for="srcTarget">Dạng trò chơi</label><select id="srcTarget" class="input" data-src="target">${gameTypes.map(g=>`<option value="${g[0]}" ${s.target===g[0]?'selected':''}>${esc(g[2])}</option>`).join('')}</select></div><div class="field"><label for="srcCount">Số câu (chỉ áp dụng quiz)</label><input id="srcCount" type="number" min="5" max="30" class="input" data-src="count" value="${s.count}"></div></div><div class="actions">${toolLinks(['chat','gemini'])}<button class="btn primary" data-v4="bank-copy">Sao chép prompt tạo dữ liệu</button><button class="btn" data-v4="bank-download">Tải prompt TXT</button></div><details><summary>Xem prompt tạo dữ liệu có căn cứ</summary><pre class="prompt v4prompt" id="bankPreview">${esc(bankPrompt())}</pre></details></div><div class="card" style="margin-top:14px"><div class="eyebrow">02 · DUYỆT & TẠO GAME</div><h3>Đưa dữ liệu đã kiểm chứng vào trò chơi</h3><p>Dán JSON đã đối chiếu SGK. Mẫu: 5 câu Toán 7.</p><div class="field"><label for="approvedData">Dữ liệu đã duyệt</label><textarea id="approvedData" data-src="approved" rows="10" spellcheck="false">${esc(s.approved)}</textarea></div><label style="display:flex;gap:8px;align-items:flex-start"><input id="approvedCheck" type="checkbox" data-src="confirmed" ${s.confirmed?'checked':''}>Tôi đã kiểm chứng nội dung, đáp án và nguồn; dữ liệu phù hợp dạng game đã chọn.</label><div class="field"><label for="srcPlatform">Nền tảng tạo trò chơi</label><select class="input" id="srcPlatform" data-src="platform">${['studio','canvas','chat'].map(k=>`<option value="${k}" ${s.platform===k?'selected':''}>${tools[k][0]}</option>`).join('')}</select></div><div class="note" id="platformInstructions">${esc(platformDirections[s.platform])}</div><div class="actions" style="margin-top:12px"><a id="srcOpenTool" class="btn" href="${tools[s.platform][1]}" target="_blank" rel="noopener">Mở công cụ ↗</a><button class="btn primary" data-v4="code-copy">Sao chép prompt tạo game</button><button class="btn" data-v4="code-download">Tải prompt TXT</button><button class="btn" data-v4="quiz-import">Đưa quiz vào trình tạo offline</button></div><p id="sourceError" role="alert" class="muted"></p><details><summary>Xem prompt lập trình</summary><pre class="prompt v4prompt" id="codePreview">${esc(s.confirmed?codePrompt():'Hãy kiểm chứng và xác nhận dữ liệu để mở prompt lập trình.')}</pre></details></div>`}
+function updateSource(){if(!$('bankPreview'))return;$('bankPreview').textContent=bankPrompt();$('codePreview').textContent=sourceState.confirmed?codePrompt():'Hãy kiểm chứng và xác nhận dữ liệu để mở prompt lập trình.';$('platformInstructions').textContent=platformDirections[sourceState.platform];$('srcOpenTool').href=tools[sourceState.platform][1];$('approvedCheck').checked=sourceState.confirmed;}
+function sourceValid(code=false){let error='';if(!sourceState.subject.trim()||!sourceState.topic.trim()||!sourceState.ref.trim())error='Điền môn, chủ đề và nguồn học liệu.';else if(!sourceState.text.trim()&&!sourceState.attach)error='Dán học liệu hoặc chọn đính kèm PDF/ảnh vào AI.';else if(sourceState.target==='quiz'&&(!Number.isInteger(sourceState.count)||sourceState.count<5||sourceState.count>30))error='Số câu phải là số nguyên từ 5 đến 30.';else if(code&&(!sourceState.confirmed||!sourceState.approved.trim()))error='Cần có dữ liệu và xác nhận đã kiểm chứng.';if($('sourceError'))$('sourceError').textContent=error;if(error)toast(error);return !error;}
+function importApproved(){if(!sourceValid(true))return;if(sourceState.target!=='quiz'){toast('Trình tạo offline chỉ nhận quiz trắc nghiệm. Hãy dùng AI để lập trình dạng game khác.');return;}try{let q=JSON.parse(sourceState.approved);if(!Array.isArray(q)||!q.length||q.length>30||q.some(x=>!x||typeof x.q!=='string'||!x.q.trim()||!Array.isArray(x.o)||x.o.length!==4||x.o.some(y=>typeof y!=='string'||!y.trim())||new Set(x.o.map(y=>y.trim().toLowerCase())).size!==4||!Number.isInteger(x.a)||x.a<0||x.a>3||typeof x.e!=='string'||!x.e.trim()))throw Error();customQs=q.map(({q,o,a,e})=>({q,o,a,e}));customTitle=sourceState.topic;go('builder');toast('Đã chuyển dữ liệu vào trình tạo quiz. Kiểm tra và chơi thử.')}catch(e){$('sourceError').textContent='JSON không hợp lệ: cần 1–30 câu, q, 4 lựa chọn o khác nhau, a từ 0–3 và e.';toast('Kiểm tra định dạng JSON.')}}
+const manageTasks=[
+{id:'read',name:'Đọc và đối chiếu công văn',tool:'chat',input:'Nhiệm vụ: xác định nội dung liên quan đến thiết kế hoạt động phát triển năng lực số/AI cấp THCS. Tải văn bản gốc được phép sử dụng và phụ lục tương ứng.',req:'Lập bảng số hiệu | ngày | phạm vi | yêu cầu cụ thể | trang/mục | cách vận dụng | điều chưa xác minh. Phân biệt nội dung bắt buộc với gợi ý. Không trích dẫn nếu không đọc được. Kết thúc bằng checklist 5–7 mục.',sample:'MẪU BẢNG ĐỐI CHIẾU (minh họa)\n3456/BGDĐT-GDPT | hướng dẫn triển khai khung năng lực số | đối chiếu yêu cầu cần đạt và điều kiện thực tế | kiểm tra trang/mục bản gốc.\nPhụ lục QĐ 2422 | 4 mạch kiến thức giáo dục AI | chọn hoạt động phù hợp lứa tuổi | kiểm tra bản ký và phụ lục.\n5588, 6206, QĐ ký: chưa trích xuất được nội dung, không suy diễn.'},
+{id:'plan',name:'Kế hoạch bài dạy',tool:'gemini',input:'Toán 7 – Tỉ lệ thức; 1 tiết 45 phút; mục tiêu: nhận biết tỉ lệ thức, kiểm tra tích chéo, tìm x và vận dụng. Học liệu tự biên soạn; tải mẫu trường và SGK được phép sử dụng.',req:'Lập mục tiêu, thiết bị, tiến trình từng hoạt động (mục tiêu, nội dung, sản phẩm, tổ chức, đánh giá); chỉ rõ tổng thời lượng. Nếu tích hợp năng lực số/AI, chỉ nêu mã/yêu cầu khi có văn bản gốc. Xuất bảng dễ chỉnh sửa, thêm rubric/exit ticket.',sample:'MẪU KẾ HOẠCH (không phải mẫu bắt buộc)\nKhởi động 5p: giá 3 quyển vở, dự đoán giá 5 quyển.\nHình thành 15p: định nghĩa, mẫu khác 0, tích chéo.\nLuyện tập 15p: kiểm tra 4/7 và 8/12, tìm x trong 2/5=x/15.\nVận dụng 10p: giải bài toán giá vở, exit ticket 4/7=8/x.\nMinh chứng: lời giải và giải thích, GV duyệt.'},
+{id:'exam',name:'Ma trận → đặc tả → đề → hướng dẫn chấm',tool:'chat',input:'Bài kiểm tra minh họa Toán 7, Tỉ lệ thức; 5 câu trắc nghiệm, 10 điểm, NB 2, TH 2, VD 1; 10 phút. Tải mẫu ma trận/đặc tả, nội dung ôn tập và văn bản đang áp dụng của trường.',req:'Thực hiện 4 bước, dừng sau mỗi bước để GV duyệt: ma trận theo nội dung và mức độ, đặc tả gắn yêu cầu cần đạt, đề có mã câu, hướng dẫn chấm. Giữ nguyên mã câu xuyên suốt; kiểm tổng số câu, điểm, phần trăm, đáp án và mức độ. Không mặc định tỉ lệ là quy định chính thức.',sample:'MA TRẬN MINH HỌA\nNB: C1,C2 — 2 câu × 2đ = 4đ (40%)\nTH: C3,C4 — 2 câu × 2đ = 4đ (40%)\nVD: C5 — 1 câu × 2đ = 2đ (20%)\nTổng 5 câu, 10đ, 100%. Xem bộ đề và đặc tả mẫu tải bên dưới.'},
+{id:'report',name:'Phân tích kết quả học tập & báo cáo',tool:'chat',input:csv,req:'Kiểm dữ liệu thiếu, thang điểm, sĩ số, điều kiện so sánh. Tính tổng sĩ số, trung bình có trọng số theo sĩ số (nếu điểm trung bình đại diện đủ học sinh từng lớp), chênh lệch, số cần hỗ trợ và tỉ lệ theo lớp. Nêu công thức. Vẽ biểu đồ thang 0–10, báo cáo 150–200 từ, 2 biện pháp có chỉ số và người phụ trách. Không kết luận nguyên nhân hoặc xếp hạng cá nhân.',sample:'Dữ liệu giả lập: 127 HS; TB trước 6,41; TB sau 7,37; chênh +0,96; 27 HS được đánh dấu cần hỗ trợ. 7C có TB sau và tham gia thấp nhất; 7B có tỷ lệ cần hỗ trợ 8/30 = 26,67%, nhỉnh hơn 7C (9/34 = 26,47%). Kiểm tra tiêu chí đánh dấu và tính tương đương trước/sau. Đề xuất rà lỗi theo dạng, luyện tập 2 tuần và kiểm lại bằng cùng tiêu chí.'},
+{id:'workflow',name:'Số hóa quy trình quản lý',tool:'chat',input:'Bài toán giả lập: theo dõi học sinh hoàn thành gian hàng; giáo viên chỉ thao tác gian hàng được phân công, BTC quản lý tổng thể. Không dùng dữ liệu/tài khoản thật.',req:'Lập sơ đồ hiện trạng và quy trình mới; bảng vai trò/quyền; dữ liệu tối thiểu; trạng thái; tiêu chí chấp nhận, chống ghi trùng, xác thực quyền phía máy chủ, nhật ký, phương án mất mạng. Chỉ tạo đặc tả và mô hình thử, không triển khai dữ liệu thật.',sample:'MÔ HÌNH FSchool Event Pass\nHS: xem hộ chiếu của mình. GV: xác nhận gian được giao. BTC: quản lý cấu hình và tiến độ. Backend thật phải xác thực vai trò, kiểm tra phạm vi, khóa ghi trùng, lưu audit. Mô phỏng website chỉ minh họa giao diện, không kiểm chứng bảo mật backend.'}
+];
+let managementState={task:'read',input:manageTasks[0].input,context:'',attached:false};
+function managePrompt(){let t=manageTasks.find(x=>x.id===managementState.task);return `VAI TRÒ: Trợ lý chuyên môn và quản lý đào tạo THCS; giáo viên chịu trách nhiệm duyệt.\nNHIỆM VỤ: ${t.name}\nBỐI CẢNH: ${managementState.context||'[Môn/lớp, mục tiêu, đối tượng, quy định/mẫu trường nếu liên quan]'}\nDỮ LIỆU: ${managementState.input}\n${managementState.attached?'Tôi sẽ đính kèm tài liệu gốc đã được phép sử dụng. Nếu chưa nhận hoặc không đọc được, yêu cầu cung cấp lại.':''}\n${['read','plan','exam'].includes(t.id)?legalGuard:'Chỉ dùng dữ liệu giả lập hoặc tổng hợp đã được phép. Không suy luận cá nhân hay tạo số liệu mới.'}\nYÊU CẦU: ${t.req}\nKIỂM CHỨNG: Nêu giả định và phần chưa xác minh; kiểm tra tính nhất quán, công thức, căn cứ và các điểm GV phải duyệt. Đầu ra tiếng Việt, bảng có cột rõ ràng, bản nháp có thể chỉnh sửa; không tự nhận đã đáp ứng quy định khi chưa đọc tài liệu.`}
+function manageLab(){let s=managementState,t=manageTasks.find(x=>x.id===s.task);return `${section('Thực hành nghiệp vụ')}<div class="card"><div class="field"><label for="manageTask">Nghiệp vụ</label><select id="manageTask" class="input">${manageTasks.map(x=>`<option value="${x.id}" ${x.id===s.task?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div><div class="field"><label for="manageContext">Bối cảnh riêng (môn, lớp, mục tiêu, biểu mẫu...)</label><input id="manageContext" class="input" value="${esc(s.context)}" placeholder="VD: Tổ KHTN, lớp 8, kế hoạch tuần..."></div><div class="field"><label for="manageInput">Dữ liệu đầu vào — thay bằng dữ liệu phù hợp</label><textarea id="manageInput" rows="8">${esc(s.input)}</textarea></div><label style="display:flex;align-items:flex-start;gap:8px"><input id="manageAttach" type="checkbox" ${s.attached?'checked':''}>Sẽ đính kèm văn bản gốc/biểu mẫu trực tiếp vào công cụ AI</label><div class="actions" style="margin-top:12px">${toolLinks([t.tool,t.tool==='chat'?'gemini':'chat'])}${btn('Văn bản & công văn','documents')}<button class="btn primary" data-v4="manage-copy">Sao chép prompt</button><button class="btn" data-v4="manage-download">Tải prompt</button><button class="btn" data-v4="manage-sample">Tải sản phẩm mẫu</button>${t.id==='exam'?'<a class="btn" href="Bo_de_minh_hoa_Toan7.txt" download>Tải bộ đề đầy đủ</a>':''}</div><details><summary>Prompt hoàn chỉnh</summary><pre id="managePreview" class="prompt v4prompt">${esc(managePrompt())}</pre></details><details><summary>Sản phẩm đối chứng (minh họa offline)</summary><pre class="prompt v4prompt">${esc(t.sample)}</pre></details><div class="note">Mẫu tự biên soạn. Kiểm tra căn cứ và quyền sử dụng.</div></div>`}
+function dataLab(){return `${section('Kiểm chứng số liệu ngay trên website','Dán CSV tổng hợp (định dạng mẫu, dấu phẩy phân cách, dấu chấm thập phân). Không dùng hồ sơ cá nhân.')}<div class="card"><div class="field"><label for="dataCSV">Dữ liệu CSV tổng hợp</label><textarea id="dataCSV" rows="7">${esc(csv)}</textarea></div><div class="actions"><button class="btn primary" data-v4="calc">Tính và kiểm tra</button><button class="btn" data-v4="calc-copy">Sao chép prompt phân tích</button><button class="btn" data-dl="csv">Tải CSV mẫu</button></div><div id="calcResult" aria-live="polite"></div></div>`}
+function parseCSV4(){let lines=$('dataCSV').value.trim().replace(/^\uFEFF/,'').split(/\r?\n/);if(lines.shift()?.trim()!=='Lop,SiSo,TB_Truoc,TB_Sau,ThamGia_pct,CanHoTro'||!lines.length||lines.length>200)throw Error('Cần đúng tiêu đề CSV mẫu và 1–200 lớp.');let seen=new Set();return lines.map((line,i)=>{let a=line.split(',').map(x=>x.trim()),n=a.slice(1).map(Number);if(a.length!==6||!a[0]||seen.has(a[0])||a.slice(1).some(x=>!x)||n.some(x=>!Number.isFinite(x))||!Number.isInteger(n[0])||n[0]<=0||n[1]<0||n[1]>10||n[2]<0||n[2]>10||n[3]<0||n[3]>100||!Number.isInteger(n[4])||n[4]<0||n[4]>n[0])throw Error('Dòng '+(i+2)+' sai: lớp trùng/thiếu, sĩ số, điểm, tham gia hoặc số cần hỗ trợ không hợp lệ.');seen.add(a[0]);return [a[0],...n]})}
+function calc4(copyOnly=false){try{let r=parseCSV4(),n=r.reduce((s,x)=>s+x[1],0),avg=i=>r.reduce((s,x)=>s+x[1]*x[i],0)/n,help=r.reduce((s,x)=>s+x[5],0),fmt=x=>x.toFixed(2).replace('.',',');if(copyOnly){copy('Bạn là trợ lý phân tích dữ liệu giáo dục. '+manageTasks.find(x=>x.id==='report').req+'\nDữ liệu tổng hợp đã được phép sử dụng:\n'+$('dataCSV').value+'\nĐối chiếu kết quả với công thức, không suy diễn.');return;}$('calcResult').innerHTML=`<div class="stats"><div class="stat"><small>Sĩ số</small><b>${n}</b></div><div class="stat"><small>TB trước / sau</small><b>${fmt(avg(2))} / ${fmt(avg(3))}</b></div><div class="stat"><small>Chênh lệch</small><b>${fmt(avg(3)-avg(2))}</b></div><div class="stat"><small>Cần hỗ trợ</small><b>${help}</b></div></div><div class="tablewrap"><table><thead><tr><th>Lớp</th><th>Chênh điểm</th><th>Tham gia</th><th>Tỉ lệ cần hỗ trợ</th></tr></thead><tbody>${r.map(x=>`<tr><td>${esc(x[0])}</td><td>${fmt(x[3]-x[2])}</td><td>${fmt(x[4])}%</td><td>${fmt(x[5]/x[1]*100)}%</td></tr>`).join('')}</tbody></table></div><div class="note">Công thức TB có trọng số = Σ(sĩ số × TB lớp) / Σ sĩ số. Chỉ phù hợp nếu TB từng lớp đại diện đủ sĩ số. Tỉ lệ cần hỗ trợ toàn khối: ${fmt(help/n*100)}%. Không suy luận nguyên nhân.</div>`}catch(e){$('calcResult').textContent=e.message;toast(e.message)}}
+// New prompt cards in the central library, preserving all V3 cards.
+extraPrompts.push({id:'sgk-bank-v4',demo:4,cat:'game',title:'SGK → ngân hàng câu hỏi có căn cứ (mẫu)',tool:'chat',prompt:bankPrompt()},...manageTasks.map(t=>({id:'manage-v4-'+t.id,demo:t.id==='report'?7:t.id==='workflow'?8:6,cat:'manage',title:t.name+' · phiếu nghiệp vụ',tool:t.tool,prompt:`VAI TRÒ: Trợ lý chuyên môn THCS.\nBỐI CẢNH VÀ DỮ LIỆU: ${t.input}\n${['read','plan','exam'].includes(t.id)?legalGuard:''}\nNHIỆM VỤ: ${t.req}\nChỉ sử dụng nguồn được cung cấp; nêu phần cần GV kiểm chứng và không bịa số liệu.`})));
+demos[3].desc='Đọc SGK → lập câu hỏi có căn cứ → duyệt và chơi thử.';demos[3].prompt=bankPrompt();demos[3].steps=['Nhập nội dung SGK vào Phòng tạo game từ SGK hoặc đính kèm trang gốc trong AI.','Tạo bảng căn cứ và dữ liệu; đối chiếu từng đáp án với nguồn.','Dán JSON đã duyệt vào trình tạo quiz hoặc đưa vào Kahoot nếu phù hợp; chạy thử.'];demos[4].desc='Chọn dạng game, dùng dữ liệu đã duyệt, tạo trên AI Studio / Gemini Canvas / ChatGPT.';
+const oldDemo=demoPage;demoPage=function(id){let h=oldDemo(id);if(id===4||id===5)h+=sourceLab();if(id===6||id===8)h+=manageLab();if(id===7)h+=dataLab()+manageLab();return h};
+const oldResources=resources;resources=function(){return oldResources()+section('Sản phẩm quản lý mẫu','Tài liệu tự biên soạn để đối chứng.')+`<div class="list">${manageTasks.map(t=>`<div class="resource"><span class="chip">TXT</span><div><b>${esc(t.name)}</b><p>Sản phẩm mẫu + nhiệm vụ.</p></div><button class="btn sm" data-v4="sample:${t.id}">Tải mẫu</button></div>`).join('')}<div class="resource"><span class="chip">TXT</span><div><b>Bộ ma trận – đặc tả – đề – hướng dẫn chấm</b><p>Mẫu Toán 7, 5 câu, 10 điểm.</p></div><a href="Bo_de_minh_hoa_Toan7.txt" class="btn sm" download>Tải mẫu</a></div></div>`};
+document.addEventListener('input',e=>{let k=e.target.dataset.src;if(k&&k!=='confirmed'&&k!=='attach'&&k!=='target'&&k!=='platform'){sourceState[k]=k==='count'?Number(e.target.value):e.target.value;sourceState.confirmed=false;if(k!=='approved'){sourceState.approved='';$('approvedData').value=''}updateSource()}if(e.target.id==='manageInput'||e.target.id==='manageContext'){managementState[e.target.id==='manageInput'?'input':'context']=e.target.value;$('managePreview').textContent=managePrompt()}});
+document.addEventListener('change',async e=>{let k=e.target.dataset.src;if(['confirmed','attach','target','platform'].includes(k)){sourceState[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;if(k==='target'||k==='attach'){sourceState.confirmed=false;sourceState.approved='';$('approvedData').value=''}updateSource()}if(e.target.id==='sourceFile'){let f=e.target.files[0];if(!f)return;if(!/\.(txt|md)$/i.test(f.name)||f.size>500000){$('sourceStatus').textContent='Chỉ hỗ trợ TXT/MD tối đa 500 KB; PDF/ảnh đính kèm trực tiếp vào AI.';return;}sourceState.text=await f.text();sourceState.ref=f.name;sourceState.confirmed=false;sourceState.approved='';$('approvedData').value='';$('srcText').value=sourceState.text;$('srcRef').value=sourceState.ref;$('sourceStatus').textContent='Đã đọc '+f.name+' vào tab hiện tại.';updateSource()}if(e.target.id==='manageTask'){let t=manageTasks.find(x=>x.id===e.target.value);managementState.task=t.id;managementState.input=managementInput6(t);managementState.attached=false;render(page);setTimeout(()=>$('manageTask')?.scrollIntoView({block:'center'}),0)}if(e.target.id==='manageAttach'){managementState.attached=e.target.checked;$('managePreview').textContent=managePrompt()}});
+document.addEventListener('click',e=>{let a=e.target.closest('[data-v4]')?.dataset.v4;if(!a)return;if(a==='source-reset'||a==='source-clear'){Object.assign(sourceState,{subject:a==='source-reset'?'Toán':'',grade:'7',topic:a==='source-reset'?'Tỉ lệ thức':'',ref:a==='source-reset'?'Học liệu tự biên soạn của workshop (không phải SGK)':'',text:a==='source-reset'?lesson:'',attach:false,target:'quiz',count:5,approved:a==='source-reset'?JSON.stringify(questions,null,2):'',confirmed:false});render(page);setTimeout(()=>$('srcSubject')?.scrollIntoView({block:'center'}),0);return}if(a.startsWith('bank-')){if(!sourceValid())return;let t=bankPrompt();a.endsWith('copy')?copy(t):download('prompt-tao-du-lieu-tu-SGK.txt',t);return}if(a.startsWith('code-')){if(!sourceValid(true))return;let t=codePrompt();a.endsWith('copy')?copy(t):download('prompt-tao-mini-game.txt',t);return}if(a==='quiz-import')return importApproved();if(a==='calc'||a==='calc-copy')return calc4(a==='calc-copy');if(a==='manage-copy')return copy(managePrompt());if(a==='manage-download')return download('prompt-'+managementState.task+'.txt',managePrompt());if(a==='manage-sample'||a.startsWith('sample:')){let t=manageTasks.find(x=>x.id===(a==='manage-sample'?managementState.task:a.split(':')[1]));return download(t.id+'-mau.txt',t.sample+'\n\nYêu cầu: '+t.req)}});
+
+
+const gameDesign5={
+quiz:`ĐẤU TRƯỜNG TRI THỨC — giao diện gameshow với sân khấu, thẻ câu hỏi, bảng điểm và thanh tiến độ. Có 3 chặng (khởi động / tăng tốc / về đích), chia câu theo thứ tự dữ liệu đã duyệt, không giả thêm câu. 100 điểm = số câu đúng / tổng số câu × 100 (làm tròn). Hiển thị chuỗi đúng liên tiếp và kỷ lục chuỗi; điểm không cộng khi bấm lại. Sau câu trả lời, tô đúng/sai kèm chữ và giải thích, nút tiếp theo. Cuối game: 3 sao nếu đúng hết, 2 sao nếu ≥60%, 1 sao nếu thấp hơn; danh sách câu sai gồm đã chọn, đáp án đúng và lời giải; nút chơi lại. Không tính điểm theo tốc độ; timer tùy chọn có thể tắt.`,
+wheel:`VÒNG QUAY THỬ THÁCH — sân khấu lễ hội, vòng quay 6 ô có nhãn và kim cố định. Lấy ngẫu nhiên đều từ tập nhiệm vụ chưa chơi, tính góc đích đúng tâm ô đã chọn; chuyển động giảm tốc, không bấm liên tiếp; mỗi lượt hiển thị câu hỏi, nút mở đáp án và lời giải. Chỉ quay tiếp khi đã xem đáp án. Hiển thị 6 ô nhiệm vụ đã hoàn thành, tô xám ô đã dùng; hết 6 ô thì khóa quay và hiển thị huy hiệu. Không yêu cầu tên thật, không tạo giải thưởng vật chất.`,
+cross:`MẬT MÃ ĐẶC VỤ — giao diện hồ sơ điều tra, 3–6 manh mối có độ dài và ô ký tự nổi bật. Mỗi đáp án có vị trí trích chữ được kiểm tra trước, hợp thành từ khóa duy nhất; không tự đổi quy tắc hoặc bịa đáp án. Cho nhập cả tiếng Việt có dấu/không dấu theo quy tắc thống nhất; sai có gợi ý độ dài, đúng khóa hàng. Khi giải hết mới mở ô nhập mật mã cuối, phải nhập đúng mới hoàn thành; có huy hiệu đặc vụ. Không gọi là ô chữ giao nhau nếu không có lưới giao nhau thực.`,
+memory:`TRẠM TRÍ NHỚ — thẻ nhiệm vụ phong cách không gian, 12 thẻ úp tạo 6 cặp duy nhất, xáo trộn Fisher–Yates. Chỉ lật tối đa 2 thẻ; sai thì giữ mở đủ thời gian đọc rồi úp lại, khóa thao tác trong lúc chờ, hủy callback cũ khi chơi lại. Đúng thì khóa cặp và hiển thị tiến độ 6/6. Đếm lượt lật đôi, không phạt thời gian đọc. Huy hiệu khi hoàn thành, hiển thị số lượt và lời khuyến khích cải thiện. Có giải thích sau mỗi cặp hoặc màn tổng kết.`,
+match:`XƯỞNG KẾT NỐI — hai bảng điều khiển bài toán và nghiệm, giao diện thẻ linh kiện, cột phải xáo trộn. Chọn hai thẻ bằng bấm/chạm hoặc bàn phím, không bắt buộc kéo thả. Ghép đúng khóa cả hai, hiển thị tiến độ, chuỗi đúng và lời giải; sai tăng bộ đếm lỗi, đặt lại chuỗi, bỏ chọn, không xóa cặp đã đúng. Kết thúc hiển thị số cặp, lỗi và chuỗi tốt nhất; nút chơi lại.`,
+escape:`THOÁT KHỎI MÊ CUNG — bản đồ 3 cửa, trạng thái khóa/mở rõ ràng. Mỗi cửa là một bài toán có mã xác định duy nhất từ dữ liệu duyệt. Chỉ mở cửa khi đáp án đúng; không nhảy cửa. Có nút gợi ý, đếm số gợi ý và lần thử sai, không giới hạn lượt để không gây áp lực. Hiển thị chuỗi mã đã thu thập; cuối game mở kho báu, 3 sao khi không sai và không gợi ý, 2 sao nếu sai ≤2, còn lại 1 sao. Cho chơi lại, giải thích cách giải từng cửa.`};
+const gameQuality5=`THIẾT KẾ UI/UX: Chủ đề kể chuyện riêng, hero có biểu tượng, các trạng thái bắt đầu/đang chơi/phản hồi/thắng/thử lại; màu nền navy, điểm nhấn cam FPT hoặc màu phù hợp chủ đề, chữ đủ tương phản, không quá 2 họ font, kích thước nút tối thiểu 44px, 360/393/1280px. Dùng CSS/SVG tự tạo, hiệu ứng ngắn khi đúng, không nhấp nháy; hỗ trợ prefers-reduced-motion, tắt âm thanh mặc định, có aria-live cho phản hồi; không dùng chỉ màu để báo đúng sai. Bố cục màn hình chơi ưu tiên câu hỏi và nút thao tác, không hiển thị toàn bộ prompt.
+KIẾN TRÚC: Tách DATA, game state và render; trạng thái bắt đầu, chơi, chờ phản hồi, hoàn thành; mọi thao tác có kiểm tra điều kiện hợp lệ; hủy timer/animation cũ khi restart/rời trang. Không dùng innerHTML với dữ liệu người dùng chưa escape. Không có mạng, CDN, API key hay dữ liệu cá nhân.
+BÀN GIAO: File HTML tự chứa hoặc mã nguồn preview có hướng dẫn xuất/chạy. Kèm bảng kiểm thử cụ thể: dữ liệu/đáp án giữ nguyên; đúng/sai; thao tác lặp; hoàn thành; chơi lại giữa chừng; màn 360/393/1280px; bàn phím; trạng thái thiếu dữ liệu; không gọi mạng. Chỉ báo ca đã thực sự chạy. Nếu chưa thể chạy, nêu rõ. Không tự thêm câu hỏi ngoài dữ liệu duyệt.`;
+const oldCode5=codePrompt;codePrompt=function(){return oldCode5()+"\n\nKỊCH BẢN TRẢI NGHIỆM CHI TIẾT:\n"+gameDesign5[sourceState.target]+"\n\n"+gameQuality5};
+for(const g of gameSpecific){g[1]=gameTypes.find(t=>t[0]===g[0])[2];g[2]=gameDesign5[g[0]]+'\n'+gameQuality5;}
+for(const x of extraPrompts){const type=x.id.startsWith('game-')?x.id.slice(5):x.id.startsWith('platform-')?'quiz':null;const g=gameSpecific.find(g=>g[0]===type);if(g){x.prompt=gamePrompt(g,tools[x.tool][0]);x.title=x.id.startsWith('platform-')?tools[x.tool][0]+' · Đấu trường tri thức':g[1]+' · Prompt nâng cao';}}
+demos[4].prompt=gamePrompt(gameSpecific[0],'Google AI Studio');
+for (const t of ['quiz','wheel','cross','memory','match','escape']) gameRules[t]+=' Kiểm tra dữ liệu đủ và duy nhất cho kịch bản trò chơi; không tự bổ sung câu hỏi ngoài nguồn.';
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j)$(j.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'})});
+
+// V6 — shared, in-memory lesson context; original fixed demos remain labelled reference samples.
+const samples6=[
+['Toán','7','Tỉ lệ thức','Nhận biết tỉ lệ thức; kiểm tra tích chéo; tìm x và vận dụng.',lesson],
+['Toán','6','Phân số bằng nhau','Nhận biết phân số bằng nhau và rút gọn.','Hai phân số a/b và c/d bằng nhau khi ad = bc (b,d khác 0). Ví dụ 2/3 = 4/6. Rút gọn 12/18 bằng cách chia cả tử và mẫu cho 6, được 2/3.'],
+['Ngữ văn','6','Đọc hiểu truyện ngắn','Xác định nhân vật, sự việc, ngôi kể; nêu nhận xét có dẫn chứng.','Đoạn văn tự biên soạn: “Sáng thứ hai, Lan thấy một cây non bị nghiêng sau cơn mưa. Em dựng cây, buộc nhẹ vào cọc rồi tưới nước. Những ngày sau, Lan cùng các bạn chăm sóc cây. Cuối tuần, cây đã đứng vững.” Người kể gọi nhân vật bằng tên, sử dụng ngôi thứ ba. Hành động của Lan thể hiện ý thức chăm sóc cây xanh.'],
+['Ngữ văn','8','Luận điểm và lí lẽ','Phân biệt luận điểm, lí lẽ, bằng chứng.','Đoạn văn tự biên soạn: Đọc sách mỗi ngày là một thói quen đáng duy trì. Sách giúp mở rộng hiểu biết và rèn khả năng tập trung. Chẳng hạn, khi đọc một bài viết về môi trường, người đọc có thể học thêm cách tiết kiệm nước. Luận điểm là ý kiến chính; lí lẽ giải thích vì sao; bằng chứng minh họa, làm rõ lí lẽ.'],
+['Tiếng Anh','7','Healthy habits','Nhận biết từ vựng và sử dụng should/should not trong lời khuyên.','Vocabulary: exercise (tập thể dục), water (nước), vegetables (rau), sleep (giấc ngủ), screen time (thời gian sử dụng màn hình), breakfast (bữa sáng). Structure: You should + base verb; You should not + base verb. Examples: You should drink water. You should not skip breakfast. You should eat vegetables.'],
+['Khoa học tự nhiên','6','Trạng thái của chất','Phân biệt rắn, lỏng, khí và nhận biết sự chuyển thể.','Chất rắn có hình dạng và thể tích xác định. Chất lỏng có thể tích xác định, hình dạng phụ thuộc bình chứa. Chất khí không có hình dạng và thể tích xác định. Nóng chảy: rắn → lỏng; đông đặc: lỏng → rắn; bay hơi: lỏng → khí; ngưng tụ: khí → lỏng. Ví dụ: nước đá tan, hơi nước ngưng tụ trên thành cốc lạnh.'],
+['Khoa học tự nhiên','8','Khối lượng riêng','Tính khối lượng riêng, sử dụng đúng đơn vị.','Khối lượng riêng D = m/V, với m là khối lượng và V là thể tích. Đơn vị SI là kg/m³. Ví dụ: vật có m = 2 kg, V = 0,001 m³ thì D = 2000 kg/m³. Khi so sánh khối lượng riêng cần thống nhất đơn vị.'],
+['Lịch sử','9','Cách mạng tháng Tám năm 1945','Sắp xếp sự kiện theo thời gian; nhận biết ý nghĩa lịch sử.','Ngày 19/8/1945, khởi nghĩa giành chính quyền thắng lợi ở Hà Nội; 23/8 tại Huế; 25/8 tại Sài Gòn. Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa. Các mốc trên dùng để luyện sắp xếp thời gian; không phải trích nguyên văn SGK.'],
+['Địa lí','6','Bản đồ và tỉ lệ bản đồ','Đọc tỉ lệ và tính khoảng cách thực tế.','Tỉ lệ 1:100 000 nghĩa là 1 cm trên bản đồ tương ứng 100 000 cm ngoài thực địa, tức 1 km. Với tỉ lệ này, 3 cm tương ứng 3 km. Chú giải giải thích ý nghĩa kí hiệu trên bản đồ. Hướng bắc thường được thể hiện bằng mũi tên hoặc lưới tọa độ.'],
+['Lịch sử và Địa lí','7','Đọc dòng thời gian và bản đồ','Phân biệt thông tin thời gian và không gian trong học tập.','Dòng thời gian giúp sắp xếp sự kiện theo trình tự trước–sau. Bản đồ giúp xác định vị trí, hướng và khoảng cách. Khi tìm hiểu một sự kiện, cần xác định thời điểm, địa điểm và nguồn thông tin. Ví dụ giả lập: sự kiện A diễn ra ngày 3/5 tại điểm X, sự kiện B ngày 5/5 tại điểm Y; A diễn ra trước B.'],
+['Tin học','8','Thuật toán và cấu trúc điều khiển','Nhận biết tuần tự, rẽ nhánh, lặp; mô tả thuật toán.','Thuật toán là dãy bước hữu hạn để giải quyết một bài toán. Tuần tự: thực hiện các bước theo thứ tự. Rẽ nhánh: chọn hành động dựa trên điều kiện. Lặp: thực hiện một nhóm lệnh nhiều lần theo điều kiện hoặc số lần xác định. Ví dụ: nếu điểm ≥ 5 thì hiển thị “Đạt”, ngược lại hiển thị “Chưa đạt” (ví dụ giả lập, không phải quy định đánh giá).'],
+['Công nghệ','6','Sử dụng điện an toàn','Nhận diện tình huống mất an toàn và lựa chọn hành vi phù hợp.','Không chạm thiết bị điện bằng tay ướt. Không dùng dây điện có vỏ cách điện hư hỏng. Không tự sửa thiết bị điện khi không có chuyên môn; báo người lớn hoặc người có chuyên môn. Tắt thiết bị đúng cách khi không sử dụng. Khi nghi có nguy cơ điện giật, không chạm trực tiếp vào người hoặc vật đang mang điện; tìm người lớn và hỗ trợ khẩn cấp.'],
+['GDCD','7','Giữ lời hứa','Nhận biết hành vi giữ chữ tín; đề xuất cách ứng xử phù hợp.','Giữ lời hứa là thực hiện điều đã cam kết trong khả năng của mình. Nếu không thể thực hiện, cần chủ động thông báo, xin lỗi và thống nhất cách khắc phục. Tình huống tự biên soạn: An hứa mang tài liệu cho nhóm nhưng bị ốm; An nhắn sớm cho nhóm và gửi bản điện tử. Cần đánh giá hành vi dựa trên hoàn cảnh và trách nhiệm.'],
+['Âm nhạc','6','Nhịp và trường độ','Nhận biết trường độ tương đối và số phách trong nhịp 2/4.','Trong cách ghi nhạc thông dụng, nốt trắng có trường độ bằng hai nốt đen; nốt đen bằng hai nốt móc đơn. Nhịp 2/4 có hai phách trong mỗi ô nhịp, nốt đen ứng với một phách. Ví dụ: một nốt trắng hoặc hai nốt đen có thể tạo đủ hai phách.'],
+['Mĩ thuật','6','Màu sắc trong hội họa','Nhận biết màu cơ bản theo mô hình hội họa truyền thống và màu nóng/lạnh.','Trong mô hình pha màu hội họa truyền thống RYB, đỏ, vàng, lam là ba màu cơ bản; đỏ + vàng tạo cam, vàng + lam tạo lục, lam + đỏ tạo tím. Đỏ, cam, vàng thường gợi cảm giác ấm; lam và lục thường gợi cảm giác mát. Kết quả pha màu thực tế phụ thuộc chất màu và tỉ lệ.'],
+['Giáo dục thể chất','8','Khởi động và vận động an toàn','Giải thích mục đích khởi động và nhận biết dấu hiệu cần dừng.','Khởi động phù hợp giúp cơ thể chuẩn bị cho vận động; có thể bắt đầu bằng đi bộ nhẹ, chuyển động khớp và động tác tăng dần cường độ theo hướng dẫn giáo viên. Uống nước phù hợp, chọn không gian an toàn. Khi đau bất thường, chóng mặt hoặc khó thở, dừng vận động và báo giáo viên.'],
+['Hoạt động trải nghiệm, hướng nghiệp','9','Lập kế hoạch nhóm','Phân công nhiệm vụ, xác định tiến độ và cách kiểm tra.','Một kế hoạch nhóm gồm mục tiêu, nhiệm vụ, người phụ trách, thời hạn, nguồn lực và tiêu chí hoàn thành. Ví dụ giả lập: nhóm xây dựng góc đọc sách, phân công người khảo sát nhu cầu, người chuẩn bị sách, người thiết kế bảng hướng dẫn và người kiểm tra tiến độ. Nhóm trao đổi khi gặp khó khăn và điều chỉnh kế hoạch.']
+];
+const subjects6=[...new Set(samples6.map(x=>x[0])),'Môn học khác'];
+const guides6={
+'Toán':['quiz','escape','match','Giữ nguyên kí hiệu, điều kiện xác định, đơn vị; kiểm tra từng phép tính và nghiệm.'],
+'Ngữ văn':['cross','match','quiz','Dùng dẫn chứng trong văn bản; phân biệt nhận xét có căn cứ với cách hiểu mở. Không ép một đáp án duy nhất cho câu hỏi cảm thụ mở.'],
+'Tiếng Anh':['memory','match','wheel','Kiểm tra chính tả, nghĩa theo ngữ cảnh và ngữ pháp; giữ tiếng Anh cho dữ liệu cần luyện; giải thích tiếng Việt nếu phù hợp.'],
+'Khoa học tự nhiên':['escape','match','quiz','Giữ đơn vị, điều kiện thí nghiệm và thuật ngữ; không đề xuất thao tác nguy hiểm.'],
+'Lịch sử':['cross','quiz','wheel','Đối chiếu niên đại, tên riêng, trình tự, phân biệt sự kiện với diễn giải.'],
+'Địa lí':['escape','match','quiz','Kiểm tra tỉ lệ, đơn vị, địa danh, chú giải; không tạo bản đồ hoặc số liệu giả như thật.'],
+'Lịch sử và Địa lí':['cross','match','quiz','Đối chiếu thời gian, không gian, nguồn và chú giải; không tự thêm dữ kiện.'],
+'Tin học':['escape','quiz','match','Kiểm tra thuật toán, cú pháp, đầu vào/đầu ra và ca thử; không yêu cầu thông tin đăng nhập.'],
+'Công nghệ':['match','wheel','quiz','Kiểm tra trình tự, cấu tạo và an toàn; không hướng dẫn thao tác nguy hiểm.'],
+'GDCD':['wheel','quiz','match','Dùng tình huống rõ bối cảnh; giải thích căn cứ và trách nhiệm, tránh phán xét cá nhân.'],
+'Âm nhạc':['memory','match','quiz','Kiểm tra kí hiệu và trường độ; chỉ dùng âm thanh/học liệu được phép; không phụ thuộc âm thanh.'],
+'Mĩ thuật':['memory','match','cross','Kiểm tra thuật ngữ màu sắc, chất liệu và tác phẩm; tôn trọng quyền sử dụng hình ảnh.'],
+'Giáo dục thể chất':['wheel','quiz','match','Ưu tiên kiến thức an toàn; không giao vận động nguy hiểm hoặc đánh giá thể lực cá nhân.'],
+'Hoạt động trải nghiệm, hướng nghiệp':['wheel','match','quiz','Dùng tình huống giả lập, phân công rõ ràng; không gắn nhãn hoặc thu thập dữ liệu cá nhân.']};
+const sampleRef6='Học liệu tự biên soạn của workshop (không phải SGK)';
+let goals6=samples6[0][3], outline6='', draft6=null;
+function guidance6(){return guides6[sourceState.subject]||['quiz','match','wheel','Kiểm tra thuật ngữ, dữ kiện, điều kiện và đáp án theo học liệu của môn.'];}
+function recommend6(){const hint=(sourceState.topic+' '+goals6).toLowerCase();let ranked=guidance6().slice(0,3),reason='Theo đặc thù môn học.';if(/từ vựng|vocabulary|từ khóa|thuật ngữ|ghi nhớ|nhận diện/.test(hint)){ranked=['memory','match','cross'];reason='Phù hợp luyện ghi nhớ, nhận diện và liên kết khái niệm.';}else if(/tính |tìm x|giải bài|thuật toán|tỉ lệ thức|khối lượng riêng/.test(hint)){ranked=['escape','quiz','match'];reason='Phù hợp nhiệm vụ có đáp án xác định và lời giải.';}else if(/tình huống|ứng xử|an toàn|lập kế hoạch/.test(hint)){ranked=['wheel','quiz','match'];reason='Phù hợp thảo luận tình huống và lựa chọn hành động.';}else if(/thời gian|niên đại|sự kiện/.test(hint)){ranked=['cross','quiz','wheel'];reason='Phù hợp củng cố mốc, sự kiện và từ khóa.';}return {ranked,reason};}
+function gameName6(id){return gameTypes.find(g=>g[0]===id)?.[2]||id;}
+function context6(){const s=sourceState;return `Môn: ${s.subject||'[môn]'} | Lớp: ${s.grade} | Bài: ${s.topic||'[bài]'}\nNguồn: ${s.ref||'[nguồn học liệu]'}\nMục tiêu do GV cung cấp: ${goals6||'[chưa có; đề xuất bản nháp và yêu cầu GV duyệt]'}\nHỌC LIỆU:\n${s.text||'[Đọc tài liệu đính kèm; nếu chưa có thì dừng và yêu cầu bổ sung.]'}\n${s.attach?'GV sẽ đính kèm PDF/ảnh gốc vào công cụ AI; nếu không đọc được, yêu cầu cung cấp lại.':''}\nLƯU Ý MÔN HỌC: ${guidance6()[3]}\nKhông tự nhận học liệu tự biên soạn là SGK. Không bịa trang, mã năng lực, dữ kiện hay căn cứ. Không sử dụng dữ liệu cá nhân.`;}
+function valid6(){const s=sourceState;if(!s.subject.trim()||!s.topic.trim()||!s.ref.trim()||(!s.text.trim()&&!s.attach)){toast('Cần nhập môn, bài, nguồn và học liệu tại Học liệu dùng chung.');return false}return true;}
+function bar6(){const s=sourceState;return `<div class="shared6"><div><small>HỌC LIỆU DÙNG CHUNG</small><b>${esc(s.subject||'Chưa chọn môn')} · Lớp ${esc(s.grade)} · ${esc(s.topic||'Chưa nhập bài')}</b></div>${btn('Đổi học liệu','library','sm')}</div>`;}
+function draftStart6(){const s=sourceState;draft6={subject:s.subject,grade:s.grade,topic:s.topic,ref:s.ref,text:s.text,goals:goals6,attach:s.attach};}
+function library6(){if(!draft6)draftStart6();let d=draft6;return `<div class="compact-head"><span class="eyebrow">HỌC LIỆU DÙNG CHUNG</span><h1>Chọn bài học, thực hành 3 chuyên đề</h1><p>Nhập một lần · Dùng trong tab hiện tại</p></div>${bar6()}<div class="detail-grid"><div class="card"><h3>Kho học liệu mẫu</h3><p class="muted">${samples6.length} mẫu tự biên soạn, không phải trích SGK; khối lớp gợi ý.</p><div class="field"><label for="filter6">Lọc theo môn</label><select class="input" id="filter6"><option value="">Tất cả</option>${subjects6.map(x=>`<option>${esc(x)}</option>`).join('')}</select></div><div class="samplelist6" id="sampleList6">${sampleList6()}</div></div><div class="card"><h3>Học liệu của giáo viên</h3><div class="detail-grid"><div class="field"><label for="subject6">Môn học</label><input class="input" id="subject6" data-field6="subject" list="subjects6" value="${esc(d.subject)}"><datalist id="subjects6">${subjects6.map(x=>`<option value="${esc(x)}">`).join('')}</datalist></div><div class="field"><label for="grade6">Khối lớp</label><select class="input" id="grade6" data-field6="grade">${['6','7','8','9'].map(x=>`<option ${x===d.grade?'selected':''}>${x}</option>`).join('')}</select></div></div><div class="field"><label for="topic6">Bài / chủ đề</label><input id="topic6" class="input" data-field6="topic" value="${esc(d.topic)}"></div><div class="field"><label for="ref6">Nguồn (SGK, bộ sách, trang...)</label><input id="ref6" class="input" data-field6="ref" value="${esc(d.ref)}"></div><div class="field"><label for="goals6">Mục tiêu bài học (nếu có)</label><textarea rows="2" id="goals6" data-field6="goals">${esc(d.goals)}</textarea></div><div class="field"><label for="text6">Nội dung học liệu</label><textarea rows="7" id="text6" data-field6="text">${esc(d.text)}</textarea></div><div class="field"><label for="file6">Nhập TXT / Markdown (tối đa 500 KB)</label><input id="file6" type="file" accept=".txt,.md,text/plain,text/markdown"></div><label><input type="checkbox" id="attach6" data-field6="attach" ${d.attach?'checked':''}> Sẽ đính kèm PDF/ảnh SGK trực tiếp vào AI</label><p class="muted" id="status6">Không tải thông tin học sinh. Website không đọc PDF/ảnh.</p><div class="actions"><button class="btn primary" data-six="apply">Áp dụng học liệu</button><button class="btn" data-six="blank">Nhập bài mới</button></div></div></div><div class="card" style="margin-top:12px"><h3>Thực hành với học liệu đang áp dụng</h3><div class="actions">${btn('01 · Tạo slide','slide')}${btn('02 · Tạo game','game')}${btn('03 · Quản lý','manage')}<button class="btn" data-six="source-download">Tải học liệu TXT</button></div></div>`;}
+function sampleList6(filter=''){return samples6.map((s,i)=>({s,i})).filter(x=>!filter||x.s[0]===filter).map(({s,i})=>`<button class="sample6" data-six="sample:${i}"><span><b>${esc(s[2])}</b><small>${esc(s[0])} · Lớp ${s[1]}</small></span><span>→</span></button>`).join('')||'<p class="muted">Chưa có mẫu; nhập học liệu riêng.</p>';}
+function plan6(kind){let req={outline:'Lập bảng kiến thức trọng tâm, căn cứ nguồn, mục tiêu. Tạo dàn ý đúng 5 slide: khởi động, kiến thức 1, kiến thức 2/ví dụ, luyện tập, vận dụng. Mỗi slide có tiêu đề ngắn, tối đa 3 ý, gợi ý trực quan, câu hỏi, đáp án riêng và lời dẫn. Dừng để GV duyệt.',visual:'Thiết kế một infographic hoặc sơ đồ khái niệm từ học liệu. Chọn kiểu trực quan phù hợp môn học, tối đa 5 khối, nhãn ngắn, mô tả quan hệ có căn cứ; không chèn văn bản/công thức dưới dạng ảnh AI khó sửa. Kèm câu hỏi kiểm tra hiểu.',lesson:'Lập kế hoạch bài dạy theo mục tiêu, thiết bị, tiến trình hoạt động, sản phẩm, đánh giá. Nếu chưa có thời lượng hoặc mẫu trường, hỏi GV hoặc ghi giả định rõ; không tự coi là mẫu bắt buộc. Đối chiếu văn bản nếu đã cung cấp; không bịa mã năng lực.',exam:'Yêu cầu GV cung cấp phạm vi, thời lượng, hình thức, tổng điểm, tỉ lệ mức độ và biểu mẫu trường nếu chưa có. Lập ma trận → đặc tả → đề → hướng dẫn chấm, dừng sau từng bước để GV duyệt. Mã câu thống nhất, kiểm tổng điểm, phần trăm, đáp án; nêu rõ ví dụ minh họa không phải quy định.'}[kind];return `VAI TRÒ: Giáo viên ${sourceState.subject} THCS và chuyên gia thiết kế học liệu.\n${context6()}\nNHIỆM VỤ: ${req}\nKIỂM CHỨNG: Đối chiếu nguồn, đánh dấu phần chưa xác minh; giáo viên duyệt trước khi dùng.`;}
+function platform6(key){const t=toolSpecs.find(t=>t.key===key);const specs={gamma:'Tạo đúng 5 card tương ứng 5 slide; ưu tiên giữ nội dung đã duyệt, bố cục dễ chỉnh sửa.',genspark:'Tạo 5 slide; không tìm thêm nguồn ngoài; ưu tiên sơ đồ và phần tử chỉnh sửa được; lời dẫn, đáp án vào ghi chú nếu có.',canva:'Tạo thiết kế 16:9 gồm 5 trang; ưu tiên văn bản, hình khối có thể sửa; nếu chỉ tạo dàn ý thì trả từng trang để GV đưa vào mẫu.'};return `VAI TRÒ: Chuyên gia thiết kế bài giảng số. CÔNG CỤ: ${t.label}.\n${context6()}\n${outline6?'DÀN Ý GV ĐÃ DUYỆT:\n'+outline6:'CHƯA CÓ DÀN Ý ĐÃ DUYỆT: Trước tiên tạo dàn ý 5 slide bám học liệu và dừng để GV xác nhận; chỉ thiết kế khi GV đã duyệt.'}\nNHIỆM VỤ: ${specs[key]}\nTIÊU CHUẨN: 1 ý chính/slide, tối đa 3 ý ngắn, chữ lớn, tương phản rõ, có câu hỏi và đáp án tách biệt. Hình minh họa đúng môn, không tự thêm kiến thức, không bịa nguồn. Kiểm tra nội dung, tiếng Việt, tràn chữ, khả năng sửa và xuất; chỉ báo tính năng thực sự khả dụng.`;}
+function slidePanel6(){return `${bar6()}<div class="card"><div class="prompttop"><h3>01 · Xây dựng nội dung</h3><div class="actions">${toolLinks(['chat','gemini'])}<button class="btn primary sm" data-six="copy:outline">Sao chép prompt</button></div></div><details><summary>Xem prompt</summary><pre class="prompt">${esc(plan6('outline'))}</pre></details><details><summary>Dán dàn ý đã kiểm chứng (tùy chọn)</summary><textarea id="outline6" rows="5" placeholder="Chỉ dán dàn ý đã đối chiếu học liệu.">${esc(outline6)}</textarea><p class="muted">Không có dàn ý: AI phải tạo và chờ GV duyệt trước khi thiết kế.</p></details></div>${section('02 · Chọn công cụ tạo slide')}<div class="grid slide-platform-grid">${toolSpecs.map(t=>`<div class="card" style="border-top:4px solid ${t.color}"><h3>${t.label}</h3><p>${t.role}</p><div class="actions">${toolLinks([t.key])}<button class="btn sm primary" data-six="copy:${t.key}">Sao chép prompt</button><button class="btn sm" data-six="download:${t.key}">Tải TXT</button></div><details><summary>Quy trình</summary><ol class="steps"><li>Mở công cụ, chọn chế độ tạo bài trình chiếu.</li><li>Dán prompt theo học liệu đang chọn, đính kèm nguồn nếu cần.</li><li>Duyệt dàn ý, tạo và chỉnh sửa slide.</li><li>Kiểm tra nội dung và xuất nếu tài khoản hỗ trợ.</li></ol></details><details><summary>Xem prompt</summary><pre class="prompt" data-platform6="${t.key}">${esc(platform6(t.key))}</pre></details></div>`).join('')}</div><div class="card" style="margin-top:12px"><div class="prompttop"><h3>03 · Học liệu trực quan</h3><button class="btn sm primary" data-six="copy:visual">Sao chép prompt</button></div><details><summary>Xem prompt infographic</summary><pre class="prompt">${esc(plan6('visual'))}</pre></details><a href="Toan_7_Ti_le_thuc_mau.pptx" download class="btn sm">Tải PPTX đối chứng · Toán 7</a></div>`;}
+// Game lab uses the shared source; its old local input controls are replaced by a compact summary.
+const origSource6=sourceLab;sourceLab=function(){let h=origSource6();const a=h.indexOf('<div class="detail-grid">'),b=h.indexOf('<div class="detail-grid"><div class="field"><label for="srcTarget">');if(a>=0&&b>a){h=h.slice(0,a)+bar6()+`<div class="recommend6"><b>Gợi ý theo môn</b><div class="actions">${recommend6().ranked.map(id=>`<button class="btn sm ${id===sourceState.target?'primary':''}" data-six="suggest:${id}">${esc(gameName6(id))}</button>`).join('')}</div><small class="muted">${esc(recommend6().reason)} GV kiểm tra và chọn lại nếu cần.</small></div>`+h.slice(b);}return h.replace('Dán JSON đã đối chiếu SGK. Mẫu: 5 câu Toán 7.','Dán JSON đã đối chiếu nguồn của bài đang chọn.').replace('Tạo game từ SGK','Tạo game từ học liệu');};
+const origBank6=bankPrompt;bankPrompt=function(){return origBank6()+`\nMỤC TIÊU: ${goals6||'GV xác nhận sau khi phân tích nguồn.'}\nĐẶC THÙ MÔN: ${guidance6()[3]}`;};
+const origCode6=codePrompt;codePrompt=function(){return origCode6().replace('hai bảng điều khiển bài toán và nghiệm','hai bảng điều khiển nội dung và đáp án').replace('Mỗi cửa là một bài toán','Mỗi cửa là một nhiệm vụ học tập')+`\nCHỦ ĐỀ: xây dựng câu chuyện, biểu tượng và lời dẫn theo môn ${sourceState.subject} và bài ${sourceState.topic}; không mặc định toán học. ${guidance6()[3]}`;};
+// Management plan/exam are grounded in the active shared source; administrative/CSV tasks remain independent.
+function managementInput6(t){return t.id==='plan'?'Bổ sung thời lượng, thiết bị, mẫu trường (nếu có).':t.id==='exam'?'Bổ sung kỳ kiểm tra, thời lượng, số câu, hình thức, tổng điểm, tỉ lệ mức độ, mẫu của trường.':t.input;}
+const origManage6=managePrompt;managePrompt=function(){return origManage6()+(['plan','exam'].includes(managementState.task)?'\nHỌC LIỆU DÙNG CHUNG (nguồn chính, không dùng mẫu Toán 7 nếu khác bài):\n'+context6():'\nNgữ cảnh tham khảo: '+sourceState.subject+' lớp '+sourceState.grade+', '+sourceState.topic+'; chỉ dùng nếu phù hợp nhiệm vụ. Dữ liệu nghiệp vụ riêng vẫn là nguồn chính.');};
+const origManageLab6=manageLab;manageLab=function(){return bar6()+origManageLab6().replace('Sản phẩm đối chứng (minh họa offline)','Sản phẩm đối chứng cố định (không thay đổi theo học liệu)').replace('Tải bộ đề đầy đủ','Tải bộ đề Toán 7 minh họa');};
+// Main pages: keep minimal navigation; fixed demos and library are explicitly reference examples.
+const origHome6=home;home=function(){return origHome6().replace('<div class="home-modules">',bar6()+'<div class="home-modules">');};
+const origModule6=modulePage;modulePage=function(cat){let h=origModule6(cat);if(cat==='slide'){let start=h.indexOf('<div class="section">'); // avoid fragile generated markup by rebuilding the small header
+return `<div class="compact-head"><span class="eyebrow">CHUYÊN ĐỀ 01</span><h1>AI thiết kế slide bài giảng</h1></div>${slidePanel6()}${section('Demo đối chứng · học liệu mẫu cố định')}${demoCards(demos.filter(d=>d.cat==='slide'))}`;}return h.replace('Demo thực hành','Demo đối chứng · học liệu mẫu cố định');};
+const origDemo6=demoPage;demoPage=function(id){let h=origDemo6(id).replace('04 · Prompt dùng trực tiếp','04 · Prompt mẫu cố định').replace('03 · Dữ liệu đầu vào','03 · Dữ liệu mẫu cố định').replace('Phiếu prompt theo công cụ & nhiệm vụ','Phiếu prompt mẫu cố định');let active=id<=3?slidePanel6():bar6();return active+h;};
+const origPrompts6=prompts;prompts=function(){return bar6()+`<div class="card"><h3>Prompt theo học liệu đang chọn</h3><div class="actions">${btn('Slide','slide')}${btn('Mini game','game')}${btn('Quản lý','manage')}</div></div>`+origPrompts6().replace('Kho prompt thực chiến','Kho prompt mẫu cố định').replace('Chọn prompt theo chuyên đề, thay dữ liệu bằng nội dung môn học của mình và kiểm chứng.','Tham khảo cấu trúc mẫu. Dùng các nút phía trên để tạo prompt theo bài đang chọn.');};
+const origResources6=resources;resources=function(){return `<div class="card"><h3>Kho học liệu đa môn</h3><div class="actions">${btn('Chọn học liệu','library','primary')}<button class="btn" data-six="all-samples">Tải toàn bộ ${samples6.length} học liệu</button></div></div>`+origResources6();};
+const origGames6=gamesPage;gamesPage=function(){return bar6()+origGames6().replace('6 trò chơi mẫu · Toán 7 · Offline','6 trò chơi đối chứng · Toán 7 · Offline');};
+// Override the render route without disturbing existing navigation code.
+const origRender6=render;render=function(p){if(p!=='library')return origRender6(p);page=p;$('main').innerHTML=library6();$('sidebar').classList.remove('open');document.querySelectorAll('.navbtn').forEach(b=>{b.classList.toggle('active',b.dataset.go===p);if(b.dataset.go===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('crumb').textContent='Học liệu dùng chung';window.scrollTo(0,0);};
+function refreshDraft6(){let d=draft6;for(const k of ['subject','grade','topic','ref','goals','text','attach']){let el=document.querySelector(`[data-field6="${k}"]`);if(el){if(k==='attach')el.checked=d[k];else el.value=d[k];}}}
+function promptBy6(k){return ['gamma','genspark','canva'].includes(k)?platform6(k):plan6(k);}
+document.addEventListener('input',e=>{const k=e.target.dataset.field6;if(k&&draft6)draft6[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;if(e.target.id==='outline6'){outline6=e.target.value;document.querySelectorAll('[data-platform6]').forEach(el=>el.textContent=platform6(el.dataset.platform6));}});
+document.addEventListener('change',async e=>{if(e.target.id==='filter6')$('sampleList6').innerHTML=sampleList6(e.target.value);if(e.target.id==='file6'){let f=e.target.files[0];if(!f)return;if(!/\.(txt|md)$/i.test(f.name)||f.size>500000){$('status6').textContent='Chỉ hỗ trợ TXT/MD tối đa 500 KB.';return;}let current=draft6;let txt=await f.text();if(page!=='library'||current!==draft6)return;draft6.text=txt;draft6.ref=f.name;refreshDraft6();$('status6').textContent='Đã nhập file; kiểm tra rồi áp dụng.';}if(e.target.id==='attach6'&&draft6)draft6.attach=e.target.checked;if(e.target.id==='grade6'&&draft6)draft6.grade=e.target.value;});
+document.addEventListener('click',e=>{let a=e.target.closest('[data-six]')?.dataset.six;if(!a)return;if(a.startsWith('sample:')){let s=samples6[Number(a.slice(7))];draft6={subject:s[0],grade:s[1],topic:s[2],ref:sampleRef6,text:s[4],goals:s[3],attach:false};refreshDraft6();$('status6').textContent='Đã nạp mẫu. Nhấn Áp dụng học liệu để dùng chung.';return;}if(a==='blank'){draft6={subject:'',grade:'7',topic:'',ref:'',text:'',goals:'',attach:false};refreshDraft6();return;}if(a==='apply'){let d=draft6;if(!d.subject.trim()||!d.topic.trim()||!d.ref.trim()||(!d.text.trim()&&!d.attach)){toast('Điền môn, bài, nguồn và học liệu hoặc chọn đính kèm.');return;}Object.assign(sourceState,{subject:d.subject.trim(),grade:d.grade,topic:d.topic.trim(),ref:d.ref.trim(),text:d.text,attach:d.attach,approved:'',confirmed:false});goals6=d.goals;outline6='';sourceState.target=recommend6().ranked[0];customQs=questions;customTitle='Quiz mẫu Toán 7';if(['plan','exam'].includes(managementState.task)){managementState.input=managementInput6(manageTasks.find(t=>t.id===managementState.task));managementState.context='';}draftStart6();render('library');toast('Đã áp dụng cho cả 3 chuyên đề. Dàn ý và dữ liệu duyệt cũ đã xóa.');return;}if(a.startsWith('suggest:')){let id=a.slice(8);if(id!==sourceState.target){sourceState.target=id;sourceState.approved='';sourceState.confirmed=false;render(page);}return;}if(a.startsWith('copy:')||a.startsWith('download:')){if(!valid6())return;let k=a.split(':')[1],p=promptBy6(k);a.startsWith('copy:')?copy(p):download('prompt-'+k+'.txt',p);return;}if(a==='source-download'){if(valid6())download('hoc-lieu-dung-chung.txt',context6());return;}if(a==='all-samples')download('kho-hoc-lieu-da-mon.txt',samples6.map(s=>`${s[0]} · Lớp ${s[1]} · ${s[2]}\n${sampleRef6}\nMục tiêu gợi ý: ${s[3]}\n${s[4]}`).join('\n\n------------------\n\n'));});
+
+</script><script>
+
+/* QRCode for JavaScript, Kazuhiko Arase (2009), MIT license. */
+const QRCode = (()=>{const modules={
+'QR8bitByte':function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},
+'QRBitBuffer':function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},
+'QRErrorCorrectLevel':function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},
+'QRMaskPattern':function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},
+'QRMath':function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},
+'QRMode':function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},
+'QRPolynomial':function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},
+'QRRSBlock':function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},
+'QRUtil':function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},
+'index':function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+},
+};const cache={};function req(path){const id=path.replace(/^\.\//,'').replace(/\.js$/,'');if(cache[id])return cache[id].exports;const m={exports:{}};cache[id]=m;modules[id](m,m.exports,req);return m.exports}return req('index')})();
+render(location.hash.slice(1)||'home');
+</script></body></html>
